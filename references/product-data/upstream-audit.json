@@ -1,0 +1,31 @@
+{
+  "archive": "unopim-3.x.zip",
+  "sha256": "ce361f59f2d8ae58780c91543556bab53386369c4f8095c4e0b8e3aaf49f2534",
+  "reviewed": "2026-12-01",
+  "sources": [
+    {
+      "path": "packages/Webkul/AdminApi/src/ApiDataSource/Catalog/ProductDataSource.php",
+      "sha256": "4d10f7a96f021312b5a0f473a82aa78b4b54dbff8a10dde6400b32986c430ae6"
+    },
+    {
+      "path": "packages/Webkul/Attribute/src/Models/Attribute.php",
+      "sha256": "f70d628a848a1fde2c13bf7f17d0c329cf8c775c8ec4d682c8ae565856db5444"
+    },
+    {
+      "path": "packages/Webkul/DataTransfer/src/Helpers/Exporters/Product/Exporter.php",
+      "sha256": "aa7f3f9500d4f52b011747a2ac6f461187df2ef1a8db04c0f792fa3a0a04eb9e"
+    },
+    {
+      "path": "packages/Webkul/Product/src/Models/Product.php",
+      "sha256": "41ed9af6d654ba5ab80ff23bc627ee25242eea729a67e7e9878db0822833686e"
+    },
+    {
+      "path": "packages/Webkul/DataTransfer/src/Resources/samples/import/products-multi-locale.csv",
+      "sha256": "7090b3955f26fa8e1dee45a5f727d34396e9fea4c55474c9d8f953bd5c4b837b"
+    },
+    {
+      "path": "packages/Webkul/DataTransfer/src/Resources/samples/import/product-variants.csv",
+      "sha256": "fdc4e243c92f2f51f298da786bf4b48a6366ae1491c6796e18d0443435cf18ed"
+    }
+  ]
+}
