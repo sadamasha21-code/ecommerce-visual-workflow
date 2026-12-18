@@ -1,0 +1,88 @@
+{
+  "sku": "DEMO-A",
+  "category": "L01",
+  "platform": "wildberries",
+  "market": "RU",
+  "slot": "gallery",
+  "goal": "结构细节",
+  "prefer": "T06",
+  "assets": [
+    {
+      "sku": "DEMO-A",
+      "tag": "whole",
+      "file": "../样例原照/DEMO-A/IMG_0001.jpg",
+      "verified": [
+        "clean_photo",
+        "neutral_background",
+        "empty_edges"
+      ],
+      "crop": [
+        0.1,
+        0.13,
+        0.9,
+        0.87
+      ]
+    },
+    {
+      "sku": "DEMO-A",
+      "tag": "detail",
+      "file": "../样例原照/DEMO-A/IMG_0001.jpg",
+      "verified": [
+        "clean_photo",
+        "neutral_background"
+      ],
+      "crop": [
+        0.145,
+        0.32,
+        0.34,
+        0.7
+      ],
+      "captions": {
+        "en-US": "Handle",
+        "de-DE": "Henkel",
+        "ru-RU": "Ручка"
+      }
+    },
+    {
+      "sku": "DEMO-A",
+      "tag": "detail",
+      "file": "../样例原照/DEMO-A/IMG_0001.jpg",
+      "verified": [
+        "clean_photo",
+        "neutral_background"
+      ],
+      "crop": [
+        0.33,
+        0.38,
+        0.59,
+        0.66
+      ],
+      "captions": {
+        "en-US": "Leaf motif",
+        "de-DE": "Blattmotiv",
+        "ru-RU": "Узор листа"
+      }
+    },
+    {
+      "sku": "DEMO-A",
+      "tag": "detail",
+      "file": "../样例原照/DEMO-A/IMG_0001.jpg",
+      "verified": [
+        "clean_photo",
+        "neutral_background"
+      ],
+      "crop": [
+        0.67,
+        0.3,
+        0.86,
+        0.6
+      ],
+      "captions": {
+        "en-US": "Spout",
+        "de-DE": "Ausguss",
+        "ru-RU": "Носик"
+      }
+    }
+  ],
+  "demo_only": true
+}
