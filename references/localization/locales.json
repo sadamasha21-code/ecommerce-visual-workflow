@@ -1,0 +1,58 @@
+{
+  "ru-RU": {
+    "layout_count": "trimmed_characters",
+    "markets": ["RU"],
+    "language": "Русский",
+    "decimal_separator": ",",
+    "units": {"cm": "см", "mm": "мм", "m": "м", "g": "г", "kg": "кг", "ml": "мл", "l": "л", "W": "Вт", "V": "В", "pcs": "шт."},
+    "voice": "Нейтральный и понятный покупателю русский язык. Название начинается с точного названия вида товара.",
+    "checks": ["Согласовать прилагательные с существительным по роду, числу и падежу", "Проверить управление после для, с, без и по", "Выбрать один вариант термина для одного компонента", "Сохранить бренды, модели и маркировку в исходном написании", "Использовать в размерах десятичную запятую и пробел перед единицей; значения сверить с данными SKU", "Короткие подписи на изображении прочитать вместе с предметом, к которому они относятся"],
+    "editorial_examples": {"outerwear_category": "Куртка", "chair_category": "Кресло", "hood": "Капюшон", "width": "Ширина", "height": "Высота", "depth": "Глубина"},
+    "example_scope": "术语示例仅帮助选择语言，具体品类及功能取自当前 SKU。"
+  },
+  "en-US": {
+    "layout_count": "words",
+    "markets": ["US"],
+    "language": "English (United States)",
+    "decimal_separator": ".",
+    "units": {"cm": "cm", "mm": "mm", "m": "m", "g": "g", "kg": "kg", "ml": "mL", "l": "L", "in": "in", "lb": "lb", "oz": "oz", "W": "W", "V": "V", "pcs": "pcs"},
+    "voice": "Use direct, natural US English and concrete product vocabulary.",
+    "checks": ["Use US spelling such as color and center consistently", "Keep fit, material, compatibility and included items distinct", "Use only verified US inventory measurements; label any checked metric conversion alongside the original", "State volume and weight with distinct units and preserve voltage", "Use familiar category terms and avoid literal translations of Chinese slogans"]
+  },
+  "en-GB": {
+    "layout_count": "words",
+    "markets": ["GB"],
+    "language": "English (United Kingdom)",
+    "decimal_separator": ".",
+    "units": {"cm": "cm", "mm": "mm", "m": "m", "g": "g", "kg": "kg", "ml": "ml", "l": "l", "in": "in", "W": "W", "V": "V", "pcs": "pcs"},
+    "voice": "Use natural UK English with consistent spelling and clear descriptions.",
+    "checks": ["Use UK spelling such as colour and centre consistently", "Match local garment and homeware category terms to the actual product", "Keep the source sizing system and supply verified conversions only", "Preserve variant-specific voltage, plug, quantity and guarantee terms"]
+  },
+  "en-SG": {
+    "layout_count": "words",
+    "markets": ["SG"],
+    "language": "English (Singapore)",
+    "decimal_separator": ".",
+    "units": {"cm": "cm", "mm": "mm", "m": "m", "g": "g", "kg": "kg", "ml": "ml", "l": "L", "W": "W", "V": "V", "pcs": "pcs"},
+    "voice": "Use clear standard English for Singapore shoppers and follow the brand's established spelling.",
+    "checks": ["Use metric measurements already confirmed for the Singapore SKU", "Check local stock, plug and voltage rather than inferring them from another market", "Choose familiar product terms and avoid forced slang", "Keep S$ or SGD explicit when verified pricing is included"]
+  },
+  "zh-CN": {
+    "layout_count": "nonspace_characters",
+    "markets": ["CN"],
+    "language": "简体中文",
+    "decimal_separator": ".",
+    "units": {"cm": "cm", "mm": "mm", "m": "m", "g": "g", "kg": "kg", "ml": "mL", "l": "L", "W": "W", "V": "V", "pcs": "件"},
+    "voice": "先说清品类和具体用途，再用当前商品证据解释购买理由。",
+    "checks": ["区分商品名称、图内短标题和平台搜索词", "每个卖点对应同一款色的资料或清晰原照", "核对净含量、装箱数量和规格口径", "朗读检查生硬直译、断句和重复形容词", "单位字母大小写与产品资料一致"]
+  },
+  "de-DE": {
+    "layout_count": "words",
+    "markets": ["DE"],
+    "language": "Deutsch",
+    "decimal_separator": ",",
+    "units": {"cm": "cm", "mm": "mm", "m": "m", "g": "g", "kg": "kg", "ml": "ml", "l": "l", "W": "W", "V": "V", "pcs": "Stk."},
+    "voice": "Natürliches, sachliches Deutsch mit konkreten Produktbezeichnungen.",
+    "checks": ["Nomen großschreiben und Genus, Kasus sowie Adjektivendungen prüfen", "Eine Anrede wählen und innerhalb des Angebots beibehalten", "Lange Komposita auf Lesbarkeit im tatsächlichen Bild prüfen", "Dezimalkomma und Abstand vor Einheiten verwenden", "Maße, Lieferumfang, Spannung und Modellbezeichnungen mit der Artikelvariante abgleichen"]
+  }
+}
