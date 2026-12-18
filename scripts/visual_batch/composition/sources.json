@@ -1,0 +1,447 @@
+{
+  "AM": {
+    "title": "Amazon US · 商品摄影",
+    "url": "https://sell.amazon.com/blog/product-photos"
+  },
+  "UK": {
+    "title": "Amazon UK · 商品被抑制时的主图修正",
+    "url": "https://sell.amazon.co.uk/learn/listing-guide?mons_sel_locale=en_GB"
+  },
+  "EB": {
+    "title": "eBay US · 图片政策",
+    "url": "https://www.ebay.com/help/selling/listings/creating-managing-listings/picture-policy?id=4370"
+  },
+  "WB": {
+    "title": "WB RU · 图片规则、建议与常见错误",
+    "url": "https://seller.wildberries.ru/instructions/ru/ru/material/item-photo-rules-recommendations-and-common-mistakes"
+  },
+  "DY": {
+    "title": "抖音电商 · 一般主图指南（2022）",
+    "url": "https://school.jinritemai.com/doudian/web/articlev0/ahean96xqddv"
+  },
+  "DYB": {
+    "title": "抖音电商 · 美妆类规范",
+    "url": "https://school.jinritemai.com/doudian/web/articlev0/106242?biz_from=rule_center_entry_new"
+  },
+  "ET": {
+    "title": "Etsy · 七种产品照片",
+    "url": "https://www.etsy.com/seller-handbook/article/22504064051"
+  },
+  "SH": {
+    "title": "Shopify · 平拍和细节摄影",
+    "url": "https://www.shopify.com/blog/12206313-the-ultimate-diy-guide-to-beautiful-product-photography"
+  },
+  "IK": {
+    "title": "IKEA US · POÄNG 593.059.28 商品图库",
+    "url": "https://www.ikea.com/us/en/p/poaeng-armchair-birch-veneer-knisa-light-beige-s59305928/"
+  },
+  "AP": {
+    "title": "Amazon US · A+ 模块",
+    "url": "https://sell.amazon.com/tools/a-content"
+  },
+  "TT": {
+    "title": "TikTok Shop US · 商品图库质量指南",
+    "url": "https://seller-us.tiktok.com/university/essay?default_language=en&knowledge_id=481891871868714"
+  },
+  "TC": {
+    "title": "TikTok Shop US · 3C 产品图位",
+    "url": "https://seller-us.tiktok.com/university/essay?identity=1&knowledge_id=3055494219466509&role=1"
+  },
+  "TX": {
+    "title": "TikTok Shop US · 商品发布指南",
+    "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=10013551"
+  },
+  "IKDE": {
+    "title": "IKEA DE · POÄNG 392.407.87",
+    "url": "https://www.ikea.com/de/de/p/poaeng-sessel-birkenfurnier-knisa-hellbeige-s39240787/"
+  },
+  "WXrule": {
+    "title": "微信小店 · 商品信息发布规范 3.6",
+    "url": "https://store.weixin.qq.com/chengzhang/webdoc/wiki/7317/4f99352abe0ca05a/growth_center_rule_for_store",
+    "basis": "直接读取微信官方正文，第 3.6.3–3.6.6 条。",
+    "checked": "2026-11-29"
+  },
+  "WXhow": {
+    "title": "微信小店 · 商品上架流程指引",
+    "url": "https://store.weixin.qq.com/chengzhang/article/wiki?category_key=growth_center_manual_for_store&docid=9717",
+    "basis": "直接读取微信官方正文，2.1 和商品主图上传步骤。",
+    "checked": "2026-11-29"
+  },
+  "WXc": {
+    "title": "腾讯广告 · 视频号动态编辑说明",
+    "url": "https://training.tencentads.com/uploads/202306/iiP4sj9B_EQId5g.pdf",
+    "basis": "腾讯资料明确区分视频、封面和文案。文档讲广告，仅作相邻入口旁证。",
+    "checked": "2026-11-29"
+  },
+  "WXp": {
+    "title": "微信派 · 视频号封面设置（广西新闻网刊载）",
+    "url": "https://gxxwfb.gxnews.com.cn/article.v2019.php?id=21807026",
+    "basis": "署名微信派的公开供稿，说明封面可更换、可预览。",
+    "checked": "2026-11-29"
+  },
+  "XH": {
+    "title": "小红书 · 商家商品发布规范修订页面",
+    "url": "https://school.xiaohongshu.com/rule/detail/17/3230?jumpFrom=school",
+    "basis": "官方可检索文本及修订时间（2025-01-15）；本次未确认该版本是否为家具后台最新版本。",
+    "checked": "2026-11-29"
+  },
+  "XHF": {
+    "title": "小红书 · 普通食品行业规范",
+    "url": "https://school.xiaohongshu.com/rule/detail/119947",
+    "basis": "普通食品首图及后续标签、包装等建议，2026-09-22 修订生效。仅用于食品分流。",
+    "checked": "2026-11-29"
+  },
+  "XHN": {
+    "title": "小红书电商学习中心 · 商品笔记课程",
+    "url": "https://school.xiaohongshu.com/lesson/normal/af0fe7e97bb0433fac9da5d1df52b07f",
+    "basis": "官方课程讲商品笔记的图片风格、清晰度、内容与标题；构图和尺寸为工作室设计。",
+    "checked": "2026-11-29"
+  },
+  "XHC": {
+    "title": "小红书 · 笔记创作规范解读",
+    "url": "https://school.xiaohongshu.com/rule/detail/2569",
+    "basis": "封面、标题与笔记内容应对应，避免噱头。",
+    "checked": "2026-11-29"
+  },
+  "TB": {
+    "title": "淘宝开放平台 · 单个商品信息",
+    "url": "https://developer.alibaba.com/docs/api.htm?apiId=20",
+    "basis": "商品图片列表包含位置，主图有专门标识；接口未规定家具摄影布光。",
+    "checked": "2026-11-29"
+  },
+  "TBC": {
+    "title": "淘宝开放平台 · 历史达人内容教程",
+    "url": "https://developer.alibaba.com/docs/doc.htm?articleId=102578&docType=1&treeId=8",
+    "basis": "历史微淘教程可更换帖子封面；旧尺寸不迁移到现在的逛逛。",
+    "checked": "2026-11-29"
+  },
+  "TM": {
+    "title": "天猫品控 · 分品类发布规范",
+    "url": "https://www.tmall.com/wow/seller/act/pinkongrule",
+    "basis": "按类目列示发布标准；家具和手机第二张图片分别有入口。",
+    "checked": "2026-11-29"
+  },
+  "TMI": {
+    "title": "开放平台 · 天猫商品图片列表",
+    "url": "https://developer.alibaba.com/docs/api.htm?apiId=42954",
+    "basis": "item_imgs 包含主图与顺序。",
+    "checked": "2026-11-29"
+  },
+  "TMC": {
+    "title": "天猫 · 品牌街展示入口",
+    "url": "https://www.tmall.com/wow/brand/act/fashion",
+    "basis": "只能证明品牌展示入口，未取得入驻商家自传内容封面规范。",
+    "checked": "2026-11-29"
+  },
+  "JDimg": {
+    "title": "京东宙斯 · 商品主附图接口",
+    "url": "https://jos.jd.com/apilistnewdetail?apiGroupId=49&apiId=15744&apiName=null",
+    "basis": "按商品编号取主图及附图。",
+    "checked": "2026-11-29"
+  },
+  "JDv": {
+    "title": "京东视觉 · 商品主图规则宣讲",
+    "url": "https://mtt.m.jd.com/video/606156269",
+    "basis": "可核到面向商家的主图视觉规范讲解摘要；未取得家具细则全文。",
+    "checked": "2026-11-29"
+  },
+  "JDc": {
+    "title": "京东快报 · 资讯长文审核标准",
+    "url": "https://op-jm.jd.com/article/articlePreview.action?detailId=3506",
+    "basis": "图片段明确包括封面；要求避免白底图和推广图。仅限该文章入口。",
+    "checked": "2026-11-29"
+  },
+  "PD": {
+    "title": "多多进宝 · 商品查询字段",
+    "url": "https://commoncdn.yangkeduo.com/pdd_oms/2021-01-12/2e22638bda0b0f77479f89dab1de2988.pdf",
+    "basis": "历史官方接口分开主图和缩略图。",
+    "checked": "2026-11-29"
+  },
+  "PDa": {
+    "title": "拼多多 · 用户服务协议",
+    "url": "https://www.yangkeduo.com/pdd_user_services_agreement.pdf",
+    "basis": "4.3 商品图片由商家编辑上传。未给家具轮播构图规则。",
+    "checked": "2026-11-29"
+  },
+  "PDc": {
+    "title": "多多视频 · 创作者发布页",
+    "url": "https://live.yangkeduo.com/creator",
+    "basis": "官方发布视频入口；未核得独立传静图与最终裁切条件。",
+    "checked": "2026-11-29"
+  },
+  "TE": {
+    "title": "Temu US · 本地卖家新增商品",
+    "url": "https://partner-us.temu.com/documentation?menu_code=fb16b05f7a904765aac4af3a24b87d4a&sub_menu_code=645953235e964a23a0320b249ba865af",
+    "basis": "图集、详情视频、SKU 缩略图分别出现，图片数量/权限错误按具体条件返回。",
+    "checked": "2026-11-29"
+  },
+  "SP": {
+    "title": "Shopee 新加坡 · 广告商品页摄影指南",
+    "url": "https://ads.shopee.sg/learn/faq/524/172",
+    "basis": "Pictures 部分建议白底商品首图、正方形和真实主体，可补不同角度与局部；是运营建议。",
+    "checked": "2026-11-29"
+  },
+  "SPc": {
+    "title": "Shopee SG · Shopee Video",
+    "url": "https://help.shopee.sg/portal/10/article/171642-Introduction-to-Shopee-Video",
+    "basis": "站内短视频独立入口，区别于商品卡分享。",
+    "checked": "2026-11-29"
+  },
+  "SPq": {
+    "title": "Shopee SG · 商品分享卡",
+    "url": "https://help.shopee.sg/portal/4/article/76566-%5BNew-to-Shopee%5D-How-do-I-share-a-product-with-others",
+    "basis": "分享卡可选封面并附二维码；排除其作为 Shopee Video 封面规则。",
+    "checked": "2026-11-29"
+  },
+  "LA": {
+    "title": "Lazada 新加坡 · 商品图片品质课程",
+    "url": "https://university.lazada.sg/course/learn?id=4677&type=article",
+    "basis": "2026-09-05；公开正文建议用不同角度交代商品。",
+    "checked": "2026-11-29"
+  },
+  "LAi": {
+    "title": "Lazada 开放平台 · 创建商品",
+    "url": "https://open.lazada.com/apps/doc/doc?docId=121541&nodeId=45661",
+    "basis": "商品主图与 SKU 图片字段。",
+    "checked": "2026-11-29"
+  },
+  "LAc": {
+    "title": "Lazada 开放平台 · 媒体中心视频",
+    "url": "https://open.lazada.com/apps/doc/getting_started",
+    "basis": "有视频封面图字段，文档指向随后绑定商品的视频；无法核实 SG 内容流封面。",
+    "checked": "2026-11-29"
+  },
+  "OZf": {
+    "title": "Ozon Seller · 商品摄影",
+    "url": "https://seller.ozon.ru/media/boost/kak-sdelat-prodayushie-fotografii-tovara-dlya-marketplejsa/",
+    "basis": "可核实背景、镜头和信息图避开界面标识的站方摄影建议。",
+    "checked": "2026-11-29"
+  },
+  "OZr": {
+    "title": "Ozon Seller · 3:4 分批过渡",
+    "url": "https://seller.ozon.ru/media/news/foto-34-prodolzhaem-perehod/",
+    "basis": "不同类目分阶段迁移；本稿采用竖版制作尺寸。",
+    "checked": "2026-11-29"
+  },
+  "OZc": {
+    "title": "Ozon Seller · 视频封面释义",
+    "url": "https://seller.ozon.ru/media/dictionary/videooblozhka/",
+    "basis": "视频封面是播放的视频，可由照片制成。在商品卡/搜索展示。",
+    "checked": "2026-11-29"
+  },
+  "OZm": {
+    "title": "Ozon Seller · Моменты 历史产品更新",
+    "url": "https://seller.ozon.ru/media/news/prodvizhenie-chto-novogo/",
+    "basis": "2022 年内容入口历史更新，未核得当前内容流的静态封面发布规格。",
+    "checked": "2026-11-29"
+  },
+  "OZend": {
+    "title": "Ozon Seller · Моменты 停止运营公告",
+    "url": "https://seller.ozon.ru/media/news/ozon-momenty-s-102-bolshe-ne-budem-razvivat/",
+    "basis": "2023-02-01 停止项目、不能再发布内容。",
+    "checked": "2026-11-29"
+  },
+  "TEsocial": {
+    "title": "Temu · 创作者计划",
+    "url": "https://www.temu.com/influencer-recruit.html",
+    "basis": "官方列举 TikTok、Instagram、YouTube 等站外创作渠道。",
+    "checked": "2026-11-29"
+  },
+  "LAterms": {
+    "title": "Lazada SG · 内容和直播条款入口",
+    "url": "https://pages.lazada.sg/wow/i/sg/corp/termsandconditions?hybrid=1",
+    "basis": "确认直播与商家上传内容受条款约束；未列具体封面规格。",
+    "checked": "2026-11-29"
+  },
+  "WXguide": {
+    "title": "微信小店 · 商品主图搜推运营指南",
+    "url": "https://store.weixin.qq.com/chengzhang/webdoc/wiki/8312/97c9b57be90d271c/growth_center_manual_for_store",
+    "basis": "微信官方正文。建议首图识别完整商品，其他图补角度和核心细节，避免冗余贴纸。",
+    "checked": "2026-11-29"
+  },
+  "WXvideo": {
+    "title": "微信小店 · 商品主图引用视频号使用指南",
+    "url": "https://store.weixin.qq.com/chengzhang/webdoc/wiki/7685/fdd4db95d67a303a/growth_center_manual_for_store",
+    "basis": "微信官方正文。授权后视频号内容可引用至商品详情页主图区，与商品静态图库、内容封面分别处理。",
+    "checked": "2026-11-29"
+  },
+  "TMLive": {
+    "title": "天猫直播平台 · 创建直播",
+    "url": "https://g.alicdn.com/tmall-wireless/tlive/create-live-channel.html",
+    "basis": "「直播开始前」第二项列出两种方向的封面；创建直播须有权限。手册无版本日期，此次未能验证其所链控制台。",
+    "checked": "2026-11-29"
+  },
+  "TMFurn": {
+    "title": "天猫品控 · 家具行业标准 §2.1.2",
+    "url": "https://g.alicdn.com/mui/zebra-seller-tmallqc-static/3.0.58/hangye/jia_ju_hang_ye_biao_zhun_yuan_dai_ma.html",
+    "basis": "从天猫品控的家具规范内嵌页读取正文，末次标注修订为 2016-09-01。正文给出实物拍摄、第一张正面全貌和后续视角的建议，适用于住宅/办公家具。",
+    "checked": "2026-11-29"
+  },
+  "TBUp": {
+    "title": "淘宝开放平台 · 添加商品图片",
+    "url": "https://developer.alibaba.com/doc2/apiDetail.htm?apiId=23",
+    "basis": "请求参数 is_major 指定主图，position 指定序号。图片数量随商家服务变化。",
+    "checked": "2026-11-29"
+  },
+  "TBPos": {
+    "title": "淘宝开放平台 · 创意图片位置",
+    "url": "https://developer.alibaba.com/docs/api.htm?apiId=68770",
+    "basis": "imagePosition 说明主副图与千牛联动；source=1 时 0 为主图、1–4 为副图。仅限该素材接口。",
+    "checked": "2026-11-29"
+  },
+  "TBNote": {
+    "title": "淘宝内容创作者合作协议",
+    "url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_taobao/suit_bu1_taobao202109241331_20417.html",
+    "basis": "列明逛逛、光合、千牛等发布入口。权限依账号而异。",
+    "checked": "2026-11-29"
+  },
+  "TBPost": {
+    "title": "光合平台商家合作协议 §2.2",
+    "url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_taobao/suit_bu1_taobao202104061726_54293.html",
+    "basis": "可发布图文或视频并在逛逛页面展示；未写单独上传封面的方式。",
+    "checked": "2026-11-29"
+  },
+  "JDRule": {
+    "title": "京东商品运营中心 · 主图视觉规范",
+    "url": "https://pro.jd.com/mall/active/SLULn5voab5iB92t9ZLCDUCTBks/index.html",
+    "basis": "逐幅查看主图介绍、整体规则及首图规则海报。首图可出现在搜索和营销位；通用方图建议 800×800，文件不超过 3 MB。",
+    "checked": "2026-11-29"
+  },
+  "JDHero": {
+    "title": "京东视觉规范 · 首图规则原图",
+    "url": "https://m.360buyimg.com/babel/jfs/t1/181212/37/38667/131054/65043e9eF333b6fe0/9b91aa08e7a9785a.png",
+    "basis": "首图禁拼接，营销区域不遮商品且不超过 35%。本次首图用单幅无文案。",
+    "checked": "2026-11-29"
+  },
+  "JDGeneral": {
+    "title": "京东视觉规范 · 主图整体规则原图",
+    "url": "https://m.360buyimg.com/babel/jfs/t1/195214/27/37655/59933/65043e8aF09f13568/5331a36d3e3f56fd.png",
+    "basis": "适用于主图组的一般条款，包括真实表达、版权及竞品对比；未规定扶手椅第二机位。",
+    "checked": "2026-11-29"
+  },
+  "PDMerchant": {
+    "title": "拼多多 · 商家管理后台",
+    "url": "https://mms.pinduoduo.com/",
+    "basis": "本次访问跳转到商家登录；未读取家具发布表单。",
+    "checked": "2026-11-29"
+  },
+  "PDLogin": {
+    "title": "多多视频／多多直播 · 身份选择",
+    "url": "https://live.yangkeduo.com/login",
+    "basis": "从创作者入口到达官方登录页面，可见商家、达人、机构三种身份。未见封面编辑界面。",
+    "checked": "2026-11-29"
+  },
+  "WXAd24": {
+    "title": "腾讯广告 · 视频号互选平台内容正式发表",
+    "url": "https://training.tencentads.com/uploads/202406/owOSZqwE_qFRhqg.pdf",
+    "basis": "互选流程展示视频封面、手机预览和发表。仅佐证该商业合作入口，不外推到自然带货视频裁切。",
+    "checked": "2026-11-29"
+  },
+  "SPFeature": {
+    "title": "Shopee 新加坡 · Shopee Video Features",
+    "url": "https://help.shopee.sg/portal/10/article/171645-Shopee-Video-Features",
+    "basis": "(d) 有 Post Video，(f) 官网页内动图第 1 帧可见 Select Cover；该段还注明 Add Product 仅对 Affiliates 开放。未展示选图来源。",
+    "checked": "2026-11-29"
+  },
+  "LAFeed": {
+    "title": "Lazada SG 卖家中心 · 品牌 Feed 图文帖",
+    "url": "https://sellercenter.lazada.sg/helpcenter/s/faq/knowledge?categoryId=1000028210&flag=tempWebview&hybrid=1&language=null&m_station=BuyerHelp&questionId=1000145753",
+    "basis": "Store Decoration 教程更新于 2024-11-26；图一展示两则多图 Feed 示例，图三展示选品、编辑、预览流程；示例界面较早。",
+    "checked": "2026-11-29"
+  },
+  "LALive": {
+    "title": "Lazada Live · 新加坡卖家入口",
+    "url": "https://live.lazada.sg/app/",
+    "basis": "实际打开到 Singapore / Seller 或 KOL 登录，未进入直播封面编辑。",
+    "checked": "2026-11-29"
+  },
+  "LASell": {
+    "title": "Lazada SG · 卖家入驻说明",
+    "url": "https://www.lazada.sg/sellonlazada?at_iframe=1&hybrid=1&no_webview_showup_reload=true&titleHidden=1&wx_navbar_transparent=true",
+    "basis": "官方说明列出 LazLive 与 Mobile App Feeds 两条渠道。",
+    "checked": "2026-11-29"
+  },
+  "LAUpload": {
+    "title": "Lazada University · 单品上传教程",
+    "url": "https://img-ovs.alicdn.com/other/common/df56485d3855430db3c814a5ed20fceb",
+    "basis": "2023 年区域版教程 Basic Information 明说上传的第一张作为商品主图；推广位另有素材。站点当下家具限制未公开。",
+    "checked": "2026-11-29"
+  },
+  "TEV2": {
+    "title": "Temu 美国开发者站 · Add Products Guide V2.0",
+    "url": "https://partner-us.temu.com/documentation?menu_code=fb16b05f7a904765aac4af3a24b87d4a&sub_menu_code=cdd090e4d661421fbed46e97310c555a",
+    "basis": "第 4 节 SKU images：按 catType 分流。非服饰轮播为方形，两边至少 800 px，大小不超过 3 MB，可用 JPEG/JPG/PNG。",
+    "checked": "2026-11-29"
+  },
+  "TEV3": {
+    "title": "Temu 美国开发者站 · 商品发布 V3 指南",
+    "url": "https://partner-us.temu.com/documentation?menu_code=fb16b05f7a904765aac4af3a24b87d4a&sub_menu_code=5f8078c3809146e29e2b26de4f98ac08",
+    "basis": "2026-08-04 版本。goodsCarouselImage 及 SKU images 各最多 10 张，detailImage 最多 50 张。这里只使用商品图片字段作为证据。",
+    "checked": "2026-11-29"
+  },
+  "OZExternal": {
+    "title": "Ozon 帮助 · Ozon Тренды 发帖流程",
+    "url": "https://docs.ozon.ru/common/aktsii-bally-i-bonusy/points-referral/",
+    "basis": "发布到公开的 Telegram、MAX、VK 或 Дзен 频道，再回传帖子链接。明确是站外推荐计划。",
+    "checked": "2026-11-29"
+  },
+  "OZVK": {
+    "title": "Ozon Seller · 通过 VK 创作者推广",
+    "url": "https://seller.ozon.ru/media/boost/vneshnee-prodvizhenie-novyj-instrument-dlya-prodavcov-na-ozon/",
+    "basis": "卖家可从后台发起，内容发布在 VK；非 Ozon 站内静态封面。",
+    "checked": "2026-11-29"
+  },
+  "WXpromo": {
+    "title": "微信支持 · 商品推广内容创作方向及规则指南",
+    "url": "https://support.weixin.qq.com/cgi-bin/mmsupportacctnodeweb-bin/pages/0XBk9tbwJME1GifU",
+    "basis": "第一节及第三节第 5 项。直接读到带货内容范围和封面示例。",
+    "checked": "2026-11-29"
+  },
+  "GGarticle": {
+    "title": "淘宝开放平台 · 逛逛图文内容发布",
+    "url": "https://developer.alibaba.com/docs/api.htm?apiId=57740",
+    "basis": "ArticlePublishDto 的 image_resource_ids、title、items 及 channel。",
+    "checked": "2026-11-29"
+  },
+  "GGimage": {
+    "title": "淘宝开放平台 · 逛逛图片资源上传",
+    "url": "https://developer.alibaba.com/docs/api.htm?apiId=58054",
+    "basis": "请求参数提供文件类型与图片字节流。",
+    "checked": "2026-11-29"
+  },
+  "PDrules": {
+    "title": "拼多多规则中心 · 商品及信息发布通则",
+    "url": "https://mms.pinduoduo.com/other/rule?id=168",
+    "basis": "直接读取公开页面第 6.1–6.6 条和第 16.2 条日期。",
+    "checked": "2026-11-29"
+  },
+  "PDspam": {
+    "title": "拼多多规则中心 · 滥发信息处理规则",
+    "url": "https://mms.pinduoduo.com/other/rule?id=169",
+    "basis": "第 3 至 5 节涵盖虚假宣传和商品要素不一致。",
+    "checked": "2026-11-29"
+  },
+  "TBworkflow": {
+    "title": "淘宝开放平台 · 商品发布流程",
+    "url": "https://developer.alibaba.com/docs/doc.htm?articleId=119447&docType=1&treeId=780",
+    "basis": "发布规则获取及图片上传步骤；未含家具叶子类目返回值。",
+    "checked": "2026-11-29"
+  },
+  "LAshow": {
+    "title": "Lazada University · 商品图字段教程",
+    "url": "https://img-ovs.alicdn.com/other/common/da5885a5632047fa8d7e676257a27f54",
+    "basis": "图片操作章节，对比商品级、SKU 级及 Showcase Image。",
+    "checked": "2026-11-29"
+  },
+  "OZreview": {
+    "title": "Ozon Seller · 首批买家评价及站内测评流",
+    "url": "https://seller.ozon.ru/media/news/sbor-pervyh-otzyvov-stal-vygodnee/",
+    "basis": "2026-10-26。评价作者、详情卡置顶及 App 内竖屏测评流。",
+    "checked": "2026-11-29"
+  },
+  "WBcard": {
+    "title": "Wildberries · Как создать карточку товара",
+    "url": "https://seller.wildberries.ru/instructions/ru/ru/material/how-to-create-card",
+    "checked": "2026-12-01"
+  }
+}
