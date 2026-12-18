@@ -1,0 +1,152 @@
+[
+  {
+    "platform": "wechat-shop",
+    "slot": "hero",
+    "grade": "正文"
+  },
+  {
+    "platform": "wechat-shop",
+    "slot": "gallery",
+    "grade": "正文"
+  },
+  {
+    "platform": "wechat-shop",
+    "slot": "content_cover",
+    "grade": "正文"
+  },
+  {
+    "platform": "xiaohongshu",
+    "slot": "hero",
+    "grade": "正文"
+  },
+  {
+    "platform": "xiaohongshu",
+    "slot": "gallery",
+    "grade": "正文"
+  },
+  {
+    "platform": "xiaohongshu",
+    "slot": "content_cover",
+    "grade": "正文"
+  },
+  {
+    "platform": "taobao",
+    "slot": "hero",
+    "grade": "旁证"
+  },
+  {
+    "platform": "taobao",
+    "slot": "gallery",
+    "grade": "旁证"
+  },
+  {
+    "platform": "taobao",
+    "slot": "content_cover",
+    "grade": "旁证"
+  },
+  {
+    "platform": "tmall",
+    "slot": "hero",
+    "grade": "正文"
+  },
+  {
+    "platform": "tmall",
+    "slot": "gallery",
+    "grade": "正文"
+  },
+  {
+    "platform": "tmall",
+    "slot": "content_cover",
+    "grade": "正文"
+  },
+  {
+    "platform": "jd",
+    "slot": "hero",
+    "grade": "正文"
+  },
+  {
+    "platform": "jd",
+    "slot": "gallery",
+    "grade": "正文"
+  },
+  {
+    "platform": "jd",
+    "slot": "content_cover",
+    "grade": "正文"
+  },
+  {
+    "platform": "pinduoduo",
+    "slot": "hero",
+    "grade": "正文"
+  },
+  {
+    "platform": "pinduoduo",
+    "slot": "gallery",
+    "grade": "正文"
+  },
+  {
+    "platform": "pinduoduo",
+    "slot": "content_cover",
+    "grade": "旁证"
+  },
+  {
+    "platform": "temu",
+    "slot": "hero",
+    "grade": "旁证"
+  },
+  {
+    "platform": "temu",
+    "slot": "gallery",
+    "grade": "正文"
+  },
+  {
+    "platform": "temu",
+    "slot": "content_cover",
+    "grade": "待核"
+  },
+  {
+    "platform": "shopee",
+    "slot": "hero",
+    "grade": "正文"
+  },
+  {
+    "platform": "shopee",
+    "slot": "gallery",
+    "grade": "正文"
+  },
+  {
+    "platform": "shopee",
+    "slot": "content_cover",
+    "grade": "正文"
+  },
+  {
+    "platform": "lazada",
+    "slot": "hero",
+    "grade": "旁证"
+  },
+  {
+    "platform": "lazada",
+    "slot": "gallery",
+    "grade": "正文"
+  },
+  {
+    "platform": "lazada",
+    "slot": "content_cover",
+    "grade": "旁证"
+  },
+  {
+    "platform": "ozon",
+    "slot": "hero",
+    "grade": "正文"
+  },
+  {
+    "platform": "ozon",
+    "slot": "gallery",
+    "grade": "正文"
+  },
+  {
+    "platform": "ozon",
+    "slot": "content_cover",
+    "grade": "待核"
+  }
+]
