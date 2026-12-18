@@ -1,0 +1,1122 @@
+{
+  "schema_version": "1.0",
+  "template_count": 25,
+  "example_prompt_count": 0,
+  "example_image_count": 0,
+  "templates_with_example_images": 0,
+  "cases": [
+    {
+      "id": "hero-image",
+      "number": 1,
+      "name": "单品正面与轮廓",
+      "slots": [
+        "hero",
+        "gallery",
+        "detail"
+      ],
+      "styles": [
+        "纯色棚拍",
+        "目录摄影"
+      ],
+      "composition_ids": [
+        "T07"
+      ],
+      "mapping_note": "可用位置还需与市场和平台规则交叉检查。",
+      "has_text": false,
+      "needs_collage": false,
+      "requirements": [
+        "product_identity",
+        "product_reference"
+      ],
+      "fact_checks": [
+        "缩成列表图后能否辨明轮廓与款色？",
+        "原厂标识、扣件和数量是否与选中商品相符？"
+      ],
+      "prompt_path": "templates/01-hero-image.json",
+      "prompt_format": "json.prompt_template",
+      "variable_names": [
+        "product_description"
+      ],
+      "image_path": "",
+      "image_paths": [],
+      "example_prompt_paths": [],
+      "sample_status": "template_only",
+      "source": {
+        "collection": "ecommerce-visual-workflow",
+        "variant": "public",
+        "version": "1.7.0"
+      },
+      "sample_fact_policy": "示例字段仅解释写法，须换成本次选定款式的实际资料。"
+    },
+    {
+      "id": "lifestyle-scene",
+      "number": 2,
+      "name": "日常使用环境",
+      "slots": [
+        "gallery",
+        "detail",
+        "content_cover"
+      ],
+      "styles": [
+        "情境摄影",
+        "自然光"
+      ],
+      "composition_ids": [
+        "T08"
+      ],
+      "mapping_note": "可用位置还需与市场和平台规则交叉检查。",
+      "has_text": false,
+      "needs_collage": false,
+      "requirements": [
+        "product_identity",
+        "product_reference"
+      ],
+      "fact_checks": [
+        "透视与接触阴影能否解释摆放位置？",
+        "是否会把场景道具误认成赠品？"
+      ],
+      "prompt_path": "templates/02-lifestyle-scene.json",
+      "prompt_format": "json.prompt_template",
+      "variable_names": [
+        "composition_style",
+        "mood_description",
+        "product_description",
+        "scene_description",
+        "time_of_day"
+      ],
+      "image_path": "",
+      "image_paths": [],
+      "example_prompt_paths": [],
+      "sample_status": "template_only",
+      "source": {
+        "collection": "ecommerce-visual-workflow",
+        "variant": "public",
+        "version": "1.7.0"
+      },
+      "sample_fact_policy": "示例字段仅解释写法，须换成本次选定款式的实际资料。"
+    },
+    {
+      "id": "flat-lay",
+      "number": 3,
+      "name": "俯拍与随身搭配",
+      "slots": [
+        "gallery",
+        "detail",
+        "content_cover"
+      ],
+      "styles": [
+        "俯视静物",
+        "平面陈列"
+      ],
+      "composition_ids": [
+        "T11"
+      ],
+      "mapping_note": "可用位置还需与市场和平台规则交叉检查。",
+      "has_text": false,
+      "needs_collage": false,
+      "requirements": [
+        "product_identity",
+        "product_reference"
+      ],
+      "fact_checks": [
+        "摊开位置是否遮住开口与结构？",
+        "配色是否只改变背景与布景？"
+      ],
+      "prompt_path": "templates/03-flat-lay.json",
+      "prompt_format": "json.prompt_template",
+      "variable_names": [
+        "background_material",
+        "color_scheme",
+        "product_description",
+        "prop_list"
+      ],
+      "image_path": "",
+      "image_paths": [],
+      "example_prompt_paths": [],
+      "sample_status": "template_only",
+      "source": {
+        "collection": "ecommerce-visual-workflow",
+        "variant": "public",
+        "version": "1.7.0"
+      },
+      "sample_fact_policy": "示例字段仅解释写法，须换成本次选定款式的实际资料。"
+    },
+    {
+      "id": "detail-macro",
+      "number": 4,
+      "name": "结构与表面近看",
+      "slots": [
+        "gallery",
+        "detail"
+      ],
+      "styles": [
+        "微距",
+        "工艺特写"
+      ],
+      "composition_ids": [
+        "T09"
+      ],
+      "mapping_note": "可用位置还需与市场和平台规则交叉检查。",
+      "has_text": false,
+      "needs_collage": false,
+      "requirements": [
+        "product_identity",
+        "product_reference"
+      ],
+      "fact_checks": [
+        "局部是否来自当前款式？",
+        "纹理、针脚和边缘是否能回到原照核对？"
+      ],
+      "prompt_path": "templates/04-detail-macro.json",
+      "prompt_format": "json.prompt_template",
+      "variable_names": [
+        "camera_setup",
+        "focus_area",
+        "lighting_style",
+        "product_description",
+        "texture_description"
+      ],
+      "image_path": "",
+      "image_paths": [],
+      "example_prompt_paths": [],
+      "sample_status": "template_only",
+      "source": {
+        "collection": "ecommerce-visual-workflow",
+        "variant": "public",
+        "version": "1.7.0"
+      },
+      "sample_fact_policy": "示例字段仅解释写法，须换成本次选定款式的实际资料。"
+    },
+    {
+      "id": "poster-banner",
+      "number": 5,
+      "name": "优惠信息与商品同屏",
+      "slots": [
+        "detail",
+        "content_cover"
+      ],
+      "styles": [
+        "促销海报",
+        "活动横幅"
+      ],
+      "composition_ids": [
+        "T08"
+      ],
+      "mapping_note": "可用位置还需与市场和平台规则交叉检查。",
+      "has_text": true,
+      "needs_collage": false,
+      "requirements": [
+        "product_identity",
+        "product_reference",
+        "promotion_terms"
+      ],
+      "fact_checks": [
+        "标题、副题、价格与行动语是否逐行相符？",
+        "限购人群、币种、活动时间和库存是否已经核准？"
+      ],
+      "prompt_path": "templates/05-poster-banner.json",
+      "prompt_format": "json.prompt_template",
+      "variable_names": [
+        "background_description",
+        "cta_text",
+        "headline_text",
+        "price_info",
+        "product_description",
+        "subtitle_text",
+        "visual_style"
+      ],
+      "image_path": "",
+      "image_paths": [],
+      "example_prompt_paths": [],
+      "sample_status": "template_only",
+      "source": {
+        "collection": "ecommerce-visual-workflow",
+        "variant": "public",
+        "version": "1.7.0"
+      },
+      "sample_fact_policy": "示例字段仅解释写法，须换成本次选定款式的实际资料。"
+    },
+    {
+      "id": "social-media",
+      "number": 6,
+      "name": "信息流封面",
+      "slots": [
+        "content_cover",
+        "gallery",
+        "detail"
+      ],
+      "styles": [
+        "小屏构图",
+        "内容卡片"
+      ],
+      "composition_ids": [
+        "T08",
+        "T17"
+      ],
+      "mapping_note": "可用位置还需与市场和平台规则交叉检查。",
+      "has_text": true,
+      "needs_collage": false,
+      "requirements": [
+        "product_identity",
+        "product_reference"
+      ],
+      "fact_checks": [
+        "缩略图裁切后商品标识是否仍清楚？",
+        "装饰会不会被读成平台按钮或评级？"
+      ],
+      "prompt_path": "templates/06-social-media.json",
+      "prompt_format": "json.prompt_template",
+      "variable_names": [
+        "overlay_elements",
+        "platform_style",
+        "product_description"
+      ],
+      "image_path": "",
+      "image_paths": [],
+      "example_prompt_paths": [],
+      "sample_status": "template_only",
+      "source": {
+        "collection": "ecommerce-visual-workflow",
+        "variant": "public",
+        "version": "1.7.0"
+      },
+      "sample_fact_policy": "示例字段仅解释写法，须换成本次选定款式的实际资料。"
+    },
+    {
+      "id": "ugc-style",
+      "number": 7,
+      "name": "手持记录感示意",
+      "slots": [
+        "gallery",
+        "detail",
+        "content_cover"
+      ],
+      "styles": [
+        "手持视角",
+        "生活记录"
+      ],
+      "composition_ids": [
+        "T08"
+      ],
+      "mapping_note": "可用位置还需与市场和平台规则交叉检查。",
+      "has_text": false,
+      "needs_collage": false,
+      "requirements": [
+        "product_identity",
+        "product_reference"
+      ],
+      "fact_checks": [
+        "握持方式和尺寸比例是否自然？",
+        "情境示意是否容易被当作真实评价？"
+      ],
+      "prompt_path": "templates/07-ugc-style.json",
+      "prompt_format": "json.prompt_template",
+      "variable_names": [
+        "product_description"
+      ],
+      "image_path": "",
+      "image_paths": [],
+      "example_prompt_paths": [],
+      "sample_status": "template_only",
+      "source": {
+        "collection": "ecommerce-visual-workflow",
+        "variant": "public",
+        "version": "1.7.0"
+      },
+      "sample_fact_policy": "示例字段仅解释写法，须换成本次选定款式的实际资料。"
+    },
+    {
+      "id": "model-showcase",
+      "number": 8,
+      "name": "人物穿用展示",
+      "slots": [
+        "hero",
+        "gallery",
+        "detail",
+        "content_cover"
+      ],
+      "styles": [
+        "穿搭示范",
+        "人物摄影"
+      ],
+      "composition_ids": [
+        "T08",
+        "T16"
+      ],
+      "mapping_note": "可用位置还需与市场和平台规则交叉检查。",
+      "has_text": false,
+      "needs_collage": false,
+      "requirements": [
+        "product_identity",
+        "product_reference"
+      ],
+      "fact_checks": [
+        "服装省道、长度和配件是否保持？",
+        "人物肖像和场景使用范围是否已确认？"
+      ],
+      "prompt_path": "templates/08-model-showcase.json",
+      "prompt_format": "json.prompt_template",
+      "variable_names": [
+        "camera_setup",
+        "expression_description",
+        "person_description",
+        "product_description"
+      ],
+      "image_path": "",
+      "image_paths": [],
+      "example_prompt_paths": [],
+      "sample_status": "template_only",
+      "source": {
+        "collection": "ecommerce-visual-workflow",
+        "variant": "public",
+        "version": "1.7.0"
+      },
+      "sample_fact_policy": "示例字段仅解释写法，须换成本次选定款式的实际资料。"
+    },
+    {
+      "id": "before-after",
+      "number": 9,
+      "name": "同条件状态对照",
+      "slots": [
+        "gallery",
+        "detail"
+      ],
+      "styles": [
+        "并列对照",
+        "状态说明"
+      ],
+      "composition_ids": [
+        "T03"
+      ],
+      "mapping_note": "可用位置还需与市场和平台规则交叉检查。",
+      "has_text": true,
+      "needs_collage": true,
+      "requirements": [
+        "product_identity",
+        "product_reference",
+        "matched_comparison_evidence"
+      ],
+      "fact_checks": [
+        "画面差异是否只有记录中的变化？",
+        "前后对象、镜头、光线及数据条件是否相同？"
+      ],
+      "prompt_path": "templates/09-before-after.json",
+      "prompt_format": "json.prompt_template",
+      "variable_names": [
+        "after_description",
+        "before_description",
+        "data_points",
+        "product_description"
+      ],
+      "image_path": "",
+      "image_paths": [],
+      "example_prompt_paths": [],
+      "sample_status": "template_only",
+      "source": {
+        "collection": "ecommerce-visual-workflow",
+        "variant": "public",
+        "version": "1.7.0"
+      },
+      "sample_fact_policy": "示例字段仅解释写法，须换成本次选定款式的实际资料。"
+    },
+    {
+      "id": "packaging",
+      "number": 10,
+      "name": "拆包与随货清单",
+      "slots": [
+        "gallery",
+        "detail"
+      ],
+      "styles": [
+        "开箱",
+        "清单陈列"
+      ],
+      "composition_ids": [
+        "T12"
+      ],
+      "mapping_note": "可用位置还需与市场和平台规则交叉检查。",
+      "has_text": false,
+      "needs_collage": false,
+      "requirements": [
+        "product_identity",
+        "product_reference",
+        "packaging_contents"
+      ],
+      "fact_checks": [
+        "外包装示意图是否被重复画成实物？",
+        "逐项清点商品、包装和随附件能否对上清单？"
+      ],
+      "prompt_path": "templates/10-packaging.json",
+      "prompt_format": "json.prompt_template",
+      "variable_names": [
+        "packaging_components",
+        "product_description"
+      ],
+      "image_path": "",
+      "image_paths": [],
+      "example_prompt_paths": [],
+      "sample_status": "template_only",
+      "source": {
+        "collection": "ecommerce-visual-workflow",
+        "variant": "public",
+        "version": "1.7.0"
+      },
+      "sample_fact_policy": "示例字段仅解释写法，须换成本次选定款式的实际资料。"
+    },
+    {
+      "id": "infographic",
+      "number": 11,
+      "name": "部位与功能标注",
+      "slots": [
+        "gallery",
+        "detail"
+      ],
+      "styles": [
+        "标注说明",
+        "结构导读"
+      ],
+      "composition_ids": [
+        "T06"
+      ],
+      "mapping_note": "可用位置还需与市场和平台规则交叉检查。",
+      "has_text": true,
+      "needs_collage": false,
+      "requirements": [
+        "product_identity",
+        "product_reference",
+        "feature_evidence"
+      ],
+      "fact_checks": [
+        "每个标记是否准确指向实物？",
+        "所有数字或特性是否有对应凭证？"
+      ],
+      "prompt_path": "templates/11-infographic.json",
+      "prompt_format": "json.prompt_template",
+      "variable_names": [
+        "brand_colors",
+        "data_elements",
+        "feature_list",
+        "product_description"
+      ],
+      "image_path": "",
+      "image_paths": [],
+      "example_prompt_paths": [],
+      "sample_status": "template_only",
+      "source": {
+        "collection": "ecommerce-visual-workflow",
+        "variant": "public",
+        "version": "1.7.0"
+      },
+      "sample_fact_policy": "示例字段仅解释写法，须换成本次选定款式的实际资料。"
+    },
+    {
+      "id": "creative-concept",
+      "number": 12,
+      "name": "概念场景与视觉联想",
+      "slots": [
+        "detail",
+        "content_cover"
+      ],
+      "styles": [
+        "创意静物",
+        "抽象背景"
+      ],
+      "composition_ids": [
+        "T08"
+      ],
+      "mapping_note": "可用位置还需与市场和平台规则交叉检查。",
+      "has_text": false,
+      "needs_collage": false,
+      "requirements": [
+        "product_identity",
+        "product_reference"
+      ],
+      "fact_checks": [
+        "移除氛围元素后主体是否仍与实拍一致？",
+        "特效是否暗示未经确认的功效？"
+      ],
+      "prompt_path": "templates/12-creative-concept.json",
+      "prompt_format": "json.prompt_template",
+      "variable_names": [
+        "art_style",
+        "bold_palette",
+        "creative_concept",
+        "product_description",
+        "special_effects"
+      ],
+      "image_path": "",
+      "image_paths": [],
+      "example_prompt_paths": [],
+      "sample_status": "template_only",
+      "source": {
+        "collection": "ecommerce-visual-workflow",
+        "variant": "public",
+        "version": "1.7.0"
+      },
+      "sample_fact_policy": "示例字段仅解释写法，须换成本次选定款式的实际资料。"
+    },
+    {
+      "id": "size-spec",
+      "number": 13,
+      "name": "尺寸位置与操作提示",
+      "slots": [
+        "gallery",
+        "detail"
+      ],
+      "styles": [
+        "尺寸图",
+        "步骤说明"
+      ],
+      "composition_ids": [
+        "T14"
+      ],
+      "mapping_note": "可用位置还需与市场和平台规则交叉检查。",
+      "has_text": true,
+      "needs_collage": false,
+      "requirements": [
+        "product_identity",
+        "product_reference",
+        "measured_dimensions",
+        "usage_instructions"
+      ],
+      "fact_checks": [
+        "包装尺寸和商品尺寸是否分清？",
+        "尺寸起止点、尺码、轴名、数值和操作顺序能否逐项核对？"
+      ],
+      "prompt_path": "templates/13-size-spec.json",
+      "prompt_format": "json.prompt_template",
+      "variable_names": [
+        "additional_info",
+        "product_description",
+        "size_annotations",
+        "usage_steps"
+      ],
+      "image_path": "",
+      "image_paths": [],
+      "example_prompt_paths": [],
+      "sample_status": "template_only",
+      "source": {
+        "collection": "ecommerce-visual-workflow",
+        "variant": "public",
+        "version": "1.7.0"
+      },
+      "sample_fact_policy": "示例字段仅解释写法，须换成本次选定款式的实际资料。"
+    },
+    {
+      "id": "multi-product",
+      "number": 14,
+      "name": "套装与款式区分",
+      "slots": [
+        "hero",
+        "gallery",
+        "detail"
+      ],
+      "styles": [
+        "套组陈列",
+        "选款"
+      ],
+      "composition_ids": [
+        "T11"
+      ],
+      "mapping_note": "可用位置还需与市场和平台规则交叉检查。",
+      "has_text": false,
+      "needs_collage": false,
+      "requirements": [
+        "product_identity",
+        "product_reference",
+        "package_or_variant_manifest"
+      ],
+      "fact_checks": [
+        "套装和不同选项是否有清晰区分？",
+        "颜色、数量和包装层级是否与清单相符？"
+      ],
+      "prompt_path": "templates/14-multi-product.json",
+      "prompt_format": "json.prompt_template",
+      "variable_names": [
+        "background_description",
+        "decorative_elements",
+        "product_set_description"
+      ],
+      "image_path": "",
+      "image_paths": [],
+      "example_prompt_paths": [],
+      "sample_status": "template_only",
+      "source": {
+        "collection": "ecommerce-visual-workflow",
+        "variant": "public",
+        "version": "1.7.0"
+      },
+      "sample_fact_policy": "示例字段仅解释写法，须换成本次选定款式的实际资料。"
+    },
+    {
+      "id": "livestream",
+      "number": 15,
+      "name": "演示环节预告",
+      "slots": [
+        "content_cover"
+      ],
+      "styles": [
+        "开播预告",
+        "实物示范"
+      ],
+      "composition_ids": [
+        "T08"
+      ],
+      "mapping_note": "可用位置还需与市场和平台规则交叉检查。",
+      "has_text": true,
+      "needs_collage": false,
+      "requirements": [
+        "product_identity",
+        "product_reference"
+      ],
+      "fact_checks": [
+        "横竖入口和直播权限是否匹配？",
+        "演示动作、预告文字、主持人身份是否与实际安排相符？"
+      ],
+      "prompt_path": "templates/15-livestream.json",
+      "prompt_format": "json.prompt_template",
+      "variable_names": [
+        "host_description",
+        "product_demonstration"
+      ],
+      "image_path": "",
+      "image_paths": [],
+      "example_prompt_paths": [],
+      "sample_status": "template_only",
+      "source": {
+        "collection": "ecommerce-visual-workflow",
+        "variant": "public",
+        "version": "1.7.0"
+      },
+      "sample_fact_policy": "示例字段仅解释写法，须换成本次选定款式的实际资料。"
+    },
+    {
+      "id": "try-on-virtual",
+      "number": 16,
+      "name": "穿戴效果预览",
+      "slots": [
+        "gallery",
+        "detail",
+        "content_cover"
+      ],
+      "styles": [
+        "数字试穿",
+        "搭配"
+      ],
+      "composition_ids": [
+        "T08"
+      ],
+      "mapping_note": "可用位置还需与市场和平台规则交叉检查。",
+      "has_text": false,
+      "needs_collage": false,
+      "requirements": [
+        "product_identity",
+        "product_reference"
+      ],
+      "fact_checks": [
+        "穿戴接触点、织物褶皱和遮挡关系是否合理？",
+        "预览是否避免把示意效果当作合身承诺？"
+      ],
+      "prompt_path": "templates/16-try-on-virtual.json",
+      "prompt_format": "json.prompt_template",
+      "variable_names": [
+        "detailed_scene",
+        "mood_and_lighting",
+        "product_description",
+        "scene_type"
+      ],
+      "image_path": "",
+      "image_paths": [],
+      "example_prompt_paths": [],
+      "sample_status": "template_only",
+      "source": {
+        "collection": "ecommerce-visual-workflow",
+        "variant": "public",
+        "version": "1.7.0"
+      },
+      "sample_fact_policy": "示例字段仅解释写法，须换成本次选定款式的实际资料。"
+    },
+    {
+      "id": "exploded-view",
+      "number": 17,
+      "name": "组件顺序与连接关系",
+      "slots": [
+        "gallery",
+        "detail"
+      ],
+      "styles": [
+        "分解示意",
+        "结构解读"
+      ],
+      "composition_ids": [],
+      "mapping_note": "目标图位必须显式允许此独立模板。",
+      "has_text": true,
+      "needs_collage": false,
+      "requirements": [
+        "product_identity",
+        "product_reference",
+        "component_diagram"
+      ],
+      "fact_checks": [
+        "组件数量和方向是否逐一符合结构图？",
+        "是否错误暗示用户可自行拆卸？"
+      ],
+      "prompt_path": "templates/17-exploded-view.json",
+      "prompt_format": "json.prompt_template",
+      "variable_names": [
+        "component_list",
+        "product_description"
+      ],
+      "image_path": "",
+      "image_paths": [],
+      "example_prompt_paths": [],
+      "sample_status": "template_only",
+      "source": {
+        "collection": "ecommerce-visual-workflow",
+        "variant": "public",
+        "version": "1.7.0"
+      },
+      "sample_fact_policy": "示例字段仅解释写法，须换成本次选定款式的实际资料。"
+    },
+    {
+      "id": "ghost-mannequin",
+      "number": 18,
+      "name": "空身服装内外结构",
+      "slots": [
+        "hero",
+        "gallery",
+        "detail"
+      ],
+      "styles": [
+        "服装立体陈列",
+        "无模特"
+      ],
+      "composition_ids": [
+        "T07"
+      ],
+      "mapping_note": "可用位置还需与市场和平台规则交叉检查。",
+      "has_text": false,
+      "needs_collage": false,
+      "requirements": [
+        "product_identity",
+        "product_reference",
+        "garment_inside_reference"
+      ],
+      "fact_checks": [
+        "领口、袖口和内里是否均有实物依据？",
+        "移除支撑后有没有误补空隙、标签或里布？"
+      ],
+      "prompt_path": "templates/18-ghost-mannequin.json",
+      "prompt_format": "json.prompt_template",
+      "variable_names": [
+        "product_description"
+      ],
+      "image_path": "",
+      "image_paths": [],
+      "example_prompt_paths": [],
+      "sample_status": "template_only",
+      "source": {
+        "collection": "ecommerce-visual-workflow",
+        "variant": "public",
+        "version": "1.7.0"
+      },
+      "sample_fact_policy": "示例字段仅解释写法，须换成本次选定款式的实际资料。"
+    },
+    {
+      "id": "multi-angle-grid",
+      "number": 19,
+      "name": "同款多视角对读",
+      "slots": [
+        "gallery",
+        "detail"
+      ],
+      "styles": [
+        "方格对照",
+        "同款实拍"
+      ],
+      "composition_ids": [],
+      "mapping_note": "目标图位必须显式允许此独立模板。",
+      "has_text": false,
+      "needs_collage": true,
+      "requirements": [
+        "product_identity",
+        "product_reference",
+        "distinct_angle_photos"
+      ],
+      "fact_checks": [
+        "每格是否都对应独立原照？",
+        "视角、标签朝向和拍摄对象是否一致？"
+      ],
+      "prompt_path": "templates/19-multi-angle-grid.json",
+      "prompt_format": "json.prompt_template",
+      "variable_names": [
+        "product_description"
+      ],
+      "image_path": "",
+      "image_paths": [],
+      "example_prompt_paths": [],
+      "sample_status": "template_only",
+      "source": {
+        "collection": "ecommerce-visual-workflow",
+        "variant": "public",
+        "version": "1.7.0"
+      },
+      "sample_fact_policy": "示例字段仅解释写法，须换成本次选定款式的实际资料。"
+    },
+    {
+      "id": "magazine-editorial",
+      "number": 20,
+      "name": "专题页主视觉",
+      "slots": [
+        "content_cover",
+        "detail"
+      ],
+      "styles": [
+        "专题摄影",
+        "编辑排版"
+      ],
+      "composition_ids": [
+        "T08"
+      ],
+      "mapping_note": "可用位置还需与市场和平台规则交叉检查。",
+      "has_text": true,
+      "needs_collage": false,
+      "requirements": [
+        "product_identity",
+        "product_reference"
+      ],
+      "fact_checks": [
+        "编辑式留白与标题长度是否匹配？",
+        "是否出现未经许可的刊名或推荐语？"
+      ],
+      "prompt_path": "templates/20-magazine-editorial.json",
+      "prompt_format": "json.prompt_template",
+      "variable_names": [
+        "product_description"
+      ],
+      "image_path": "",
+      "image_paths": [],
+      "example_prompt_paths": [],
+      "sample_status": "template_only",
+      "source": {
+        "collection": "ecommerce-visual-workflow",
+        "variant": "public",
+        "version": "1.7.0"
+      },
+      "sample_fact_policy": "示例字段仅解释写法，须换成本次选定款式的实际资料。"
+    },
+    {
+      "id": "seasonal-campaign",
+      "number": 21,
+      "name": "节令主题组画",
+      "slots": [
+        "content_cover",
+        "detail"
+      ],
+      "styles": [
+        "季节陈列",
+        "组画"
+      ],
+      "composition_ids": [],
+      "mapping_note": "目标图位必须显式允许此独立模板。",
+      "has_text": false,
+      "needs_collage": true,
+      "requirements": [
+        "product_identity",
+        "product_reference"
+      ],
+      "fact_checks": [
+        "季节氛围是否只作用于布景？",
+        "辅助画面会不会让人误以为多件同售？"
+      ],
+      "prompt_path": "templates/21-seasonal-campaign.json",
+      "prompt_format": "json.prompt_template",
+      "variable_names": [
+        "product_description"
+      ],
+      "image_path": "",
+      "image_paths": [],
+      "example_prompt_paths": [],
+      "sample_status": "template_only",
+      "source": {
+        "collection": "ecommerce-visual-workflow",
+        "variant": "public",
+        "version": "1.7.0"
+      },
+      "sample_fact_policy": "示例字段仅解释写法，须换成本次选定款式的实际资料。"
+    },
+    {
+      "id": "luxury-atmospherics",
+      "number": 22,
+      "name": "低调光影与质感",
+      "slots": [
+        "gallery",
+        "detail",
+        "content_cover"
+      ],
+      "styles": [
+        "暗调静物",
+        "质感特写"
+      ],
+      "composition_ids": [
+        "T08"
+      ],
+      "mapping_note": "可用位置还需与市场和平台规则交叉检查。",
+      "has_text": false,
+      "needs_collage": false,
+      "requirements": [
+        "product_identity",
+        "product_reference"
+      ],
+      "fact_checks": [
+        "高光和透明度是否与材料实拍相符？",
+        "暗部是否保留结构，是否因布景误判材质？"
+      ],
+      "prompt_path": "templates/22-luxury-atmospherics.json",
+      "prompt_format": "json.prompt_template",
+      "variable_names": [
+        "product_description"
+      ],
+      "image_path": "",
+      "image_paths": [],
+      "example_prompt_paths": [],
+      "sample_status": "template_only",
+      "source": {
+        "collection": "ecommerce-visual-workflow",
+        "variant": "public",
+        "version": "1.7.0"
+      },
+      "sample_fact_policy": "示例字段仅解释写法，须换成本次选定款式的实际资料。"
+    },
+    {
+      "id": "device-mockup",
+      "number": 23,
+      "name": "真实屏幕嵌入展示",
+      "slots": [
+        "gallery",
+        "detail",
+        "content_cover"
+      ],
+      "styles": [
+        "设备陈列",
+        "界面预览"
+      ],
+      "composition_ids": [
+        "T08"
+      ],
+      "mapping_note": "可用位置还需与市场和平台规则交叉检查。",
+      "has_text": false,
+      "needs_collage": false,
+      "requirements": [
+        "product_identity",
+        "product_reference",
+        "actual_screen_assets"
+      ],
+      "fact_checks": [
+        "界面版本与设备型号是否一致？",
+        "截图是否获准公开并已去除账号和个人资料？"
+      ],
+      "prompt_path": "templates/23-device-mockup.json",
+      "prompt_format": "json.prompt_template",
+      "variable_names": [
+        "product_description"
+      ],
+      "image_path": "",
+      "image_paths": [],
+      "example_prompt_paths": [],
+      "sample_status": "template_only",
+      "source": {
+        "collection": "ecommerce-visual-workflow",
+        "variant": "public",
+        "version": "1.7.0"
+      },
+      "sample_fact_policy": "示例字段仅解释写法，须换成本次选定款式的实际资料。"
+    },
+    {
+      "id": "storefront",
+      "number": 24,
+      "name": "实际门店与陈列",
+      "slots": [
+        "content_cover",
+        "detail"
+      ],
+      "styles": [
+        "门店摄影",
+        "陈列场景"
+      ],
+      "composition_ids": [
+        "T08"
+      ],
+      "mapping_note": "可用位置还需与市场和平台规则交叉检查。",
+      "has_text": false,
+      "needs_collage": false,
+      "requirements": [
+        "product_identity",
+        "product_reference",
+        "actual_store_assets"
+      ],
+      "fact_checks": [
+        "门店与招牌是否确实属于该商家？",
+        "是否露出路人、车牌或未经核实的经营信息？"
+      ],
+      "prompt_path": "templates/24-storefront.json",
+      "prompt_format": "json.prompt_template",
+      "variable_names": [
+        "business_description"
+      ],
+      "image_path": "",
+      "image_paths": [],
+      "example_prompt_paths": [],
+      "sample_status": "template_only",
+      "source": {
+        "collection": "ecommerce-visual-workflow",
+        "variant": "public",
+        "version": "1.7.0"
+      },
+      "sample_fact_policy": "示例字段仅解释写法，须换成本次选定款式的实际资料。"
+    },
+    {
+      "id": "sports-campaign",
+      "number": 25,
+      "name": "运动中的产品展示",
+      "slots": [
+        "gallery",
+        "detail",
+        "content_cover"
+      ],
+      "styles": [
+        "动作摄影",
+        "户外场景"
+      ],
+      "composition_ids": [
+        "T08"
+      ],
+      "mapping_note": "可用位置还需与市场和平台规则交叉检查。",
+      "has_text": true,
+      "needs_collage": false,
+      "requirements": [
+        "product_identity",
+        "product_reference"
+      ],
+      "fact_checks": [
+        "身体发力、重心和接触位置是否可信？",
+        "动感表达会不会暗示安全等级或性能提升？"
+      ],
+      "prompt_path": "templates/25-sports-campaign.json",
+      "prompt_format": "json.prompt_template",
+      "variable_names": [
+        "product_description"
+      ],
+      "image_path": "",
+      "image_paths": [],
+      "example_prompt_paths": [],
+      "sample_status": "template_only",
+      "source": {
+        "collection": "ecommerce-visual-workflow",
+        "variant": "public",
+        "version": "1.7.0"
+      },
+      "sample_fact_policy": "示例字段仅解释写法，须换成本次选定款式的实际资料。"
+    }
+  ]
+}
