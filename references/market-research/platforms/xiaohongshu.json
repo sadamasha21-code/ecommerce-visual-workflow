@@ -1,0 +1,1567 @@
+{
+  "channel": {
+    "name": "小红书",
+    "region": "中国大陆",
+    "ids": [
+      "C01",
+      "C05",
+      "C06",
+      "C08",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C22",
+      "C33",
+      "C38",
+      "C47",
+      "C49",
+      "C51",
+      "C52",
+      "C65",
+      "C66"
+    ],
+    "logic": "透明壳的手持斜角把开孔讲清；彩妆看同光试色，饰品看真实佩戴尺度。",
+    "slot": "把笔记封面的体验问题与商品卡的款式识别分别设计。单图不能推断整个笔记或轮播顺序。",
+    "gap": "10 个优先组合仍缺可追溯的对应商品。赋刻正装可核历史店内页面截图，当前同款店内轮播待核。",
+    "nav": "https://school.xiaohongshu.com/",
+    "sampleids": [
+      "XH2",
+      "XH3",
+      "XHS-R2-11",
+      "XHS-R2-14",
+      "XHS-R2-17",
+      "XHS-R2-51",
+      "XHS-R2-05",
+      "XHS-R2-06",
+      "XHS-R3-05H",
+      "XHS-R3-33",
+      "XHS-R3-33B",
+      "XHS-R3-47A",
+      "XHS-R3-47B",
+      "XHS-R3-47D",
+      "XHS-R3-06N",
+      "XHS-R3-15",
+      "X05-R4",
+      "X66-R4",
+      "XH5-08",
+      "XH5-16",
+      "XH6-18"
+    ],
+    "levels": {
+      "跨平台借鉴": 10,
+      "商品图": 8,
+      "旁证图": 4,
+      "文字佐证": 1
+    }
+  },
+  "combinations": [
+    {
+      "platform": "小红书",
+      "rid": "C01",
+      "group": "孕哺与母婴",
+      "name": "哺乳文胸",
+      "level": "跨平台借鉴",
+      "same": [],
+      "other": [
+        "SP2"
+      ],
+      "hero": "正面半身，肩带、两扣和下围完整，肤色与内衣有明暗反差",
+      "seq": "同机位开／合扣→背扣调节→内侧衬垫→测量与选码",
+      "check": "扣型、中心褶、背扣行列、配色、当前尺表逐项按样衣复核"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C05",
+      "group": "服装",
+      "name": "吊带／修身连衣裙",
+      "level": "商品图",
+      "same": [
+        "XHS-R3-05H",
+        "X05-R4"
+      ],
+      "other": [
+        "SP7",
+        "TB3"
+      ],
+      "hero": "正面站姿交代领口、腰线和裙摆",
+      "seq": "斜侧全身→腰带与褶量近景",
+      "check": "不拉长腿；色差、里衬和开衩按所选变体"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C06",
+      "group": "服装",
+      "name": "牛仔裤／直筒裤",
+      "level": "商品图",
+      "same": [
+        "XHS-R3-06N",
+        "XHS-R2-06"
+      ],
+      "other": [
+        "JEAN"
+      ],
+      "hero": "全身站姿保留腰到鞋，注意上衣衣摆的遮挡",
+      "seq": "转身与坐姿看膝位→补无道具后身→腰臀实测；共用上衣单品图不用于裤装",
+      "check": "腰围平铺／围长区分；裤脚不拼接其他裤长"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C08",
+      "group": "鞋靴",
+      "name": "休闲跑鞋／训练鞋",
+      "level": "旁证图",
+      "same": [
+        "XH5-08"
+      ],
+      "other": [
+        "SP6",
+        "JD3",
+        "WB5"
+      ],
+      "hero": "单只鞋侧前方置中，鞋头朝留白，鞋底轮廓离底边有余量",
+      "seq": "侧视中底→俯视鞋口→后跟和外底纹→上脚和脚长表",
+      "check": "左右脚和纹路方向一致；回弹性能另需依据"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C10",
+      "group": "箱包与配饰",
+      "name": "摄影双肩包",
+      "level": "跨平台借鉴",
+      "same": [],
+      "other": [
+        "SP1"
+      ],
+      "hero": "闭合包正面，垂直对齐；肩带和底部不要被裁切",
+      "seq": "不同容量并排→背部→隔板实装→手从侧开取机",
+      "check": "容积和器材清单按实拍，只承诺已装入的组合"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C11",
+      "group": "箱包与配饰",
+      "name": "通勤托特包",
+      "level": "商品图",
+      "same": [
+        "XHS-R2-11"
+      ],
+      "other": [
+        "TB4"
+      ],
+      "hero": "肩背时把黑色大字完整转向镜头",
+      "seq": "椅背看开口→另一面印字→树上挂拍长带→街头背负尺度",
+      "check": "提手垂高、底宽和内袋分开量，布料纹样保真"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C12",
+      "group": "箱包与配饰",
+      "name": "小圈耳环",
+      "level": "跨平台借鉴",
+      "same": [],
+      "other": [
+        "SP4"
+      ],
+      "hero": "侧脸截到耳廓与下颌，头发避让，光源柔和",
+      "seq": "白底成对→扣针打开→内外径和厚度→随附包装",
+      "check": "单只／一对、材质和镀层需真实；避免镜像扣位"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C13",
+      "group": "箱包与配饰",
+      "name": "眼镜框",
+      "level": "跨平台借鉴",
+      "same": [],
+      "other": [
+        "GLAS"
+      ],
+      "hero": "正脸平视、镜框水平，减少镜片反光",
+      "seq": "正投影→镜腿展开→鼻托侧视→镜腿铭刻与尺线",
+      "check": "镜片色、鼻桥宽、总宽和度数范围分别核实"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C14",
+      "group": "美妆个护",
+      "name": "唇油／彩妆试色",
+      "level": "商品图",
+      "same": [
+        "XHS-R2-14"
+      ],
+      "other": [
+        "TT1"
+      ],
+      "hero": "同一画面排列膏体与外壳，让礼盒内容易分辨",
+      "seq": "手持外壳→材质光泽→同版式的膏体、上唇、膏痕→色号导航",
+      "check": "肤色、光泽和覆盖力勿用后期加强；影像不跨色号"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C15",
+      "group": "美妆个护",
+      "name": "滴管精华液",
+      "level": "跨平台借鉴",
+      "same": [],
+      "other": [
+        "SP8"
+      ],
+      "hero": "瓶签正对镜头，以窄边反光勾瓶，商标字可读",
+      "seq": "滴管特写→手上单滴→质地摊开→包装成分与用法",
+      "check": "配方比例、容量及用量按当地包装，不用皮肤前后照推功效"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C16",
+      "group": "美妆个护",
+      "name": "面霜／套装",
+      "level": "文字佐证",
+      "same": [
+        "XH5-16"
+      ],
+      "other": [
+        "TM5"
+      ],
+      "hero": "单罐常规图正拍，套装另拍正装与赠品分组",
+      "seq": "开盖→刮取横截面→涂抹→本规格清单",
+      "check": "试用装、赠品和正装分开；活动日期单独维护"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C17",
+      "group": "美妆个护",
+      "name": "防晒乳",
+      "level": "商品图",
+      "same": [
+        "XHS-R2-17"
+      ],
+      "other": [
+        "LZ5"
+      ],
+      "hero": "单瓶居中，品名和包装规格都可读",
+      "seq": "瓶身与泵头→成分示意→面颊上的乳液质地",
+      "check": "SPF、PA、耐水等须核对应地区和具体配方"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C18",
+      "group": "美妆个护",
+      "name": "香水",
+      "level": "旁证图",
+      "same": [
+        "XH6-18"
+      ],
+      "other": [
+        "SCNT"
+      ],
+      "hero": "正拍瓶体和浓度字样，边缘柔亮，标签居中",
+      "seq": "喷头→瓶底容量→盒背→香调意象",
+      "check": "道具花果仅表达香调，留香时长需依据；补充装需单列"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C19",
+      "group": "家纺家居",
+      "name": "床品四件套／床单",
+      "level": "跨平台借鉴",
+      "same": [],
+      "other": [
+        "OZ3",
+        "WB2"
+      ],
+      "hero": "床尾略俯视，完整被面花纹、枕套和落边入画",
+      "seq": "逐件摊开→面料织纹→床角包边→各件宽长",
+      "check": "印花方向一致，枕芯与床褥是否随附说明"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C22",
+      "group": "收纳清洁",
+      "name": "旅行首饰盒",
+      "level": "跨平台借鉴",
+      "same": [],
+      "other": [
+        "TMU2",
+        "TMUx"
+      ],
+      "hero": "开盖三分之四角，戒指槽和挂钩均可见",
+      "seq": "空盒俯拍→典型装载→手掌比大小→闭合厚度",
+      "check": "道具与交付物分清，只有本变体才可标配色"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C33",
+      "group": "食品饮料",
+      "name": "咖啡豆",
+      "level": "商品图",
+      "same": [
+        "XHS-R3-33",
+        "XHS-R3-33B"
+      ],
+      "other": [
+        "SP3",
+        "WB4"
+      ],
+      "hero": "如首张用全系列菜单，应让所选荔枝兰在缩略图可定位",
+      "seq": "整豆与包装→当前豆款卡→其他豆款对照",
+      "check": "研磨选项、产区、批次按当前袋核；风味词为描述"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C38",
+      "group": "数码与电脑",
+      "name": "手机保护壳",
+      "level": "旁证图",
+      "same": [
+        "XH3",
+        "XH2"
+      ],
+      "other": [],
+      "hero": "壳装在准确机型上，底边斜入画；另留一张背面完整图",
+      "seq": "按键与接口微距→镜头边沿侧视→拆装→机型表",
+      "check": "透明与图案款分开；防摔或耐黄变需测试"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C47",
+      "group": "文具图书",
+      "name": "艺术日历／图书礼品",
+      "level": "商品图",
+      "same": [
+        "XHS-R3-47A",
+        "XHS-R3-47B",
+        "XHS-R3-47D"
+      ],
+      "other": [
+        "JD5"
+      ],
+      "hero": "让选中书名与版本能在系列封面并排时被辨认",
+      "seq": "所选普通版→同书另一版本→阅读主题→实物内页",
+      "check": "当前年份、版别、赠品一致，读样可获授权再使用"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C49",
+      "group": "文具图书",
+      "name": "书写工具／礼盒笔",
+      "level": "跨平台借鉴",
+      "same": [],
+      "other": [
+        "LZ4"
+      ],
+      "hero": "盒装打开垂直俯拍，笔身并列，避免镜面反射",
+      "seq": "单支笔头→实际纸面笔迹→替芯→本组合色号与件数",
+      "check": "笔身颜色、出墨颜色及笔芯规格分开标"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C51",
+      "group": "玩具与手作",
+      "name": "钩织材料包",
+      "level": "商品图",
+      "same": [
+        "XHS-R2-51"
+      ],
+      "other": [
+        "TB2",
+        "TM3"
+      ],
+      "hero": "先用织成的图案建立预期，同时注明买到材料包",
+      "seq": "挂起效果→尺寸与选项→实际毛线→针目特写",
+      "check": "纱线材质、股数、钩针和教程是否随附逐一核"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C52",
+      "group": "运动户外",
+      "name": "瑜伽垫／训练垫",
+      "level": "跨平台借鉴",
+      "same": [],
+      "other": [
+        "TT3"
+      ],
+      "hero": "铺开四角可见，旁放人物或实尺；避免广角拉伸",
+      "seq": "动作中全垫→侧厚配尺→纹理→卷起背带",
+      "check": "手按仅说明变形；防滑与回弹需实测"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C65",
+      "group": "箱包与配饰",
+      "name": "手链／蛇链",
+      "level": "跨平台借鉴",
+      "same": [],
+      "other": [
+        "JEWEL"
+      ],
+      "hero": "手链自然围腕，扣头在可见面，背景不抢银色细节",
+      "seq": "平铺全长→扣件内外→戴法→腕围对照",
+      "check": "不同链长用真实测量，搭配吊坠与基本件分开"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C66",
+      "group": "美妆个护",
+      "name": "洗发水／洗护",
+      "level": "旁证图",
+      "same": [
+        "X66-R4"
+      ],
+      "other": [
+        "HAIR"
+      ],
+      "hero": "正面瓶签与步骤号清楚，小规格要给尺度",
+      "seq": "挤出质地→手上分布→真实瓶背用法→容量组合",
+      "check": "用法及适用发质照品牌说明，光泽照片不得当修护数据"
+    }
+  ],
+  "history": [
+    {
+      "platform": "小红书",
+      "rid": "C01",
+      "name": "哺乳文胸",
+      "status": "未定位单品",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C05",
+      "name": "吊带／修身连衣裙",
+      "status": "近类实拍，版型不符",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [
+        "XHS-R2-05"
+      ],
+      "url": "https://www.xiaohongshu.com/goods-detail/6a16107133df70001553ff3e",
+      "fact": "核对范围见公开研究笔记 XHS-R2-05。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C06",
+      "name": "牛仔裤／直筒裤",
+      "status": "仅核历史列表图",
+      "todo": "补一个现售直筒裤的完整原生图库。该归档款仅供历史参照。",
+      "n": 1,
+      "updated": true,
+      "round": 2,
+      "ids": [
+        "XHS-R2-06"
+      ],
+      "url": "https://www.xiaohongshu.com/goods-detail/5f50b11ba09141267ee54e6a",
+      "fact": "核对范围见公开研究笔记 XHS-R2-06。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C08",
+      "name": "休闲跑鞋／训练鞋",
+      "status": "未定位单品",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C10",
+      "name": "摄影双肩包",
+      "status": "未定位单品",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C11",
+      "name": "通勤托特包",
+      "status": "已核主图及附图",
+      "todo": "已读完整编号图册。跨卖家重复性、具体参数仍需独立核实。",
+      "n": 10,
+      "updated": true,
+      "round": 2,
+      "ids": [
+        "XHS-R2-11"
+      ],
+      "url": "https://www.xiaohongshu.com/goods-detail/670cebe475e23c0001604f33",
+      "fact": "核对范围见公开研究笔记 XHS-R2-11。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C12",
+      "name": "小圈耳环",
+      "status": "未定位单品",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C13",
+      "name": "眼镜框",
+      "status": "未定位单品",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C14",
+      "name": "唇油／彩妆试色",
+      "status": "已核主图及附图",
+      "todo": "已读完整编号图册。跨卖家重复性、具体参数仍需独立核实。",
+      "n": 8,
+      "updated": true,
+      "round": 2,
+      "ids": [
+        "XHS-R2-14"
+      ],
+      "url": "https://www.xiaohongshu.com/goods-detail/69a542bd4b978100016dad5a",
+      "fact": "核对范围见公开研究笔记 XHS-R2-14。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C15",
+      "name": "滴管精华液",
+      "status": "活动入口",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C16",
+      "name": "面霜／套装",
+      "status": "活动入口",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C17",
+      "name": "防晒乳",
+      "status": "已核主图及附图",
+      "todo": "已读完整编号图册。跨卖家重复性、具体参数仍需独立核实。",
+      "n": 5,
+      "updated": true,
+      "round": 2,
+      "ids": [
+        "XHS-R2-17"
+      ],
+      "url": "https://www.xiaohongshu.com/goods-detail/6a4629ef7d09bf0001a45876",
+      "fact": "核对范围见公开研究笔记 XHS-R2-17。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C18",
+      "name": "香水",
+      "status": "近类商品",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "https://www.xiaohongshu.com/goods-detail/69a19878094aed00018af5e9",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C19",
+      "name": "床品四件套／床单",
+      "status": "未定位单品",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C22",
+      "name": "旅行首饰盒",
+      "status": "未定位单品",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C33",
+      "name": "咖啡豆",
+      "status": "未定位单品",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C47",
+      "name": "艺术日历／图书礼品",
+      "status": "近类商品",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "https://www.xiaohongshu.com/goods-detail/69a861e307adea00011309e6",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C49",
+      "name": "书写工具／礼盒笔",
+      "status": "未定位单品",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C51",
+      "name": "钩织材料包",
+      "status": "已核主图及附图",
+      "todo": "已读完整编号图册。跨卖家重复性、具体参数仍需独立核实。",
+      "n": 10,
+      "updated": true,
+      "round": 2,
+      "ids": [
+        "XHS-R2-51"
+      ],
+      "url": "https://www.xiaohongshu.com/goods-detail/69c1fc8a23faf80001ff6055",
+      "fact": "核对范围见公开研究笔记 XHS-R2-51。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C52",
+      "name": "瑜伽垫／训练垫",
+      "status": "未定位单品",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C65",
+      "name": "手链／蛇链",
+      "status": "未定位单品",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C66",
+      "name": "洗发水／洗护",
+      "status": "未定位单品",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C01",
+      "name": "哺乳文胸",
+      "status": "仍缺对应商品图",
+      "todo": "同色开扣与闭合、后背和尺表。",
+      "n": 0,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "上轮缺口",
+      "changed": false,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C05",
+      "name": "吊带／修身连衣裙",
+      "status": "取得原生主附图",
+      "todo": "已核修身分支。吊带分支和另一卖家仍可补。",
+      "n": 3,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "商品图",
+      "track": "上轮缺口",
+      "changed": true,
+      "ids": [
+        "XHS-R3-05H",
+        "XHS-R2-05"
+      ],
+      "url": "https://www.xiaohongshu.com/goods-detail/5fa80736fb33f3000185e1ad",
+      "native": "https://www.xiaohongshu.com/goods-detail/5fa80736fb33f3000185e1ad",
+      "aux": "https://m.ruidan.com/infomation/detail/162568",
+      "fact": "核对范围见公开研究笔记 XHS-R3-05H、XHS-R2-05。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C06",
+      "name": "牛仔裤／直筒裤",
+      "status": "同类替代款取得轮播",
+      "todo": "旧款仍待原始存档。新款的腰臀、内长、无道具背面和面料另核。",
+      "n": 5,
+      "round": 3,
+      "before": "历史商品图",
+      "after": "商品图",
+      "track": "上轮单图复查",
+      "changed": true,
+      "ids": [
+        "XHS-R3-06N",
+        "XHS-R2-06"
+      ],
+      "url": "https://www.xiaohongshu.com/goods-detail/5f50b11ba09141267ee54e6a",
+      "native": "https://www.xiaohongshu.com/goods-detail/6a838055202ba200159f6919",
+      "aux": "https://www.xiaohongshu.com/shop/5b21104303da487381b41ccc",
+      "fact": "核对范围见公开研究笔记 XHS-R3-06N、XHS-R2-06。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C08",
+      "name": "休闲跑鞋／训练鞋",
+      "status": "仍缺对应商品图",
+      "todo": "同配色鞋的外侧、后跟、大底与上脚。",
+      "n": 0,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "上轮缺口",
+      "changed": false,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C10",
+      "name": "摄影双肩包",
+      "status": "仍缺对应商品图",
+      "todo": "相机包空舱、隔板、实际机身和镜头装入。",
+      "n": 0,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "上轮缺口",
+      "changed": false,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C12",
+      "name": "小圈耳环",
+      "status": "仍缺对应商品图",
+      "todo": "圈径、闭合方式、耳垂比例及耳针细节。",
+      "n": 0,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "上轮缺口",
+      "changed": false,
+      "ids": [],
+      "url": "https://www.xiaohongshu.com/shop/6296c9c856228a000189dc4f",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C13",
+      "name": "眼镜框",
+      "status": "仍缺对应商品图",
+      "todo": "正侧、铰链、镜框桥宽与镜腿实标。",
+      "n": 0,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "上轮缺口",
+      "changed": false,
+      "ids": [],
+      "url": "https://www.xiaoyuzhoufm.com/episode/6734c81c43dc3a4387681cbc",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C15",
+      "name": "滴管精华液",
+      "status": "线索／排除",
+      "todo": "需滴管型单品，补开盖、管口和滴液状态。",
+      "n": 0,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "上轮缺口",
+      "changed": false,
+      "ids": [
+        "XHS-R3-15"
+      ],
+      "url": "https://www.xiaohongshu.com/goods-detail/698aff68be1ced001512d1ba",
+      "aux": "https://www.xiaohongshu.com/shop/698598ee6da47c00158754ee",
+      "fact": "核对范围见公开研究笔记 XHS-R3-15。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C16",
+      "name": "面霜／套装",
+      "status": "仍缺对应商品图",
+      "todo": "面霜所选克重、罐身、开启与质地。",
+      "n": 0,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "上轮缺口",
+      "changed": false,
+      "ids": [],
+      "url": "https://www.xiaohongshu.com/shop/698598ee6da47c00158754ee",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C18",
+      "name": "香水",
+      "status": "仍缺对应商品图",
+      "todo": "香水本款容量、喷头、瓶盖与小红书商品卡。",
+      "n": 0,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "上轮缺口",
+      "changed": false,
+      "ids": [],
+      "url": "https://www.xiaohongshu.com/goods-detail/69a19878094aed00018af5e9",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C19",
+      "name": "床品四件套／床单",
+      "status": "仍缺对应商品图",
+      "todo": "同床宽同花色、四件清单、面料与铺床比例。",
+      "n": 0,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "上轮缺口",
+      "changed": false,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C22",
+      "name": "旅行首饰盒",
+      "status": "仍缺对应商品图",
+      "todo": "闭盒尺寸、开盒分区、卡扣与放入实物。",
+      "n": 0,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "上轮缺口",
+      "changed": false,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C33",
+      "name": "咖啡豆",
+      "status": "取得原生主附图",
+      "todo": "再补独立卖家，核具体批次、豆重和包装背标。",
+      "n": 15,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "商品图",
+      "track": "上轮缺口",
+      "changed": true,
+      "ids": [
+        "XHS-R3-33",
+        "XHS-R3-33B"
+      ],
+      "url": "https://www.xiaohongshu.com/goods-detail/679e23515ed72700012eebb6",
+      "native": "https://www.xiaohongshu.com/goods-detail/679e23515ed72700012eebb6",
+      "aux": "https://www.xiaohongshu.com/shop/64b9101eb81c530001cf1041",
+      "fact": "核对范围见公开研究笔记 XHS-R3-33、XHS-R3-33B。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C47",
+      "name": "艺术日历／图书礼品",
+      "status": "取得原生主附图",
+      "todo": "不同版本不要互许亲签。自然日历类可另采。",
+      "n": 23,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "商品图",
+      "track": "上轮缺口",
+      "changed": true,
+      "ids": [
+        "XHS-R3-47A",
+        "XHS-R3-47B",
+        "XHS-R3-47D"
+      ],
+      "url": "https://www.xiaohongshu.com/goods-detail/6a9fb5994664070001c951e8",
+      "native": "https://www.xiaohongshu.com/goods-detail/6a9fb5994664070001c951e8",
+      "fact": "核对范围见公开研究笔记 XHS-R3-47A、XHS-R3-47B、XHS-R3-47D。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C49",
+      "name": "书写工具／礼盒笔",
+      "status": "仍缺对应商品图",
+      "todo": "笔尖、笔芯、笔夹、试写和盒内件数。",
+      "n": 0,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "上轮缺口",
+      "changed": false,
+      "ids": [],
+      "url": "https://www.xiaohongshu.com/shop/66d87db6d550aa0015e2be1a",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C52",
+      "name": "瑜伽垫／训练垫",
+      "status": "仍缺对应商品图",
+      "todo": "同款卷边厚度、接地面、全展尺寸和收纳。",
+      "n": 0,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "上轮缺口",
+      "changed": false,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C65",
+      "name": "手链／蛇链",
+      "status": "仍缺对应商品图",
+      "todo": "手腕佩戴、扣头、实测链长与延长链。",
+      "n": 0,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "上轮缺口",
+      "changed": false,
+      "ids": [],
+      "url": "https://www.xiaohongshu.com/shop/6296c9c856228a000189dc4f",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C66",
+      "name": "洗发水／洗护",
+      "status": "仍缺对应商品图",
+      "todo": "正背标、按头、单瓶容量、套装件数。",
+      "n": 0,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "上轮缺口",
+      "changed": false,
+      "ids": [],
+      "url": "https://www.xiaohongshu.com/shop/698598ee6da47c00158754ee",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C01",
+      "name": "哺乳文胸",
+      "status": "核到报告示例",
+      "todo": "同色开扣与闭合、后背和尺表。",
+      "n": 1,
+      "round": 4,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [
+        "X01-R4"
+      ],
+      "url": "https://download2.mktindex.com/pdf/0125neiyibaipishu.pdf",
+      "fact": "核对范围见公开研究笔记 X01-R4。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C05",
+      "name": "吊带／修身连衣裙",
+      "status": "补到原生吊带款 10 图",
+      "todo": "待核所选尺码的平铺裙长、胸围及不同花布批次。",
+      "n": 10,
+      "round": 4,
+      "before": "商品图",
+      "after": "商品图",
+      "track": "额外分支",
+      "ids": [
+        "X05-R4"
+      ],
+      "url": "https://www.xiaohongshu.com/goods-detail/6a071a4c7b0d9c000182cf20",
+      "aux": "https://www.xiaohongshu.com/shop/65572249bffe7300017a2b98",
+      "fact": "核对范围见公开研究笔记 X05-R4。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C08",
+      "name": "休闲跑鞋／训练鞋",
+      "status": "核到款名与渠道内容",
+      "todo": "同配色鞋的外侧、后跟、大底与上脚。",
+      "n": 1,
+      "round": 4,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [
+        "X08-R4"
+      ],
+      "url": "https://www.digitaling.com/articles/1076018.html",
+      "fact": "核对范围见公开研究笔记 X08-R4。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C10",
+      "name": "摄影双肩包",
+      "status": "待核同平台单品",
+      "todo": "相机包空舱、隔板、实际机身和镜头装入。",
+      "n": 0,
+      "round": 4,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [],
+      "url": "https://post.smzdm.com/p/awwzkdv4/",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C12",
+      "name": "小圈耳环",
+      "status": "核到平台类目内容",
+      "todo": "圈径、闭合方式、耳垂比例及耳针细节。",
+      "n": 1,
+      "round": 4,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [
+        "X12-R4"
+      ],
+      "aux": "https://www.xiaohongshu.com/shop/6296c9c856228a000189dc4f",
+      "url": "https://www.xiaohongshu.com/shop/6296c9c856228a000189dc4f",
+      "fact": "核对范围见公开研究笔记 X12-R4。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C13",
+      "name": "眼镜框",
+      "status": "待核同平台单品",
+      "todo": "正侧、铰链、镜框桥宽与镜腿实标。",
+      "n": 0,
+      "round": 4,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [],
+      "url": "https://tao.hooos.com/goods_669728966086.html",
+      "aux": "https://www.xiaoyuzhoufm.com/episode/6734c81c43dc3a4387681cbc",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C15",
+      "name": "滴管精华液",
+      "status": "查到品牌店，滴管款待核",
+      "todo": "需滴管型单品，补开盖、管口和滴液状态。",
+      "n": 0,
+      "round": 4,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [],
+      "url": "https://www.xiaohongshu.com/shop/596e25c01d97715e346ddfde",
+      "aux": "https://www.xiaohongshu.com/goods-detail/698aff68be1ced001512d1ba",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C16",
+      "name": "面霜／套装",
+      "status": "核到系列与渠道内容",
+      "todo": "面霜所选克重、罐身、开启与质地。",
+      "n": 2,
+      "round": 4,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [
+        "X16-R4"
+      ],
+      "url": "https://8th.tma999.com/uploads/soft/211021/1-211021200355.pdf",
+      "aux": "https://8th.tma999.com/uploads/soft/211021/1-211021200355.pdf",
+      "fact": "核对范围见公开研究笔记 X16-R4。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C18",
+      "name": "香水",
+      "status": "待核同平台单品",
+      "todo": "香水本款容量、喷头、瓶盖与小红书商品卡。",
+      "n": 0,
+      "round": 4,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [],
+      "url": "https://www.xiaoyuzhoufm.com/podcast/65a6b1beec3538f0d2b54008",
+      "aux": "https://www.xiaohongshu.com/goods-detail/69a19878094aed00018af5e9",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C19",
+      "name": "床品四件套／床单",
+      "status": "待核同平台单品",
+      "todo": "同床宽同花色、四件清单、面料与铺床比例。",
+      "n": 0,
+      "round": 4,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C22",
+      "name": "旅行首饰盒",
+      "status": "第三方导购，店内款待核",
+      "todo": "闭盒尺寸、开盒分区、卡扣与放入实物。",
+      "n": 0,
+      "round": 4,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [],
+      "url": "https://www.taouq.com/id-5nNnk3kPixtywmBjKmRh77eiMtV-gQXnn3sA5nGKDJ5S5/",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C49",
+      "name": "书写工具／礼盒笔",
+      "status": "品牌官方账号可核",
+      "todo": "笔尖、笔芯、笔夹、试写和盒内件数。",
+      "n": 0,
+      "round": 4,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [],
+      "url": "https://www.kokuyo.cn/st/",
+      "aux": "https://www.xiaohongshu.com/user/profile/5c18525a000000000702de19",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C52",
+      "name": "瑜伽垫／训练垫",
+      "status": "待核同平台单品",
+      "todo": "同款卷边厚度、接地面、全展尺寸和收纳。",
+      "n": 0,
+      "round": 4,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C65",
+      "name": "手链／蛇链",
+      "status": "核到平台类目内容",
+      "todo": "手腕佩戴、扣头、实测链长与延长链。",
+      "n": 1,
+      "round": 4,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [
+        "X65-R4"
+      ],
+      "aux": "https://www.xiaohongshu.com/shop/6296c9c856228a000189dc4f",
+      "url": "https://www.xiaohongshu.com/shop/6296c9c856228a000189dc4f",
+      "fact": "核对范围见公开研究笔记 X65-R4。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C66",
+      "name": "洗发水／洗护",
+      "status": "新增历史商品页截图",
+      "todo": "正背标、按头、单瓶容量、套装件数。",
+      "n": 2,
+      "round": 4,
+      "before": "跨平台借鉴",
+      "after": "旁证图",
+      "track": "优先缺口",
+      "ids": [
+        "X66-R4"
+      ],
+      "url": "https://www.niaogebiji.com/article-664583-1.html",
+      "aux": "https://www.xiaohongshu.com/shop/698598ee6da47c00158754ee",
+      "fact": "核对范围见公开研究笔记 X66-R4。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C01",
+      "name": "哺乳文胸",
+      "status": "仍缺对应商品",
+      "todo": "同色开扣与闭合、后背和尺表。",
+      "n": 0,
+      "round": 5,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [],
+      "url": "https://reportify-1252068037.cos.ap-beijing.myqcloud.com/media/production/s_d3efd47d_d3efd47de3ec6e5cf9b443eeacdd37b2.pdf",
+      "aux": "https://download2.mktindex.com/pdf/0125neiyibaipishu.pdf",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C08",
+      "name": "休闲跑鞋／训练鞋",
+      "status": "新增可辨款色的历史销售图",
+      "todo": "同配色鞋的外侧、后跟、大底与上脚。",
+      "n": 3,
+      "round": 5,
+      "before": "跨平台借鉴",
+      "after": "旁证图",
+      "track": "优先缺口",
+      "ids": [
+        "XH5-08"
+      ],
+      "url": "https://t.cj.sina.com.cn/articles/view/5497953930/147b41e8a027019e7k",
+      "aux": "https://www.digitaling.com/articles/1076018.html",
+      "fact": "核对范围见公开研究笔记 XH5-08。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C10",
+      "name": "摄影双肩包",
+      "status": "仍缺对应商品",
+      "todo": "相机包空舱、隔板、实际机身和镜头装入。",
+      "n": 0,
+      "round": 5,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [],
+      "url": "https://www.pgytech.com/products/onemo-2-backpack",
+      "aux": "https://pgy-tech.jd.com/",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C12",
+      "name": "小圈耳环",
+      "status": "仍缺对应商品",
+      "todo": "圈径、闭合方式、耳垂比例及耳针细节。",
+      "n": 0,
+      "round": 5,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [],
+      "url": "https://qn.uqudao.com/9f03b9e5d3a78ddd36b0bce7d9ea1088.pdf",
+      "aux": "https://prtimes.jp/main/html/rd/p/000000110.000139789.html",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C13",
+      "name": "眼镜框",
+      "status": "仍缺对应商品",
+      "todo": "正侧、铰链、镜框桥宽与镜腿实标。",
+      "n": 0,
+      "round": 5,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [],
+      "url": "https://www.jins.com/jp/item/UTF-25A-221.html",
+      "aux": "https://tao.hooos.com/goods_669728966086.html",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C15",
+      "name": "滴管精华液",
+      "status": "新增带购物入口的近类图",
+      "todo": "需滴管型单品，补开盖、管口和滴液状态。",
+      "n": 1,
+      "round": 5,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [
+        "XH5-15"
+      ],
+      "url": "https://ep.ycwb.com/epaper/ycwb/html/2024-08/16/content_10_662481.htm",
+      "aux": "https://pdf.dfcfw.com/pdf/H3_AP202510311772334462_1.pdf",
+      "fact": "核对范围见公开研究笔记 XH5-15。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C16",
+      "name": "面霜／套装",
+      "status": "新增渠道交易文字佐证",
+      "todo": "面霜所选克重、罐身、开启与质地。",
+      "n": 1,
+      "round": 5,
+      "before": "跨平台借鉴",
+      "after": "文字佐证",
+      "track": "优先缺口",
+      "ids": [
+        "XH5-16"
+      ],
+      "url": "https://ep.ycwb.com/epaper/ycwb/html/2024-08/16/content_10_662481.htm",
+      "aux": "https://www.xiaohongshu.com/shop/66d5614eb208fa0015949e82",
+      "fact": "核对范围见公开研究笔记 XH5-16。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C18",
+      "name": "香水",
+      "status": "新增两个品牌内容案例",
+      "todo": "香水本款容量、喷头、瓶盖与小红书商品卡。",
+      "n": 2,
+      "round": 5,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [
+        "XH5-18"
+      ],
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202504111654710762_1.pdf",
+      "aux": "https://pdf.dfcfw.com/pdf/H3_AP202504111654710762_1.pdf",
+      "fact": "核对范围见公开研究笔记 XH5-18。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C19",
+      "name": "床品四件套／床单",
+      "status": "同店毯子截图排除",
+      "todo": "同床宽同花色、四件清单、面料与铺床比例。",
+      "n": 1,
+      "round": 5,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [
+        "XH5-19"
+      ],
+      "url": "https://voice.newrank.cn/study/observation/C20B2746C8F313B4",
+      "aux": "https://finance.sina.cn/tech/2024-10-23/detail-inctnyne0897149.d.html",
+      "fact": "核对范围见公开研究笔记 XH5-19。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C22",
+      "name": "旅行首饰盒",
+      "status": "仍缺对应商品",
+      "todo": "闭盒尺寸、开盒分区、卡扣与放入实物。",
+      "n": 0,
+      "round": 5,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [],
+      "url": "https://stackers.com/blush-petite-zipped-travel-jewellery-box-541",
+      "aux": "https://www.taouq.com/id-5nNnk3kPixtywmBjKmRh77eiMtV-gQXnn3sA5nGKDJ5S5/",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C49",
+      "name": "书写工具／礼盒笔",
+      "status": "仍缺对应商品",
+      "todo": "笔尖、笔芯、笔夹、试写和盒内件数。",
+      "n": 0,
+      "round": 5,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [],
+      "url": "https://www.lamy.com/en-us/p/lamy-safari-fountain-pen/60129795473742",
+      "aux": "https://www.kokuyo.cn/st/",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C52",
+      "name": "瑜伽垫／训练垫",
+      "status": "仍缺对应商品",
+      "todo": "同款卷边厚度、接地面、全展尺寸和收纳。",
+      "n": 0,
+      "round": 5,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [],
+      "url": "https://liforme.com/products/liforme-classic-yoga-mat",
+      "aux": "https://mall.jd.com/introduction-10072222.html",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C65",
+      "name": "手链／蛇链",
+      "status": "仍缺对应商品",
+      "todo": "手腕佩戴、扣头、实测链长与延长链。",
+      "n": 0,
+      "round": 5,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [],
+      "url": "https://qn.uqudao.com/9f03b9e5d3a78ddd36b0bce7d9ea1088.pdf",
+      "aux": "https://www.xiaohongshu.com/shop/6296c9c856228a000189dc4f",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C66",
+      "name": "洗发水／洗护",
+      "status": "原款待店内图集",
+      "todo": "正背标、按头、单瓶容量、套装件数。",
+      "n": 0,
+      "round": 5,
+      "before": "旁证图",
+      "after": "旁证图",
+      "track": "原款复查",
+      "ids": [],
+      "url": "https://www.niaogebiji.com/article-664583-1.html",
+      "aux": "https://www.woshipm.com/share/5999742.html",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C06",
+      "name": "牛仔裤／直筒裤",
+      "status": "原款待店内图集",
+      "todo": "腰围平铺／围长区分。裤脚不拼接其他裤长",
+      "n": 0,
+      "round": 5,
+      "before": "商品图",
+      "after": "商品图",
+      "track": "原款复查",
+      "ids": [],
+      "url": "https://www.xiaohongshu.com/goods-detail/5f50b11ba09141267ee54e6a",
+      "aux": "https://damodev.csdn.net/68633ee8b93e2f417961d17a.html",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C38",
+      "name": "手机保护壳",
+      "status": "原款待店内图集",
+      "todo": "透明与图案款分开。防摔或耐黄变需测试",
+      "n": 0,
+      "round": 5,
+      "before": "旁证图",
+      "after": "旁证图",
+      "track": "原款复查",
+      "ids": [],
+      "url": "https://www.xiaohongshu.com/goods-detail/67f8bcbda548d00015c4de64",
+      "aux": "https://silklinedata.com/xiaohongshu-products-api/",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "小红书",
+      "rid": "C18",
+      "name": "香水",
+      "status": "历史商品详情截图",
+      "todo": "先交代瓶盒与选中规格，再另留香调意象。小样容量、历史标价和销量不移到当前商品。",
+      "n": 1,
+      "round": 6,
+      "before": "跨平台借鉴",
+      "after": "旁证图",
+      "track": "第六轮",
+      "ids": [
+        "XH6-18"
+      ],
+      "url": "https://www.woshipm.com/operate/5974676.html",
+      "fact": "核对范围见公开研究笔记 XH6-18。"
+    }
+  ]
+}

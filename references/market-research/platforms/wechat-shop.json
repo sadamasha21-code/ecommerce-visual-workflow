@@ -1,0 +1,1341 @@
+{
+  "channel": {
+    "name": "视频号／微信小店",
+    "region": "中国大陆",
+    "ids": [
+      "C04",
+      "C05",
+      "C19",
+      "C23",
+      "C25",
+      "C28",
+      "C31",
+      "C32",
+      "C33",
+      "C34",
+      "C35",
+      "C36",
+      "C47",
+      "C48",
+      "C54",
+      "C63",
+      "C70",
+      "C75"
+    ],
+    "logic": "图书先给可读书封和内页，便携茶器用整套与单件互证；循环倒茶适合直播解释出汤路径。",
+    "slot": "服务、购买口令放在导购处。用商品码回到卡片检查件数、颜色与实际发货内容。",
+    "gap": "8 个优先组合仍缺可追溯的对应商品。长吉筒有渠道活动及品牌规格资料；磨铁原款新增分享海报。",
+    "nav": "https://developers.weixin.qq.com/doc/store/shop/API/category/getcat.html",
+    "sampleids": [
+      "WX2",
+      "WX1",
+      "WX3",
+      "WX-R2-47",
+      "WX-R3-23",
+      "WX-R3-32",
+      "WX-R3-34",
+      "WX-R3-35",
+      "WX-R3-28",
+      "WX-R3-36",
+      "WX-R3-35G",
+      "W63-R4",
+      "WX5-36",
+      "WX5-48"
+    ],
+    "levels": {
+      "跨平台借鉴": 8,
+      "分享海报": 4,
+      "旁证图": 4,
+      "文字佐证": 1,
+      "渠道线索": 1
+    }
+  },
+  "combinations": [
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C04",
+      "group": "孕哺与母婴",
+      "name": "折叠婴儿推车",
+      "level": "跨平台借鉴",
+      "same": [],
+      "other": [
+        "JD6"
+      ],
+      "hero": "整车侧前方三分之四，轮轴接地、车篷和把手完整",
+      "seq": "靠背侧视→锁止／折叠步骤→实测折叠体积→随机配件",
+      "check": "轮组和锁扣按实物；二手另补磨损，承重与登机资格不从图推断"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C05",
+      "group": "服装",
+      "name": "吊带／修身连衣裙",
+      "level": "跨平台借鉴",
+      "same": [],
+      "other": [
+        "SP7",
+        "TB3"
+      ],
+      "hero": "真人全身与脚同框，一只手离开腰线，背景中性",
+      "seq": "侧身→自然迈步或坐姿→肩带与领口→模特身高、穿码和衣长",
+      "check": "不拉长腿；色差、里衬和开衩按所选变体"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C19",
+      "group": "家纺家居",
+      "name": "床品四件套／床单",
+      "level": "跨平台借鉴",
+      "same": [],
+      "other": [
+        "OZ3",
+        "WB2"
+      ],
+      "hero": "床尾略俯视，完整被面花纹、枕套和落边入画",
+      "seq": "逐件摊开→面料织纹→床角包边→各件宽长",
+      "check": "印花方向一致，枕芯与床褥是否随附说明"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C23",
+      "group": "收纳清洁",
+      "name": "抽纸／家庭消耗品",
+      "level": "分享海报",
+      "same": [
+        "WX-R3-23"
+      ],
+      "other": [
+        "JD4"
+      ],
+      "hero": "数量置于包装堆前方，抽出一张纸给出抽取口位置",
+      "seq": "同款用尺量单包→抽取纸张展开→装箱清点",
+      "check": "包、抽、张和层的单位不能混用"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C25",
+      "group": "厨房餐具",
+      "name": "玻璃保鲜盒",
+      "level": "跨平台借鉴",
+      "same": [],
+      "other": [
+        "SH3"
+      ],
+      "hero": "同一规格正侧俯视组合，透明边缘有反差",
+      "seq": "装餐→开扣→盖／圈／盒分层→外尺寸和容量",
+      "check": "可加热的组件和温度范围分别核标签，单件与多规格区分"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C28",
+      "group": "厨房家电",
+      "name": "电热水壶",
+      "level": "跨平台借鉴",
+      "same": [],
+      "other": [
+        "JD1"
+      ],
+      "hero": "壶嘴、手柄、底座形成完整剪影，浅色壶用中间调背景",
+      "seq": "壶口和内胆→显示屏→倒水→外形实测",
+      "check": "标称容量与可用水位分别核，勿用蒸汽代替温度证据"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C31",
+      "group": "厨房家电",
+      "name": "电热饭盒",
+      "level": "跨平台借鉴",
+      "same": [],
+      "other": [
+        "TM1",
+        "YZ5-31"
+      ],
+      "hero": "打开盒盖，从斜上方看见两格，机身露出足够面积",
+      "seq": "闭合体积→内胆分解→装餐示例→供电与内胆尺寸",
+      "check": "可蒸、耗时与功率对应型号；餐食为示意"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C32",
+      "group": "食品饮料",
+      "name": "茶叶／品鉴小袋",
+      "level": "分享海报",
+      "same": [
+        "WX-R3-32"
+      ],
+      "other": [
+        "JD2"
+      ],
+      "hero": "单袋正面垂直摆放，优先读清品名和品种",
+      "seq": "干茶近景→固定容量冲泡的茶汤→每袋克重与实际装袋数",
+      "check": "年份产区取标签，冲泡条件随照片记录"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C33",
+      "group": "食品饮料",
+      "name": "咖啡豆",
+      "level": "跨平台借鉴",
+      "same": [],
+      "other": [
+        "SP3",
+        "WB4",
+        "BR6-33"
+      ],
+      "hero": "正袋为主体，旁边少量同批次豆子；文字避开反光",
+      "seq": "标签近摄→整豆颗粒→研磨与出杯→包装阀或封口",
+      "check": "研磨选项、产区、批次按当前袋核；风味词为描述"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C34",
+      "group": "食品饮料",
+      "name": "冻干水果／小包装零食",
+      "level": "旁证图",
+      "same": [
+        "WX-R3-34"
+      ],
+      "other": [
+        "SH4"
+      ],
+      "hero": "以整袋、独立小包和肉脯对应三个包装层级",
+      "seq": "单袋正背→开袋见实物→实称一袋→整包计数",
+      "check": "新鲜水果与冻干形态应清晰区分，混合口味不混图"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C35",
+      "group": "食品饮料",
+      "name": "鲜干果／整箱椰枣",
+      "level": "旁证图",
+      "same": [
+        "WX-R3-35"
+      ],
+      "other": [
+        "DATE",
+        "W35-R4"
+      ],
+      "hero": "前方闭合礼盒和后方内装同框，品名和净含量随卡保留",
+      "seq": "箱内单袋→单枣带尺度→切面→清点与净重",
+      "check": "“去核／带核”按包装确认；同一批次容许自然外观差异"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C36",
+      "group": "食品饮料",
+      "name": "罐装饮料",
+      "level": "文字佐证",
+      "same": [
+        "WX5-36"
+      ],
+      "other": [
+        "TM2"
+      ],
+      "hero": "单罐直立，透明杯低于品牌名；套装另摆实物箱",
+      "seq": "拉环与包装→液体颜色→配料与营养标签→发货数",
+      "check": "宣传用料和功效分开，不借原目录中的宣称"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C47",
+      "group": "文具图书",
+      "name": "艺术日历／图书礼品",
+      "level": "分享海报",
+      "same": [
+        "WX-R2-47"
+      ],
+      "other": [
+        "JD5"
+      ],
+      "hero": "分享卡白底上放略带侧面的图书，书名版本清晰",
+      "seq": "小店海报→待补同一版封底、内页跨页及随书物",
+      "check": "当前年份、版别、赠品一致，读样可获授权再使用"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C48",
+      "group": "文具图书",
+      "name": "文字书／非虚构",
+      "level": "分享海报",
+      "same": [
+        "WX2",
+        "WX5-48"
+      ],
+      "other": [],
+      "hero": "书封正面完整，保留副标题与作者",
+      "seq": "目录→一段可获授权的正文→开本和装帧→版本",
+      "check": "导购二维码独立于货架商品图；核 ISBN 和版次"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C54",
+      "group": "运动户外",
+      "name": "骑行驮包",
+      "level": "渠道线索",
+      "same": [
+        "WX1"
+      ],
+      "other": [],
+      "hero": "装上真实自行车，从侧面让货架、包底和轮径可判断",
+      "seq": "背面固定点→开口→内装→车架距离和尺寸",
+      "check": "左右侧、适配货架与防水等级验证"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C63",
+      "group": "孕哺与母婴",
+      "name": "纸尿裤／尿片",
+      "level": "旁证图",
+      "same": [
+        "W63-R4"
+      ],
+      "other": [
+        "DIAP"
+      ],
+      "hero": "整包正面配一片展开，前后腰与腰贴方向清晰",
+      "seq": "腿围褶边→腰贴与背面→按体重选码→每包实际片数",
+      "check": "尺码、片数、版本按选中包装，不用液体特效证明吸收量"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C70",
+      "group": "厨房餐具",
+      "name": "便携茶具／陶瓷杯套装",
+      "level": "旁证图",
+      "same": [
+        "WX3"
+      ],
+      "other": [],
+      "hero": "整套茶具与保护壳在桌上平排，杯口不互相遮挡",
+      "seq": "盖碗单件→公道杯嘴→叠放进壳→实际清单",
+      "check": "容量分别标到对应器件，茶叶销售与否说明"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C75",
+      "group": "食品饮料",
+      "name": "即食米饭／速食主食",
+      "level": "跨平台借鉴",
+      "same": [],
+      "other": [
+        "DRYVEG",
+        "YZ6-75"
+      ],
+      "hero": "一袋可读包装加碗中实物，首屏明确即食形态",
+      "seq": "拆袋→按包装加热→颗粒近摄→整箱件数和标签",
+      "check": "熟重与干重分清，配菜作为食用示例标注"
+    }
+  ],
+  "history": [
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C04",
+      "name": "折叠婴儿推车",
+      "status": "未定位单品",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C05",
+      "name": "吊带／修身连衣裙",
+      "status": "未定位单品",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C19",
+      "name": "床品四件套／床单",
+      "status": "未定位单品",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C23",
+      "name": "抽纸／家庭消耗品",
+      "status": "异渠道线索",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "https://detail.youzan.com/show/goods?alias=35x2l1y52kieamc",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C25",
+      "name": "玻璃保鲜盒",
+      "status": "未定位单品",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C28",
+      "name": "电热水壶",
+      "status": "未定位单品",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C31",
+      "name": "电热饭盒",
+      "status": "未定位单品",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C32",
+      "name": "茶叶／品鉴小袋",
+      "status": "同渠道活动图",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "https://img1.xinmin.cn/xmwb/2025-04-16/80416.pdf",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C33",
+      "name": "咖啡豆",
+      "status": "异渠道线索",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "https://detail.youzan.com/show/goods?alias=2fxqy7c3iv7ea",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C34",
+      "name": "冻干水果／小包装零食",
+      "status": "渠道报告图",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202504221660293828_1.pdf",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C35",
+      "name": "鲜干果／整箱椰枣",
+      "status": "同渠道活动图",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "https://img1.xinmin.cn/xmwb/2025-04-16/80416.pdf",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C36",
+      "name": "罐装饮料",
+      "status": "未定位单品",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C47",
+      "name": "艺术日历／图书礼品",
+      "status": "仅核商品分享海报",
+      "todo": "待取微信内同款轮播、内页与随书物。",
+      "n": 1,
+      "updated": true,
+      "round": 2,
+      "ids": [
+        "WX-R2-47"
+      ],
+      "url": "",
+      "fact": "核对范围见公开研究笔记 WX-R2-47。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C63",
+      "name": "纸尿裤／尿片",
+      "status": "未定位单品",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C75",
+      "name": "即食米饭／速食主食",
+      "status": "近类或已下架",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C04",
+      "name": "折叠婴儿推车",
+      "status": "仍缺对应商品图",
+      "todo": "同款车架的展开、折叠、锁扣和轮组，附所选配置。",
+      "n": 0,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "上轮缺口",
+      "changed": false,
+      "ids": [],
+      "url": "https://detail.youzan.com/show/goods?alias=271up6l2tkqwnvf",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C05",
+      "name": "吊带／修身连衣裙",
+      "status": "仍缺对应商品图",
+      "todo": "正面肩带、背面、腰线和尺码。核清版型分支。",
+      "n": 0,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "上轮缺口",
+      "changed": false,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C19",
+      "name": "床品四件套／床单",
+      "status": "仍缺对应商品图",
+      "todo": "铺床全景、被套开口、枕套和实际件数。",
+      "n": 0,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "上轮缺口",
+      "changed": false,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C23",
+      "name": "抽纸／家庭消耗品",
+      "status": "仅核商品分享海报",
+      "todo": "补清风同款买家轮播、抽出的单张、包装背标及装箱。不合并洁柔6包。",
+      "n": 1,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "分享海报",
+      "track": "上轮缺口",
+      "changed": true,
+      "ids": [
+        "WX-R3-23"
+      ],
+      "url": "",
+      "fact": "核对范围见公开研究笔记 WX-R3-23。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C25",
+      "name": "玻璃保鲜盒",
+      "status": "仍缺对应商品图",
+      "todo": "玻璃盒体、密封圈、锁扣与所选容量。",
+      "n": 0,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "上轮缺口",
+      "changed": false,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C28",
+      "name": "电热水壶",
+      "status": "线索／排除",
+      "todo": "核同款店铺、单品链接和展开／折叠状态，再核水位与容量。",
+      "n": 0,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "上轮缺口",
+      "changed": false,
+      "ids": [
+        "WX-R3-28"
+      ],
+      "url": "https://www.adgen.work/hot_products",
+      "fact": "核对范围见公开研究笔记 WX-R3-28。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C31",
+      "name": "电热饭盒",
+      "status": "仍缺对应商品图",
+      "todo": "同款接电、加热内胆、拆洗与件数。",
+      "n": 0,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "上轮缺口",
+      "changed": false,
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C32",
+      "name": "茶叶／品鉴小袋",
+      "status": "仅核商品分享海报",
+      "todo": "补同一商品干茶、冲泡茶汤、袋重与整盒规格。",
+      "n": 1,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "分享海报",
+      "track": "上轮缺口",
+      "changed": true,
+      "ids": [
+        "WX-R3-32"
+      ],
+      "url": "",
+      "fact": "核对范围见公开研究笔记 WX-R3-32。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C33",
+      "name": "咖啡豆",
+      "status": "仍缺对应商品图",
+      "todo": "核该500g拼配的小店商品码、买家轮播、豆粒和背标。",
+      "n": 0,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "上轮缺口",
+      "changed": false,
+      "ids": [],
+      "url": "https://m.seasoncoffee.cn/sys-pd/26.html",
+      "aux": "https://m.seasoncoffee.cn/",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C34",
+      "name": "冻干水果／小包装零食",
+      "status": "历史渠道卡片",
+      "todo": "补肉脯可打开的单品卡、单包克重及轮播。冻干水果分支仍缺。",
+      "n": 1,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "旁证图",
+      "track": "上轮缺口",
+      "changed": true,
+      "ids": [
+        "WX-R3-34"
+      ],
+      "url": "https://finance.sina.com.cn/roll/2025-02-11/doc-inekccea2655090.shtml",
+      "fact": "核对范围见公开研究笔记 WX-R3-34。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C35",
+      "name": "鲜干果／整箱椰枣",
+      "status": "历史渠道卡片",
+      "todo": "红枣补在售单品链接、整箱/单果和切面。椰枣另取样。",
+      "n": 1,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "旁证图",
+      "track": "上轮缺口",
+      "changed": true,
+      "ids": [
+        "WX-R3-35",
+        "WX-R3-35G"
+      ],
+      "url": "https://haoxiangni.cn/news/show/1498.aspx",
+      "fact": "核对范围见公开研究笔记 WX-R3-35、WX-R3-35G。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C36",
+      "name": "罐装饮料",
+      "status": "线索／排除",
+      "todo": "补该罐的净含量、箱数、所选售卖规格和完整轮播。",
+      "n": 0,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "上轮缺口",
+      "changed": false,
+      "ids": [
+        "WX-R3-36"
+      ],
+      "url": "https://finance.sina.com.cn/roll/2025-02-11/doc-inekccea2655090.shtml",
+      "aux": "https://m.ikanchai.com/article/157128",
+      "fact": "核对范围见公开研究笔记 WX-R3-36。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C63",
+      "name": "纸尿裤／尿片",
+      "status": "仍缺对应商品图",
+      "todo": "当前尺码、包装片数、腰围和侧边结构的微信图册。",
+      "n": 0,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "上轮缺口",
+      "changed": false,
+      "ids": [],
+      "url": "https://detail.youzan.com/show/goods?alias=2okb066sc8edp",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C75",
+      "name": "即食米饭／速食主食",
+      "status": "仍缺对应商品图",
+      "todo": "同款开盒、配料与加热前后，商品入口可回查。",
+      "n": 0,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "上轮缺口",
+      "changed": false,
+      "ids": [],
+      "url": "https://detail.youzan.com/show/goods?alias=3f5egmieyvbnx4m",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C47",
+      "name": "艺术日历／图书礼品",
+      "status": "原款仍为同一海报",
+      "todo": "微信内该特别版的轮播编号、封底、内页跨版及随书物。",
+      "n": 0,
+      "round": 3,
+      "before": "分享海报",
+      "after": "分享海报",
+      "track": "上轮单图复查",
+      "changed": false,
+      "ids": [
+        "WX-R2-47"
+      ],
+      "url": "",
+      "fact": "核对范围见公开研究笔记 WX-R2-47。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C04",
+      "name": "折叠婴儿推车",
+      "status": "仅有异渠道商品及流程示例",
+      "todo": "同款车架的展开、折叠、锁扣和轮组，附所选配置。",
+      "n": 0,
+      "round": 4,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [],
+      "url": "https://file.tencentads.com/files/import/2024/10/a3aba7f67d8d4c22afc5d5c4f6cdc09a.pdf",
+      "aux": "https://detail.youzan.com/show/goods?alias=271up6l2tkqwnvf",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C05",
+      "name": "吊带／修身连衣裙",
+      "status": "待核同平台单品",
+      "todo": "正面肩带、背面、腰线和尺码。核清版型分支。",
+      "n": 0,
+      "round": 4,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [],
+      "url": "https://file.tencentads.com/files/import/2024/10/a3aba7f67d8d4c22afc5d5c4f6cdc09a.pdf",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C19",
+      "name": "床品四件套／床单",
+      "status": "核到活动，床品款待核",
+      "todo": "铺床全景、被套开口、枕套和实际件数。",
+      "n": 2,
+      "round": 4,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [
+        "W19-R4"
+      ],
+      "url": "https://m.adquan.com/creative/detail/348231",
+      "fact": "核对范围见公开研究笔记 W19-R4。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C23",
+      "name": "抽纸／家庭消耗品",
+      "status": "同款分享海报复核",
+      "todo": "补清风同款买家轮播、抽出的单张、包装背标及装箱。不合并洁柔6包。",
+      "n": 1,
+      "round": 4,
+      "before": "分享海报",
+      "after": "分享海报",
+      "track": "微信原款复查",
+      "ids": [
+        "W23-R4"
+      ],
+      "url": "",
+      "fact": "核对范围见公开研究笔记 W23-R4。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C25",
+      "name": "玻璃保鲜盒",
+      "status": "待核同平台单品",
+      "todo": "玻璃盒体、密封圈、锁扣与所选容量。",
+      "n": 0,
+      "round": 4,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [],
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202501081641862062_1.pdf",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C28",
+      "name": "电热水壶",
+      "status": "有赞型号可核，微信待核",
+      "todo": "核同款店铺、单品链接和展开／折叠状态，再核水位与容量。",
+      "n": 0,
+      "round": 4,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [],
+      "url": "https://detail.youzan.com/show/goods?alias=2fz4x3wamoxsc9j",
+      "aux": "https://www.adgen.work/hot_products",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C31",
+      "name": "电热饭盒",
+      "status": "待核同平台单品",
+      "todo": "同款接电、加热内胆、拆洗与件数。",
+      "n": 0,
+      "round": 4,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [],
+      "url": "https://finance.sina.com.cn/tech/roll/2026-10-19/doc-inivtpwt6223703.shtml",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C32",
+      "name": "茶叶／品鉴小袋",
+      "status": "同款仍为一张海报",
+      "todo": "补同一商品干茶、冲泡茶汤、袋重与整盒规格。",
+      "n": 0,
+      "round": 4,
+      "before": "分享海报",
+      "after": "分享海报",
+      "track": "微信原款复查",
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C33",
+      "name": "咖啡豆",
+      "status": "品牌页规格可核，微信待核",
+      "todo": "核该500g拼配的小店商品码、买家轮播、豆粒和背标。",
+      "n": 0,
+      "round": 4,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [],
+      "url": "https://m.seasoncoffee.cn/sys-pd/26.html",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C34",
+      "name": "冻干水果／小包装零食",
+      "status": "外部同名规格线索",
+      "todo": "补肉脯可打开的单品卡、单包克重及轮播。冻干水果分支仍缺。",
+      "n": 0,
+      "round": 4,
+      "before": "旁证图",
+      "after": "旁证图",
+      "track": "微信原款复查",
+      "ids": [],
+      "url": "https://www.zhizhizhi.com/n/crtmj",
+      "aux": "https://finance.sina.com.cn/roll/2025-02-11/doc-inekccea2655090.shtml",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C35",
+      "name": "鲜干果／整箱椰枣",
+      "status": "异渠道同名同规格 15 图",
+      "todo": "仍需微信内当前在售的同款商品页、轮播与条码。椰枣另取样。",
+      "n": 15,
+      "round": 4,
+      "before": "旁证图",
+      "after": "旁证图",
+      "track": "微信原款复查",
+      "ids": [
+        "W35-R4"
+      ],
+      "url": "https://detail.youzan.com/show/goods?alias=1ygf5ptvo8ypyrm",
+      "aux": "https://haoxiangni.cn/news/show/1498.aspx",
+      "fact": "核对范围见公开研究笔记 W35-R4。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C36",
+      "name": "罐装饮料",
+      "status": "微信瓶装候选排除",
+      "todo": "补该罐的净含量、箱数、所选售卖规格和完整轮播。",
+      "n": 1,
+      "round": 4,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [
+        "W36-R4"
+      ],
+      "aux": "https://wljhealth.com/article/2659.html",
+      "url": "https://wljhealth.com/article/2659.html",
+      "fact": "核对范围见公开研究笔记 W36-R4。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C63",
+      "name": "纸尿裤／尿片",
+      "status": "新增历史商品卡",
+      "todo": "当前尺码、包装片数、腰围和侧边结构的微信图册。",
+      "n": 2,
+      "round": 4,
+      "before": "跨平台借鉴",
+      "after": "旁证图",
+      "track": "优先缺口",
+      "ids": [
+        "W63-R4"
+      ],
+      "url": "https://www.wlcbw.com/78342.html",
+      "aux": "https://detail.youzan.com/show/goods?alias=2okb066sc8edp",
+      "fact": "核对范围见公开研究笔记 W63-R4。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C75",
+      "name": "即食米饭／速食主食",
+      "status": "微信生米候选排除",
+      "todo": "同款开盒、配料与加热前后，商品入口可回查。",
+      "n": 1,
+      "round": 4,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [
+        "W75-R4"
+      ],
+      "aux": "https://detail.youzan.com/show/goods?alias=3f5egmieyvbnx4m",
+      "url": "https://detail.youzan.com/show/goods?alias=3f5egmieyvbnx4m",
+      "fact": "核对范围见公开研究笔记 W75-R4。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C47",
+      "name": "艺术日历／图书礼品",
+      "status": "同款仍为一张海报",
+      "todo": "微信内该特别版的轮播编号、封底、内页跨版及随书物。",
+      "n": 0,
+      "round": 4,
+      "before": "分享海报",
+      "after": "分享海报",
+      "track": "微信原款复查",
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C04",
+      "name": "折叠婴儿推车",
+      "status": "仍缺对应商品",
+      "todo": "同款车架的展开、折叠、锁扣和轮组，附所选配置。",
+      "n": 0,
+      "round": 5,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [],
+      "url": "https://www.douyin.com/shipin/7346188120368547850",
+      "aux": "https://detail.youzan.com/show/goods?alias=271up6l2tkqwnvf",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C05",
+      "name": "吊带／修身连衣裙",
+      "status": "新增平台报告示例",
+      "todo": "正面肩带、背面、腰线和尺码。核清版型分支。",
+      "n": 1,
+      "round": 5,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [
+        "WX5-05"
+      ],
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202603061820341198_1.pdf",
+      "fact": "核对范围见公开研究笔记 WX5-05。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C19",
+      "name": "床品四件套／床单",
+      "status": "新增直播图，床布景排除",
+      "todo": "铺床全景、被套开口、枕套和实际件数。",
+      "n": 1,
+      "round": 5,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [
+        "WX5-19"
+      ],
+      "url": "https://www.wlcbw.com/86341.html",
+      "aux": "https://m.adquan.com/creative/detail/348231",
+      "fact": "核对范围见公开研究笔记 WX5-19。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C25",
+      "name": "玻璃保鲜盒",
+      "status": "仍缺对应商品",
+      "todo": "玻璃盒体、密封圈、锁扣与所选容量。",
+      "n": 0,
+      "round": 5,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [],
+      "url": "https://www.locknlock.com/eng/product/container/food-storage/euro-glass",
+      "aux": "https://pdf.dfcfw.com/pdf/H3_AP202501081641862062_1.pdf",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C28",
+      "name": "电热水壶",
+      "status": "仍缺对应商品",
+      "todo": "核同款店铺、单品链接和展开／折叠状态，再核水位与容量。",
+      "n": 0,
+      "round": 5,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [],
+      "url": "https://www.adgen.work/hot_products",
+      "aux": "https://detail.youzan.com/show/goods?alias=2fz4x3wamoxsc9j",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C31",
+      "name": "电热饭盒",
+      "status": "新增异渠道型号和详情",
+      "todo": "同款接电、加热内胆、拆洗与件数。",
+      "n": 7,
+      "round": 5,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [
+        "YZ5-31"
+      ],
+      "url": "https://detail.youzan.com/show/goods?alias=2xbljuk95jiukxo",
+      "aux": "https://www.bears.com.cn/products/kitcheninfo.html?id=75",
+      "fact": "核对范围见公开研究笔记 YZ5-31。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C33",
+      "name": "咖啡豆",
+      "status": "仍缺对应商品",
+      "todo": "核该500g拼配的小店商品码、买家轮播、豆粒和背标。",
+      "n": 0,
+      "round": 5,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [],
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202504221660293828_1.pdf",
+      "aux": "https://m.seasoncoffee.cn/sys-pd/26.html",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C36",
+      "name": "罐装饮料",
+      "status": "新增渠道商品文字佐证",
+      "todo": "补该罐的净含量、箱数、所选售卖规格和完整轮播。",
+      "n": 3,
+      "round": 5,
+      "before": "跨平台借鉴",
+      "after": "文字佐证",
+      "track": "优先缺口",
+      "ids": [
+        "WX5-36"
+      ],
+      "url": "https://www.woshipm.com/share/6186227.html",
+      "aux": "https://wljhealth.com/article/2616.html",
+      "fact": "核对范围见公开研究笔记 WX5-36。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C75",
+      "name": "即食米饭／速食主食",
+      "status": "仍缺对应商品",
+      "todo": "同款开盒、配料与加热前后，商品入口可回查。",
+      "n": 0,
+      "round": 5,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "优先缺口",
+      "ids": [],
+      "aux": "https://m.ebrun.com/608648.html",
+      "url": "https://m.ebrun.com/608648.html",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C23",
+      "name": "抽纸／家庭消耗品",
+      "status": "原款待店内图集",
+      "todo": "补清风同款买家轮播、抽出的单张、包装背标及装箱。不合并洁柔6包。",
+      "n": 0,
+      "round": 5,
+      "before": "分享海报",
+      "after": "分享海报",
+      "track": "原款复查",
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C32",
+      "name": "茶叶／品鉴小袋",
+      "status": "原款待店内图集",
+      "todo": "补同一商品干茶、冲泡茶汤、袋重与整盒规格。",
+      "n": 0,
+      "round": 5,
+      "before": "分享海报",
+      "after": "分享海报",
+      "track": "原款复查",
+      "ids": [],
+      "url": "",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C47",
+      "name": "艺术日历／图书礼品",
+      "status": "原款待店内图集",
+      "todo": "微信内该特别版的轮播编号、封底、内页跨版及随书物。",
+      "n": 0,
+      "round": 5,
+      "before": "分享海报",
+      "after": "分享海报",
+      "track": "原款复查",
+      "ids": [],
+      "aux": "https://podcasts.apple.com/cn/podcast/sp02-%E9%83%BD%E8%AF%B4%E6%B6%88%E8%B4%B9%E9%99%8D%E7%BA%A7-%E9%95%BF%E6%B2%99%E6%80%8E%E4%B9%88%E6%80%BB%E8%83%BD%E8%B7%91%E5%87%BA%E7%88%86%E6%AC%BE%E5%93%81%E7%89%8C/id1527251897?i=1000800879931",
+      "url": "https://podcasts.apple.com/cn/podcast/sp02-%E9%83%BD%E8%AF%B4%E6%B6%88%E8%B4%B9%E9%99%8D%E7%BA%A7-%E9%95%BF%E6%B2%99%E6%80%8E%E4%B9%88%E6%80%BB%E8%83%BD%E8%B7%91%E5%87%BA%E7%88%86%E6%AC%BE%E5%93%81%E7%89%8C/id1527251897?i=1000800879931",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C34",
+      "name": "冻干水果／小包装零食",
+      "status": "原款待店内图集",
+      "todo": "补肉脯可打开的单品卡、单包克重及轮播。冻干水果分支仍缺。",
+      "n": 0,
+      "round": 5,
+      "before": "旁证图",
+      "after": "旁证图",
+      "track": "原款复查",
+      "ids": [],
+      "url": "https://finance.sina.com.cn/roll/2025-02-11/doc-inekccea2655090.shtml",
+      "aux": "https://www.zhizhizhi.com/n/crtmj",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C35",
+      "name": "鲜干果／整箱椰枣",
+      "status": "原款待店内图集",
+      "todo": "仍需微信内当前在售的同款商品页、轮播与条码。椰枣另取样。",
+      "n": 0,
+      "round": 5,
+      "before": "旁证图",
+      "after": "旁证图",
+      "track": "原款复查",
+      "ids": [],
+      "url": "https://haoxiangni.cn/news/show/1498.aspx",
+      "aux": "https://detail.youzan.com/show/goods?alias=2ou4kqfjexrxibp",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C63",
+      "name": "纸尿裤／尿片",
+      "status": "原款待店内图集",
+      "todo": "当前尺码、包装片数、腰围和侧边结构的微信图册。",
+      "n": 0,
+      "round": 5,
+      "before": "旁证图",
+      "after": "旁证图",
+      "track": "原款复查",
+      "ids": [],
+      "url": "https://www.wlcbw.com/78342.html",
+      "aux": "https://mall.jd.com/view_search-2601821-29605014-99-1-20-1.html",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C70",
+      "name": "便携茶具／陶瓷杯套装",
+      "status": "原款待店内图集",
+      "todo": "容量分别标到对应器件，茶叶销售与否说明",
+      "n": 0,
+      "round": 5,
+      "before": "旁证图",
+      "after": "旁证图",
+      "track": "原款复查",
+      "ids": [],
+      "url": "https://shiquansmart.com/products.html",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C48",
+      "name": "文字书／非虚构",
+      "status": "原款新增微信分享海报",
+      "todo": "封底、内页跨版、赠册实物，以及同款店内轮播和图序。",
+      "n": 1,
+      "round": 5,
+      "before": "旁证图",
+      "after": "分享海报",
+      "track": "原款复查",
+      "ids": [
+        "WX5-48"
+      ],
+      "aux": "https://www.jiazhixinfa.com/",
+      "url": "https://www.jiazhixinfa.com/",
+      "fact": "核对范围见公开研究笔记 WX5-48。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C75",
+      "name": "即食米饭／速食主食",
+      "status": "跨渠道有序商品图",
+      "todo": "多口味使用同一构图与标注位置，切换口味不改变对比尺度。微信小店同款身份及图序仍待核。",
+      "n": 8,
+      "round": 6,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "第六轮",
+      "ids": [
+        "YZ6-75"
+      ],
+      "url": "https://detail.youzan.com/show/goods?alias=3f5egmieyvbnx4m",
+      "fact": "核对范围见公开研究笔记 YZ6-75。"
+    },
+    {
+      "platform": "视频号／微信小店",
+      "rid": "C33",
+      "name": "咖啡豆",
+      "status": "品牌商品页和渠道声明",
+      "todo": "品牌页列详情图片的文件名，未取得可核实的店内实图，不推断镜头次序或视觉内容。",
+      "n": 0,
+      "round": 6,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "第六轮",
+      "ids": [
+        "BR6-33"
+      ],
+      "url": "https://m.seasoncoffee.cn/sys-pd/26.html",
+      "fact": "核对范围见公开研究笔记 BR6-33。"
+    }
+  ]
+}

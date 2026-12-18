@@ -1,0 +1,786 @@
+{
+  "channel": {
+    "name": "Wildberries",
+    "region": "俄罗斯为主，含全球站样本",
+    "ids": [
+      "C01",
+      "C02",
+      "C03",
+      "C05",
+      "C06",
+      "C08",
+      "C09",
+      "C11",
+      "C14",
+      "C16",
+      "C19",
+      "C21",
+      "C23",
+      "C25",
+      "C33",
+      "C39",
+      "C47",
+      "C50",
+      "C52",
+      "C55",
+      "C63",
+      "C64",
+      "C65"
+    ],
+    "logic": "功能结构拍清使用动作，床品看展开尺寸，鞋服看试穿与尺表。",
+    "slot": "俄文标题只传达当前画面的一个问题；样本售后文字与平台规则分查，先核同款结构。",
+    "gap": "80 cm 竖向款灰座和黑座分别核 11 图；白座 KFF0013WT 仍待 WB 商品号。",
+    "nav": "https://www.wildberries.ru/",
+    "sampleids": [
+      "WB2",
+      "WB4",
+      "WB5",
+      "WB-R2-03",
+      "WB-R2-05",
+      "WB-R2-06",
+      "WB-R2-11",
+      "WB-R2-14",
+      "WB-R2-16",
+      "WB-R2-21",
+      "WB-R2-23",
+      "WB-R2-25",
+      "WB-R2-39",
+      "WB-R2-47",
+      "WB-R2-50",
+      "WB-R2-52",
+      "WB-R2-63",
+      "WB-R2-63B",
+      "WB-R2-64",
+      "WB-R2-65",
+      "WB-R3-02",
+      "WB-R3-55",
+      "B55H-R4",
+      "WB5-G",
+      "WB5-B"
+    ],
+    "levels": {
+      "跨平台借鉴": 1,
+      "商品图": 18,
+      "文字佐证": 4
+    }
+  },
+  "combinations": [
+    {
+      "platform": "Wildberries",
+      "rid": "C01",
+      "group": "孕哺与母婴",
+      "name": "哺乳文胸",
+      "level": "跨平台借鉴",
+      "same": [],
+      "other": [
+        "SP2"
+      ],
+      "hero": "正面半身，肩带、两扣和下围完整，肤色与内衣有明暗反差",
+      "seq": "同机位开／合扣→背扣调节→内侧衬垫→测量与选码",
+      "check": "扣型、中心褶、背扣行列、配色、当前尺表逐项按样衣复核"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C02",
+      "group": "孕哺与母婴",
+      "name": "吸奶器兼容内衣",
+      "level": "商品图",
+      "same": [
+        "WB-R3-02"
+      ],
+      "other": [
+        "TT2"
+      ],
+      "hero": "家居半身或全身中同时保留双手、接瓶和管线",
+      "seq": "切换工作场景→正侧连接图→法兰入口→后背与排扣",
+      "check": "吸奶器是否另购，兼容型号、孔位和承托方式"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C03",
+      "group": "孕哺与母婴",
+      "name": "婴儿连体衣",
+      "level": "商品图",
+      "same": [
+        "WB-R2-03"
+      ],
+      "other": [
+        "SP9"
+      ],
+      "hero": "两件折叠同框露出印花，附一张无装饰全貌",
+      "seq": "面料罗纹→装箱件数→护领、拉链与换片动作→测点与两组上身→洗护",
+      "check": "尺码口径、件数、拉链方向、脚套与否"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C05",
+      "group": "服装",
+      "name": "吊带／修身连衣裙",
+      "level": "商品图",
+      "same": [
+        "WB-R2-05"
+      ],
+      "other": [
+        "SP7",
+        "TB3"
+      ],
+      "hero": "浅底全身正面，肩带到鞋跟留全，下摆与背景分离",
+      "seq": "正面→交叉肩带背面→裙缘与领口→无模特单裙",
+      "check": "不拉长腿；色差、里衬和开衩按所选变体"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C06",
+      "group": "服装",
+      "name": "牛仔裤／直筒裤",
+      "level": "商品图",
+      "same": [
+        "WB-R2-06"
+      ],
+      "other": [
+        "JEAN"
+      ],
+      "hero": "腰头到裤脚同框，另留较小全身图帮助判断比例",
+      "seq": "自然站姿→屈膝→侧后→腰头和后袋",
+      "check": "腰围平铺／围长区分；裤脚不拼接其他裤长"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C08",
+      "group": "鞋靴",
+      "name": "休闲跑鞋／训练鞋",
+      "level": "文字佐证",
+      "same": [
+        "WB5"
+      ],
+      "other": [
+        "SP6",
+        "JD3"
+      ],
+      "hero": "单只鞋侧前方置中，鞋头朝留白，鞋底轮廓离底边有余量",
+      "seq": "侧视中底→俯视鞋口→后跟和外底纹→上脚和脚长表",
+      "check": "左右脚和纹路方向一致；回弹性能另需依据"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C09",
+      "group": "鞋靴",
+      "name": "季节鞋／皮鞋",
+      "level": "文字佐证",
+      "same": [
+        "WB5"
+      ],
+      "other": [],
+      "hero": "侧前平视，侧光扫过鞋面与包边",
+      "seq": "俯视鞋口→内里近摄→外底→穿袜时的脚长换码",
+      "check": "真皮、保暖及防滑文字取材质资料，尺码随地区"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C11",
+      "group": "箱包与配饰",
+      "name": "通勤托特包",
+      "level": "商品图",
+      "same": [
+        "WB-R2-11"
+      ],
+      "other": [
+        "TB4"
+      ],
+      "hero": "模特侧肩背包，露出完整包口和装饰边",
+      "seq": "肩背尺度→袋边车线→挂起的整包→开口",
+      "check": "提手垂高、底宽和内袋分开量，布料纹样保真"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C14",
+      "group": "美妆个护",
+      "name": "唇油／彩妆试色",
+      "level": "商品图",
+      "same": [
+        "WB-R2-14"
+      ],
+      "other": [
+        "TT1"
+      ],
+      "hero": "六支并排或扇排，可读套装数量",
+      "seq": "单支开盖→滚珠头近景；若要做试色，另拍同款实物",
+      "check": "肤色、光泽和覆盖力勿用后期加强；影像不跨色号"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C16",
+      "group": "美妆个护",
+      "name": "面霜／套装",
+      "level": "商品图",
+      "same": [
+        "WB-R2-16"
+      ],
+      "other": [
+        "TM5"
+      ],
+      "hero": "保留管身与容量，留足标签阅读空间",
+      "seq": "乳霜刮痕→瓶背成分→使用方式；医学和年龄主张另行核实",
+      "check": "试用装、赠品和正装分开；活动日期单独维护"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C19",
+      "group": "家纺家居",
+      "name": "床品四件套／床单",
+      "level": "文字佐证",
+      "same": [
+        "WB2"
+      ],
+      "other": [
+        "OZ3"
+      ],
+      "hero": "床尾略俯视，完整被面花纹、枕套和落边入画",
+      "seq": "逐件摊开→面料织纹→床角包边→各件宽长",
+      "check": "印花方向一致，枕芯与床褥是否随附说明"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C21",
+      "group": "收纳清洁",
+      "name": "抽屉分隔板",
+      "level": "商品图",
+      "same": [
+        "WB-R2-21"
+      ],
+      "other": [
+        "TMU1"
+      ],
+      "hero": "斜俯拍分好区的抽屉，标清哪两件是商品",
+      "seq": "同屉整理前后→按压撑紧→内宽测量→安装→两件装",
+      "check": "量抽屉内径而非外径，勿以多个套装拼出格数"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C23",
+      "group": "收纳清洁",
+      "name": "抽纸／家庭消耗品",
+      "level": "商品图",
+      "same": [
+        "WB-R2-23"
+      ],
+      "other": [
+        "JD4"
+      ],
+      "hero": "六盒堆叠，总抽数与乘法关系分层排版",
+      "seq": "单盒尺寸→运输箱→抽用状态→单张规格",
+      "check": "包、抽、张和层的单位不能混用"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C25",
+      "group": "厨房餐具",
+      "name": "玻璃保鲜盒",
+      "level": "商品图",
+      "same": [
+        "WB-R2-25"
+      ],
+      "other": [
+        "SH3"
+      ],
+      "hero": "厨房台面一盒一盖，盖子移开露出开口",
+      "seq": "合盖正面→分拆清洗→冰箱摆放→盒体外尺寸→包装箱",
+      "check": "可加热的组件和温度范围分别核标签，单件与多规格区分"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C33",
+      "group": "食品饮料",
+      "name": "咖啡豆",
+      "level": "文字佐证",
+      "same": [
+        "WB4"
+      ],
+      "other": [
+        "SP3"
+      ],
+      "hero": "正袋为主体，旁边少量同批次豆子；文字避开反光",
+      "seq": "标签近摄→整豆颗粒→研磨与出杯→包装阀或封口",
+      "check": "研磨选项、产区、批次按当前袋核；风味词为描述"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C39",
+      "group": "数码与电脑",
+      "name": "无线耳机",
+      "level": "商品图",
+      "same": [
+        "WB-R2-39"
+      ],
+      "other": [
+        "LZ1",
+        "PD1"
+      ],
+      "hero": "打开仓盖，一只耳机离仓，显示窗朝前",
+      "seq": "闭仓与双耳→净底入仓正面；续航旁列测试条件",
+      "check": "不要混用主动降噪／通话降噪；续航需基于本型号"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C47",
+      "group": "文具图书",
+      "name": "艺术日历／图书礼品",
+      "level": "商品图",
+      "same": [
+        "WB-R2-47"
+      ],
+      "other": [
+        "JD5"
+      ],
+      "hero": "正面摊开可读内页，将适用年月靠近历面",
+      "seq": "封面→斜侧内页与尺寸→斜侧封面",
+      "check": "当前年份、版别、赠品一致，读样可获授权再使用"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C50",
+      "group": "玩具与手作",
+      "name": "积木盒／拼搭套装",
+      "level": "商品图",
+      "same": [
+        "WB-R2-50"
+      ],
+      "other": [
+        "SH2"
+      ],
+      "hero": "用实际方块搭成一座塔，件数和年龄标志各占一角",
+      "seq": "按色清点→手部拼搭→接口细节；适龄按包装核",
+      "check": "颗粒数、年龄标识、示例能否同时搭建按盒面"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C52",
+      "group": "运动户外",
+      "name": "瑜伽垫／训练垫",
+      "level": "商品图",
+      "same": [
+        "WB-R2-52"
+      ],
+      "other": [
+        "TT3"
+      ],
+      "hero": "垫面从近景铺向人物，尺寸文字另放底边",
+      "seq": "铺开和卷起的尺寸→上下纹理→卷束携带→护理",
+      "check": "手按仅说明变形；防滑与回弹需实测"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C55",
+      "group": "宠物用品",
+      "name": "壁挂猫抓柱",
+      "level": "商品图",
+      "same": [
+        "B55H-R4",
+        "WB5-G",
+        "WB5-B"
+      ],
+      "other": [
+        "OZ2",
+        "B55-R4"
+      ],
+      "hero": "整柱加猫的尺度参照，顶底支架入画",
+      "seq": "绳纹→固定支架→安装孔距→离地高度示意",
+      "check": "区分总长和可抓高度；墙体类型与紧固件单标"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C63",
+      "group": "孕哺与母婴",
+      "name": "纸尿裤／尿片",
+      "level": "商品图",
+      "same": [
+        "WB-R2-63",
+        "WB-R2-63B"
+      ],
+      "other": [
+        "DIAP"
+      ],
+      "hero": "包装正面同时放大尺码、体重档与片数",
+      "seq": "腰臀上身→活动姿势→腿边与湿显说明→同系列尺码",
+      "check": "尺码、片数、版本按选中包装，不用液体特效证明吸收量"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C64",
+      "group": "服装",
+      "name": "基础 T 恤／上装",
+      "level": "商品图",
+      "same": [
+        "WB-R2-64"
+      ],
+      "other": [
+        "TSHIRT"
+      ],
+      "hero": "浅底半身靠近，保留V尖和袖口",
+      "seq": "测量线与尺码→领边近景→背面→自然站姿",
+      "check": "宽松程度依赖尺码和模特，不拉伸轮廓"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C65",
+      "group": "箱包与配饰",
+      "name": "手链／蛇链",
+      "level": "商品图",
+      "same": [
+        "WB-R2-65"
+      ],
+      "other": [
+        "JEWEL"
+      ],
+      "hero": "手腕在白衣前，整段链面进入画幅",
+      "seq": "内腕扣件→两端配对近景→闭合全貌→量腕方法",
+      "check": "不同链长用真实测量，搭配吊坠与基本件分开"
+    }
+  ],
+  "history": [
+    {
+      "platform": "Wildberries",
+      "rid": "C02",
+      "name": "吸奶器兼容内衣",
+      "status": "近类商品",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "https://www.wildberries.ru/catalog/263514865/detail.aspx",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C03",
+      "name": "婴儿连体衣",
+      "status": "已核主图及附图",
+      "todo": "已读完整编号图册。跨卖家重复性、具体参数仍需独立核实。",
+      "n": 27,
+      "updated": true,
+      "round": 2,
+      "ids": [
+        "WB-R2-03"
+      ],
+      "url": "https://www.wildberries.ru/catalog/573885874/detail.aspx",
+      "fact": "核对范围见公开研究笔记 WB-R2-03。"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C05",
+      "name": "吊带／修身连衣裙",
+      "status": "已核主图及附图",
+      "todo": "已读完整编号图册。跨卖家重复性、具体参数仍需独立核实。",
+      "n": 11,
+      "updated": true,
+      "round": 2,
+      "ids": [
+        "WB-R2-05"
+      ],
+      "url": "https://www.wildberries.ru/catalog/164277333/detail.aspx",
+      "fact": "核对范围见公开研究笔记 WB-R2-05。"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C06",
+      "name": "牛仔裤／直筒裤",
+      "status": "已核主图及附图",
+      "todo": "已读完整编号图册。跨卖家重复性、具体参数仍需独立核实。",
+      "n": 10,
+      "updated": true,
+      "round": 2,
+      "ids": [
+        "WB-R2-06"
+      ],
+      "url": "https://www.wildberries.ru/catalog/854843897/detail.aspx",
+      "fact": "核对范围见公开研究笔记 WB-R2-06。"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C11",
+      "name": "通勤托特包",
+      "status": "已核主图及附图",
+      "todo": "已读完整编号图册。跨卖家重复性、具体参数仍需独立核实。",
+      "n": 9,
+      "updated": true,
+      "round": 2,
+      "ids": [
+        "WB-R2-11"
+      ],
+      "url": "https://www.wildberries.ru/catalog/341644345/detail.aspx",
+      "fact": "核对范围见公开研究笔记 WB-R2-11。"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C14",
+      "name": "唇油／彩妆试色",
+      "status": "已核主图及附图",
+      "todo": "已读完整编号图册。跨卖家重复性、具体参数仍需独立核实。",
+      "n": 3,
+      "updated": true,
+      "round": 2,
+      "ids": [
+        "WB-R2-14"
+      ],
+      "url": "https://www.wildberries.ru/catalog/289811517/detail.aspx",
+      "fact": "核对范围见公开研究笔记 WB-R2-14。"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C16",
+      "name": "面霜／套装",
+      "status": "已核主图及附图",
+      "todo": "已读完整编号图册。跨卖家重复性、具体参数仍需独立核实。",
+      "n": 14,
+      "updated": true,
+      "round": 2,
+      "ids": [
+        "WB-R2-16"
+      ],
+      "url": "https://www.wildberries.ru/catalog/305234764/detail.aspx",
+      "fact": "核对范围见公开研究笔记 WB-R2-16。"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C21",
+      "name": "抽屉分隔板",
+      "status": "已核主图及附图",
+      "todo": "已读完整编号图册。跨卖家重复性、具体参数仍需独立核实。",
+      "n": 13,
+      "updated": true,
+      "round": 2,
+      "ids": [
+        "WB-R2-21"
+      ],
+      "url": "https://www.wildberries.ru/catalog/169699755/detail.aspx",
+      "fact": "核对范围见公开研究笔记 WB-R2-21。"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C23",
+      "name": "抽纸／家庭消耗品",
+      "status": "已核主图及附图",
+      "todo": "已读完整编号图册。跨卖家重复性、具体参数仍需独立核实。",
+      "n": 10,
+      "updated": true,
+      "round": 2,
+      "ids": [
+        "WB-R2-23"
+      ],
+      "url": "https://www.wildberries.ru/catalog/799588117/detail.aspx",
+      "fact": "核对范围见公开研究笔记 WB-R2-23。"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C25",
+      "name": "玻璃保鲜盒",
+      "status": "已核主图及附图",
+      "todo": "已读完整编号图册。跨卖家重复性、具体参数仍需独立核实。",
+      "n": 17,
+      "updated": true,
+      "round": 2,
+      "ids": [
+        "WB-R2-25"
+      ],
+      "url": "https://www.wildberries.ru/catalog/8323570/detail.aspx",
+      "fact": "核对范围见公开研究笔记 WB-R2-25。"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C39",
+      "name": "无线耳机",
+      "status": "已核主图及附图",
+      "todo": "已读完整编号图册。跨卖家重复性、具体参数仍需独立核实。",
+      "n": 3,
+      "updated": true,
+      "round": 2,
+      "ids": [
+        "WB-R2-39"
+      ],
+      "url": "https://www.wildberries.ru/catalog/540278945/detail.aspx",
+      "fact": "核对范围见公开研究笔记 WB-R2-39。"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C47",
+      "name": "艺术日历／图书礼品",
+      "status": "已核主图及附图",
+      "todo": "已读完整编号图册。跨卖家重复性、具体参数仍需独立核实。",
+      "n": 4,
+      "updated": true,
+      "round": 2,
+      "ids": [
+        "WB-R2-47"
+      ],
+      "url": "https://www.wildberries.ru/catalog/254004254/detail.aspx",
+      "fact": "核对范围见公开研究笔记 WB-R2-47。"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C50",
+      "name": "积木盒／拼搭套装",
+      "status": "已核主图及附图",
+      "todo": "已读完整编号图册。跨卖家重复性、具体参数仍需独立核实。",
+      "n": 5,
+      "updated": true,
+      "round": 2,
+      "ids": [
+        "WB-R2-50"
+      ],
+      "url": "https://www.wildberries.ru/catalog/623022543/detail.aspx",
+      "fact": "核对范围见公开研究笔记 WB-R2-50。"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C52",
+      "name": "瑜伽垫／训练垫",
+      "status": "已核主图及附图",
+      "todo": "已读完整编号图册。跨卖家重复性、具体参数仍需独立核实。",
+      "n": 16,
+      "updated": true,
+      "round": 2,
+      "ids": [
+        "WB-R2-52"
+      ],
+      "url": "https://www.wildberries.ru/catalog/263077945/detail.aspx",
+      "fact": "核对范围见公开研究笔记 WB-R2-52。"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C55",
+      "name": "壁挂猫抓柱",
+      "status": "近类商品",
+      "todo": "补对应平台的单品链接、首图、附图及所选规格。",
+      "n": 0,
+      "updated": false,
+      "round": 2,
+      "ids": [],
+      "url": "https://www.wildberries.ru/catalog/179104711/detail.aspx",
+      "fact": "未关联可公开的同款样本，沿用待核状态。"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C63",
+      "name": "纸尿裤／尿片",
+      "status": "已核主图及附图",
+      "todo": "已读完整编号图册。跨卖家重复性、具体参数仍需独立核实。",
+      "n": 8,
+      "updated": true,
+      "round": 2,
+      "ids": [
+        "WB-R2-63",
+        "WB-R2-63B"
+      ],
+      "url": "https://www.wildberries.ru/catalog/51916511/detail.aspx",
+      "fact": "核对范围见公开研究笔记 WB-R2-63、WB-R2-63B。"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C64",
+      "name": "基础 T 恤／上装",
+      "status": "已核主图及附图",
+      "todo": "已读完整编号图册。跨卖家重复性、具体参数仍需独立核实。",
+      "n": 7,
+      "updated": true,
+      "round": 2,
+      "ids": [
+        "WB-R2-64"
+      ],
+      "url": "https://www.wildberries.ru/catalog/170794704/detail.aspx",
+      "fact": "核对范围见公开研究笔记 WB-R2-64。"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C65",
+      "name": "手链／蛇链",
+      "status": "已核主图及附图",
+      "todo": "已读完整编号图册。跨卖家重复性、具体参数仍需独立核实。",
+      "n": 20,
+      "updated": true,
+      "round": 2,
+      "ids": [
+        "WB-R2-65"
+      ],
+      "url": "https://www.wildberries.ru/catalog/36215299/detail.aspx",
+      "fact": "核对范围见公开研究笔记 WB-R2-65。"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C02",
+      "name": "吸奶器兼容内衣",
+      "status": "取得原生主附图",
+      "todo": "核实际适配型号、发货范围及其他尺码。买家端个性排序未单独核。",
+      "n": 8,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "商品图",
+      "track": "上轮缺口",
+      "changed": true,
+      "ids": [
+        "WB-R3-02"
+      ],
+      "url": "https://www.wildberries.ru/catalog/7975603/detail.aspx",
+      "native": "https://www.wildberries.ru/catalog/7975603/detail.aspx",
+      "aux": "https://basket-01.wbbasket.ru/vol79/part7975/7975603/info/ru/card.json",
+      "fact": "核对范围见公开研究笔记 WB-R3-02。"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C55",
+      "name": "壁挂猫抓柱",
+      "status": "线索／排除",
+      "todo": "需俄罗斯WB单品号、圆柱端面、两端安装和离墙距离。",
+      "n": 0,
+      "round": 3,
+      "before": "跨平台借鉴",
+      "after": "跨平台借鉴",
+      "track": "上轮缺口",
+      "changed": false,
+      "ids": [
+        "WB-R3-55"
+      ],
+      "url": "https://www.wildberries.ru/catalog/931078290/detail.aspx",
+      "aux": "https://kotomoto.store/catalog/nastennaya-kogtetochka-stolbik-s-belym-kanatom-80sm-belyj/",
+      "fact": "核对范围见公开研究笔记 WB-R3-55。"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C55",
+      "name": "壁挂猫抓柱",
+      "status": "新增 WB 官方图册 · 横向旋转款",
+      "todo": "横向款还缺挂件孔距和适用墙材。竖向固定柱仍需单独核 WB 货号、安装高度与两端支架。",
+      "n": 14,
+      "round": 4,
+      "before": "跨平台借鉴",
+      "after": "商品图",
+      "track": "优先缺口",
+      "ids": [
+        "B55H-R4",
+        "B55-R4"
+      ],
+      "url": "https://www.wildberries.ru/catalog/116567954/detail.aspx",
+      "aux": "https://kotomoto.store/catalog/nastennaya-kogtetochka-stolbik-s-belym-kanatom-80sm-belyj/",
+      "fact": "核对范围见公开研究笔记 B55H-R4、B55-R4。"
+    },
+    {
+      "platform": "Wildberries",
+      "rid": "C55",
+      "name": "壁挂猫抓柱",
+      "status": "两款竖向固定柱图册已核",
+      "todo": "白座 KFF0013WT 的 WB 货号。具体墙材、紧固件清单、孔距与建议离地高度。",
+      "n": 22,
+      "round": 5,
+      "before": "商品图",
+      "after": "商品图",
+      "track": "竖向固定柱",
+      "ids": [
+        "WB5-G",
+        "WB5-B"
+      ],
+      "url": "https://www.wildberries.ru/catalog/209962354/detail.aspx",
+      "aux": "https://www.wildberries.ru/catalog/295591491/detail.aspx",
+      "fact": "核对范围见公开研究笔记 WB5-G、WB5-B。"
+    }
+  ]
+}
