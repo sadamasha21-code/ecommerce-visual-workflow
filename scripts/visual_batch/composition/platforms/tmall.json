@@ -1,0 +1,202 @@
+{
+  "name": "天猫",
+  "regions": [
+    "CN"
+  ],
+  "sources": [],
+  "note": "按图位记录来源；导出尺寸为工作室审阅尺寸。",
+  "override": [
+    {
+      "groups": [
+        "家纺家居"
+      ],
+      "categories": [
+        "L02"
+      ],
+      "slots": {
+        "hero": {
+          "allowed": [
+            "T07"
+          ],
+          "facts": [
+            "clean_photo"
+          ],
+          "captions": false,
+          "size": [
+            1200,
+            1200
+          ],
+          "headline": false,
+          "mode": "draft",
+          "sources": [
+            "TMFurn",
+            "TM",
+            "TMI"
+          ],
+          "proof": {
+            "grade": "正文",
+            "placement": "住宅家具第一张全貌图",
+            "observed": "品控内嵌家具标准 §2.1.2 写明实物拍摄，建议首张用正面全貌，可选场景或白底。",
+            "gap": "原文末次标注修订为 2016 年；本款品牌素材拍摄工艺、现行规则和实际销售图权仍待验。",
+            "checked": "2026-11-29",
+            "previous": "旁证",
+            "composition": "单幅完整前侧展示，扶手、椅脚和靠背同框；品牌图库为略带角度的前视。"
+          }
+        },
+        "gallery": {
+          "allowed": [
+            "T16",
+            "T09"
+          ],
+          "facts": [
+            "clean_photo"
+          ],
+          "captions": false,
+          "size": [
+            1200,
+            1200
+          ],
+          "headline": false,
+          "mode": "draft",
+          "sources": [
+            "TMFurn",
+            "TMI",
+            "TM"
+          ],
+          "proof": {
+            "grade": "正文",
+            "placement": "住宅家具后续图序",
+            "observed": "同节建议第二张侧面或背面全貌，随后放三张细节。这里按建议实测五张商品图。",
+            "gap": "上述顺序属于旧版建议；局部裁切取自品牌原图，独立拍摄张数和当前家具后台另核。",
+            "checked": "2026-11-29",
+            "previous": "旁证",
+            "composition": "第二张看背架，后续依次看靠背包边、弯木扶手、背架横撑。"
+          }
+        }
+      }
+    }
+  ],
+  "slots": {
+    "hero": {
+      "allowed": [
+        "T07"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false,
+      "size": [
+        1200,
+        1200
+      ],
+      "headline": false,
+      "mode": "draft",
+      "sources": [
+        "TM",
+        "TMI"
+      ],
+      "proof": {
+        "grade": "旁证",
+        "placement": "商品首图",
+        "observed": "按类目区分首图，样例以品牌型号对应的整件立图识别。",
+        "gap": "本品类后台 malllist 图要求待核。",
+        "checked": "2026-11-29"
+      },
+      "category_proof": {
+        "L02": {
+          "gap": "家具后台 malllist 图要求待核。"
+        }
+      }
+    },
+    "gallery": {
+      "allowed": [
+        "T09",
+        "T16",
+        "T08",
+        "T14",
+        "T11",
+        "T12"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false,
+      "size": [
+        1200,
+        1200
+      ],
+      "headline": false,
+      "mode": "draft",
+      "sources": [
+        "TMI",
+        "TM"
+      ],
+      "proof": {
+        "grade": "旁证",
+        "placement": "商品图库附图",
+        "observed": "按图集位置展示本款实物细节。手机第二张图有专门规则。",
+        "gap": "具体到本款的附图顺序待核。",
+        "checked": "2026-11-29"
+      },
+      "category_proof": {
+        "L02": {
+          "gap": "具体到此椅的附图顺序待核。"
+        }
+      }
+    },
+    "content_cover": {
+      "allowed": [
+        "T17"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false,
+      "size": [
+        900,
+        1600
+      ],
+      "headline": false,
+      "mode": "draft",
+      "sources": [
+        "TMLive",
+        "TMC"
+      ],
+      "proof": {
+        "grade": "正文",
+        "placement": "天猫直播间预告（手册所载）",
+        "observed": "创建直播间的操作手册明确要求横、竖两份封面，并要求先取得直播权限。",
+        "gap": "手册未标发布日期，链接的控制台本次未能验证；须在当前获权账号核对两版是否都接收。普通内容流的单传封面仍待核。",
+        "checked": "2026-11-29",
+        "previous": "待核",
+        "composition": "使用与发布内容一致的本款画面，核对入口及方向。"
+      },
+      "entry": "live_preview",
+      "formats": {
+        "portrait": {
+          "size": [
+            900,
+            1600
+          ],
+          "allowed": [
+            "T17"
+          ]
+        },
+        "landscape": {
+          "size": [
+            1600,
+            900
+          ],
+          "allowed": [
+            "T18"
+          ]
+        }
+      },
+      "category_proof": {
+        "L02": {
+          "composition": "横版用整椅与包边并列，竖版用室内角度衔接面料。两版独立排版。"
+        }
+      }
+    }
+  }
+}

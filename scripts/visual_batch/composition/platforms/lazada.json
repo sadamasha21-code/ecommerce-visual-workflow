@@ -1,0 +1,114 @@
+{
+  "name": "Lazada",
+  "regions": [
+    "SG"
+  ],
+  "sources": [],
+  "note": "按图位记录来源；导出尺寸为工作室审阅尺寸。",
+  "override": [],
+  "slots": {
+    "hero": {
+      "allowed": [
+        "T07"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false,
+      "size": [
+        1200,
+        1200
+      ],
+      "headline": false,
+      "mode": "draft",
+      "sources": [
+        "LAshow",
+        "LAUpload",
+        "LA",
+        "LAi"
+      ],
+      "proof": {
+        "grade": "旁证",
+        "placement": "新加坡商品首图",
+        "observed": "区域课程明确分开商品主图、SKU 变体图及 Showcase 展示图。",
+        "gap": "在 SG 本品类 Add Product 中分别检查 Product Images 第一张与 Showcase 的校验提示。",
+        "checked": "2026-11-29",
+        "previous": "旁证",
+        "composition": "保留完整前视，方图无卖点文字。"
+      },
+      "category_proof": {
+        "L02": {
+          "observed": "区域课程明确分开商品主图、SKU 变体图及 Showcase 展示图。白底是 Showcase 获得推荐资格的建议，不能据此认定 SG 家具图库首图强制白底。",
+          "gap": "在 SG 家具 Add Product 中分别检查 Product Images 第一张与 Showcase 的校验提示。"
+        }
+      }
+    },
+    "gallery": {
+      "allowed": [
+        "T09",
+        "T16",
+        "T08",
+        "T14",
+        "T11",
+        "T12"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false,
+      "size": [
+        1200,
+        1200
+      ],
+      "headline": false,
+      "mode": "draft",
+      "sources": [
+        "LA"
+      ],
+      "proof": {
+        "grade": "正文",
+        "placement": "商品图库附图",
+        "observed": "新加坡站课程建议用不同角度呈现商品。优先采用独立背视实景。",
+        "gap": "像素与图库次序为工作室选择。",
+        "checked": "2026-11-29"
+      }
+    },
+    "content_cover": {
+      "allowed": [
+        "T08"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false,
+      "size": [
+        1200,
+        1200
+      ],
+      "headline": false,
+      "mode": "draft",
+      "sources": [
+        "LAFeed",
+        "LASell",
+        "LALive",
+        "LAc",
+        "LAterms"
+      ],
+      "proof": {
+        "grade": "旁证",
+        "placement": "店铺 Feed 图文帖首幅候选（SG）",
+        "observed": "新加坡卖家页列出 App Feeds；本地卖家教程图一有图文卡，图三有编辑和预览流程。可为这条具体入口制作帖图。",
+        "gap": "教程未展示独立封面上传或首图排序，也未给当前裁切；LazLive 只能核到卖家登录。",
+        "checked": "2026-11-29",
+        "previous": "待核",
+        "composition": "使用与发布内容一致的本款画面，核对入口及方向。"
+      },
+      "entry": "feed_post_image",
+      "category_proof": {
+        "L02": {
+          "composition": "用方形单张窗边实景，让椅背、弯木和底座共同说明文章主题；客户端拼图方式待验。"
+        }
+      }
+    }
+  }
+}

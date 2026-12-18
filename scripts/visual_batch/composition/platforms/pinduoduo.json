@@ -1,0 +1,122 @@
+{
+  "name": "拼多多",
+  "regions": [
+    "CN"
+  ],
+  "sources": [],
+  "note": "按图位记录来源；导出尺寸为工作室审阅尺寸。",
+  "override": [],
+  "slots": {
+    "hero": {
+      "allowed": [
+        "T07"
+      ],
+      "facts": [
+        "clean_photo",
+        "white_background"
+      ],
+      "captions": false,
+      "size": [
+        1200,
+        1200
+      ],
+      "headline": false,
+      "mode": "draft",
+      "sources": [
+        "PDrules",
+        "PDspam",
+        "PDMerchant",
+        "PD",
+        "PDa"
+      ],
+      "proof": {
+        "grade": "正文",
+        "placement": "商品首图",
+        "observed": "通则第 6.2 条要求主图以纯白背景为主、主体居中，不添加品牌文字或标识；第 6.4–6.6 条要求清晰、真实和突出主体。",
+        "gap": "核对本品类表单当前像素和大小要求；公开文本标注最近修订于 2019-09-14，活动入口另查。",
+        "checked": "2026-11-29",
+        "previous": "旁证",
+        "composition": "保持本款全貌和轮廓完整。"
+      },
+      "category_proof": {
+        "L02": {
+          "gap": "核对家具表单当前像素和大小要求；公开文本标注最近修订于 2019-09-14，活动入口另查。",
+          "composition": "保持单把椅子完整入画，白底作为测试选择。"
+        }
+      }
+    },
+    "gallery": {
+      "allowed": [
+        "T09",
+        "T16",
+        "T08",
+        "T14",
+        "T11",
+        "T12"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false,
+      "size": [
+        1200,
+        1200
+      ],
+      "headline": false,
+      "mode": "draft",
+      "sources": [
+        "PDrules",
+        "PDMerchant",
+        "PDa"
+      ],
+      "proof": {
+        "grade": "正文",
+        "placement": "商品图库附图",
+        "observed": "第 6.1 条区分轮播与详情图，第 6.3 条规定主轮播不能加字、边框、角标等；后续图片按第 6.4–6.6 条审清晰度、外形和权利。",
+        "gap": "后台核对本品类后续图数量、排序和单图限制。不将主轮播的禁字条款外推到全部附图。",
+        "checked": "2026-11-29",
+        "previous": "旁证",
+        "composition": "用可核对的本款局部或另一视角补充前图。"
+      },
+      "category_proof": {
+        "L02": {
+          "gap": "后台核对家具后续图数量、排序和单图限制。这里选包边特写，不将主轮播的禁字条款外推到全部附图。",
+          "composition": "单幅靠背包边细节，与首张形成尺度变化。"
+        }
+      }
+    },
+    "content_cover": {
+      "allowed": [
+        "T08"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false,
+      "size": [
+        900,
+        1200
+      ],
+      "headline": false,
+      "mode": "draft",
+      "sources": [
+        "PDLogin",
+        "PDc"
+      ],
+      "proof": {
+        "grade": "旁证",
+        "placement": "多多视频内容候选帧",
+        "observed": "创作者服务平台目前仍转到多多视频／多多直播身份登录。公开入口能核对发布者身份，没有取得包含封面控件的现行官方说明。",
+        "gap": "在多多视频发布面板验证相册、选帧和裁切，勿使用商品讲解视频或直播预告面板代验。",
+        "checked": "2026-11-29",
+        "previous": "旁证",
+        "composition": "使用与发布内容一致的本款画面，核对入口及方向。"
+      },
+      "category_proof": {
+        "L02": {
+          "composition": "使用一张可作为内容镜头的窗边椅背画面。"
+        }
+      }
+    }
+  }
+}

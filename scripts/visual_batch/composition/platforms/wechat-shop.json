@@ -1,0 +1,207 @@
+{
+  "name": "微信小店",
+  "regions": [
+    "CN"
+  ],
+  "sources": [],
+  "note": "按图位记录来源；导出尺寸为工作室审阅尺寸。",
+  "override": [
+    {
+      "groups": [
+        "服装"
+      ],
+      "categories": [
+        "C07"
+      ],
+      "slots": {
+        "hero": {
+          "allowed": [
+            "T07"
+          ],
+          "facts": [
+            "clean_photo",
+            "front_visible"
+          ],
+          "captions": false,
+          "size": [
+            1200,
+            1200
+          ],
+          "headline": false,
+          "mode": "draft",
+          "sources": [
+            "WXrule",
+            "WXhow",
+            "WXguide"
+          ],
+          "proof": {
+            "grade": "正文",
+            "placement": "商品首图",
+            "observed": "首张须完整呈现商品正面；整组至少三张，禁止完全重复。",
+            "gap": "服装叶子类目、活动位和素材授权仍须商家复核。",
+            "checked": "2026-11-29",
+            "composition": "整件保留帽口、双袖及下摆。"
+          }
+        },
+        "gallery": {
+          "allowed": [
+            "T09",
+            "T16",
+            "T08",
+            "T14",
+            "T11",
+            "T12"
+          ],
+          "facts": [
+            "clean_photo"
+          ],
+          "captions": false,
+          "size": [
+            1200,
+            1200
+          ],
+          "headline": false,
+          "mode": "draft",
+          "sources": [
+            "WXrule",
+            "WXhow",
+            "WXguide"
+          ],
+          "proof": {
+            "grade": "正文",
+            "placement": "商品图库附图",
+            "observed": "同组至少三张，检查真实外观与画面差异。1200 方图为本次试排尺寸。",
+            "gap": "服装叶子类目、活动位和素材授权仍须商家复核。",
+            "checked": "2026-11-29",
+            "composition": "使用同一模特正背面与原件帽领局部。组内次序为工作室审阅选型。"
+          }
+        }
+      }
+    }
+  ],
+  "slots": {
+    "hero": {
+      "allowed": [
+        "T07"
+      ],
+      "facts": [
+        "clean_photo",
+        "front_visible"
+      ],
+      "captions": false,
+      "size": [
+        1200,
+        1200
+      ],
+      "headline": false,
+      "mode": "draft",
+      "sources": [
+        "WXrule",
+        "WXhow",
+        "WXguide"
+      ],
+      "proof": {
+        "grade": "正文",
+        "placement": "商品首图",
+        "observed": "首张须完整呈现商品正面；整组至少三张，禁止完全重复。",
+        "gap": "本款实拍角度、具体子类及品牌商用权待商家复核。",
+        "checked": "2026-11-29"
+      },
+      "category_proof": {
+        "L02": {
+          "gap": "本地正面偏侧角度、家具子类及品牌商用权待商家复核。"
+        }
+      }
+    },
+    "gallery": {
+      "allowed": [
+        "T09",
+        "T16",
+        "T08",
+        "T14",
+        "T11",
+        "T12"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false,
+      "size": [
+        1200,
+        1200
+      ],
+      "headline": false,
+      "mode": "draft",
+      "sources": [
+        "WXrule",
+        "WXhow",
+        "WXguide"
+      ],
+      "proof": {
+        "grade": "正文",
+        "placement": "商品图库附图",
+        "observed": "用本款不同视角和局部实拍补充首图，检查轮播原图与成图是否各有差异。",
+        "gap": "标签或包装等额外图项按后台所选子类确认。",
+        "checked": "2026-11-29"
+      },
+      "category_proof": {
+        "L02": {
+          "observed": "保留实拍差异，补靠背背视与包边近景；检查轮播原图、成图均不同。"
+        }
+      }
+    },
+    "content_cover": {
+      "allowed": [
+        "T08",
+        "T17"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false,
+      "size": [
+        900,
+        1440
+      ],
+      "headline": true,
+      "mode": "draft",
+      "sources": [
+        "WXpromo",
+        "WXAd24",
+        "WXp",
+        "WXc",
+        "WXvideo"
+      ],
+      "proof": {
+        "grade": "正文",
+        "placement": "视频号带货短视频封面",
+        "observed": "微信支持的商品推广指南覆盖挂商品的短视频。",
+        "gap": "在挂商品的普通视频发布页确认从相册导入或仅选帧、展示裁切和当前修改次数。",
+        "checked": "2026-11-29",
+        "previous": "旁证",
+        "composition": "使用与发布内容一致的本款画面，核对入口及方向。"
+      },
+      "category_proof": {
+        "L02": {
+          "observed": "微信支持的商品推广指南覆盖挂商品的短视频。第三节第 5 项直接规范封面内容；配合微信派所述封面修改与预览功能，可试排与镜头相符的椅背封面。",
+          "composition": "标题点明看椅背；短视频若改讲正面，应随内容更换封面。"
+        }
+      }
+    }
+  },
+  "gallery_set": {
+    "min": 3,
+    "distinct": true
+  },
+  "review_sets": {
+    "C07": {
+      "order": [
+        "整件",
+        "上身正面",
+        "上身背面",
+        "帽领门襟"
+      ],
+      "crop_for_portrait": null
+    }
+  }
+}

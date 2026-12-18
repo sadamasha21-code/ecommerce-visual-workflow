@@ -1,0 +1,102 @@
+{
+  "name": "Shopee",
+  "regions": [
+    "SG"
+  ],
+  "sources": [],
+  "note": "按图位记录来源；导出尺寸为工作室审阅尺寸。",
+  "override": [],
+  "slots": {
+    "hero": {
+      "allowed": [
+        "T07"
+      ],
+      "facts": [
+        "clean_photo",
+        "white_background"
+      ],
+      "captions": false,
+      "size": [
+        1200,
+        1200
+      ],
+      "headline": false,
+      "mode": "draft",
+      "sources": [
+        "SP"
+      ],
+      "proof": {
+        "grade": "正文",
+        "placement": "商品首图",
+        "observed": "新加坡站运营指南建议净白方图，主体突出。",
+        "gap": "指南属于运营建议；店铺类型和活动位还需确认。",
+        "checked": "2026-11-29"
+      }
+    },
+    "gallery": {
+      "allowed": [
+        "T09",
+        "T16",
+        "T08",
+        "T14",
+        "T11",
+        "T12"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false,
+      "size": [
+        1200,
+        1200
+      ],
+      "headline": false,
+      "mode": "draft",
+      "sources": [
+        "SP"
+      ],
+      "proof": {
+        "grade": "正文",
+        "placement": "商品图库附图",
+        "observed": "多角度、近景、尺寸等均为站方建议。使用本款实拍细节。",
+        "gap": "跨市场规格不能直接套用；无需展示其他变体。",
+        "checked": "2026-11-29"
+      }
+    },
+    "content_cover": {
+      "allowed": [
+        "T08",
+        "T17"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false,
+      "size": [
+        900,
+        1440
+      ],
+      "headline": true,
+      "mode": "draft",
+      "sources": [
+        "SPFeature",
+        "SPc",
+        "SPq"
+      ],
+      "proof": {
+        "grade": "正文",
+        "placement": "Shopee Video 选择封面（SG）",
+        "observed": "新加坡帮助中心 (d) 显示发布步骤，(f) 动图首帧可见 Select Cover；Add Product 限 Affiliates。",
+        "gap": "本地教程未点击 Select Cover；是否支持相册 JPG、可选时间点及最终裁切待核。",
+        "checked": "2026-11-29",
+        "previous": "旁证",
+        "composition": "使用与发布内容一致的本款画面，核对入口及方向。"
+      },
+      "category_proof": {
+        "L02": {
+          "composition": "将室内椅背排成待选视频帧，后续可与实际视频同一镜头对齐。"
+        }
+      }
+    }
+  }
+}

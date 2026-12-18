@@ -1,0 +1,282 @@
+{
+  "name": "Temu",
+  "regions": [
+    "US"
+  ],
+  "sources": [],
+  "note": "按图位记录来源；导出尺寸为工作室审阅尺寸。",
+  "override": [
+    {
+      "groups": [
+        "家纺家居"
+      ],
+      "categories": [
+        "L02"
+      ],
+      "slots": {
+        "hero": {
+          "allowed": [
+            "T07"
+          ],
+          "facts": [
+            "clean_photo"
+          ],
+          "captions": false,
+          "size": [
+            1200,
+            1200
+          ],
+          "headline": false,
+          "mode": "draft",
+          "sources": [
+            "TEV3",
+            "TEV2",
+            "TE"
+          ],
+          "proof": {
+            "grade": "旁证",
+            "placement": "非服饰商品首图候选（US）",
+            "observed": "复查 US 刊登文档。非服饰轮播文件的可用尺寸和图组字段已有依据，检索未确认家具搜索首图的映射。",
+            "gap": "比对美国卖家编辑页的主图标识和搜索预览，记录背景提示。",
+            "checked": "2026-11-29",
+            "previous": "旁证",
+            "composition": "用无装饰整件图，输出方形；商品属性和 SKU 关系待卖家复核。"
+          }
+        },
+        "gallery": {
+          "allowed": [
+            "T09",
+            "T16",
+            "T08",
+            "T14",
+            "T11",
+            "T12"
+          ],
+          "facts": [
+            "clean_photo"
+          ],
+          "captions": false,
+          "size": [
+            1200,
+            1200
+          ],
+          "headline": false,
+          "mode": "draft",
+          "sources": [
+            "TEV2",
+            "TEV3",
+            "TE"
+          ],
+          "proof": {
+            "grade": "正文",
+            "placement": "非服饰 SKU 轮播（US）",
+            "observed": "V2 非服饰 SKU 轮播要求 1:1、宽高至少 800、≤3 MB。V3 另列商品轮播、SKU 图片各最多 10 张，详情图最多 50 张。",
+            "gap": "V2 与 V3 分开记录；具体卖家采用的发布版本和目的类目仍待确认。",
+            "checked": "2026-11-29",
+            "previous": "旁证",
+            "composition": "使用美站 SKU 的原始尺寸图，保留英寸和厘米；校验最终 JPEG 的比例、像素及字节数。"
+          },
+          "file_check": {
+            "aspect": [
+              1,
+              1
+            ],
+            "min_side": 800,
+            "max_bytes": 3000000,
+            "format": "JPEG",
+            "scope": "按 V2 非服饰 SKU 轮播检查；3 MB 取保守的十进制值。"
+          }
+        }
+      }
+    },
+    {
+      "groups": [
+        "服装"
+      ],
+      "categories": [
+        "C07"
+      ],
+      "slots": {
+        "hero": {
+          "allowed": [
+            "T07"
+          ],
+          "facts": [
+            "clean_photo"
+          ],
+          "captions": false,
+          "size": [
+            1350,
+            1800
+          ],
+          "headline": false,
+          "mode": "draft",
+          "sources": [
+            "TEV2",
+            "TEV3"
+          ],
+          "proof": {
+            "grade": "旁证",
+            "placement": "服饰 SKU 轮播第一幅候选",
+            "observed": "美国站 V2 按 catType 区分服饰与非服饰。服饰 SKU 轮播 3:4、宽至少 1340、高至少 1785 像素，单图不超过 3 MB。",
+            "gap": "卖家需核对发布版本、叶子类目 catType 以及买家搜索首图映射。",
+            "checked": "2026-11-29",
+            "composition": "整件保留帽口、双袖及下摆。"
+          },
+          "file_check": {
+            "aspect": [
+              3,
+              4
+            ],
+            "min_side": 1340,
+            "max_bytes": 3000000,
+            "format": "JPEG",
+            "scope": "V2 服饰 SKU 轮播，采用十进制 3 MB。"
+          }
+        },
+        "gallery": {
+          "allowed": [
+            "T09",
+            "T16",
+            "T08",
+            "T14",
+            "T11",
+            "T12"
+          ],
+          "facts": [
+            "clean_photo"
+          ],
+          "captions": false,
+          "size": [
+            1350,
+            1800
+          ],
+          "headline": false,
+          "mode": "draft",
+          "sources": [
+            "TEV2",
+            "TEV3"
+          ],
+          "proof": {
+            "grade": "正文",
+            "placement": "服饰 SKU 轮播附图",
+            "observed": "美国站 V2 按 catType 区分服饰与非服饰。服饰 SKU 轮播 3:4、宽至少 1340、高至少 1785 像素，单图不超过 3 MB。",
+            "gap": "卖家需核对发布版本、叶子类目 catType 以及买家搜索首图映射。",
+            "checked": "2026-11-29",
+            "composition": "使用同一模特正背面与原件帽领局部。组内次序为工作室审阅选型。"
+          },
+          "file_check": {
+            "aspect": [
+              3,
+              4
+            ],
+            "min_side": 1340,
+            "max_bytes": 3000000,
+            "format": "JPEG",
+            "scope": "V2 服饰 SKU 轮播，采用十进制 3 MB。"
+          }
+        }
+      }
+    }
+  ],
+  "slots": {
+    "hero": {
+      "allowed": [
+        "T07"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false,
+      "size": [
+        1200,
+        1200
+      ],
+      "headline": false,
+      "mode": "draft",
+      "sources": [
+        "TE"
+      ],
+      "proof": {
+        "grade": "旁证",
+        "placement": "商品首图",
+        "observed": "美国本地卖家刊登区分图片字段；选款与主商品一致。",
+        "gap": "本子类主图排序和背景硬条件待卖家中心确认。",
+        "checked": "2026-11-29"
+      }
+    },
+    "gallery": {
+      "allowed": [
+        "T09",
+        "T16",
+        "T08",
+        "T14",
+        "T11",
+        "T12"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false,
+      "size": [
+        1200,
+        1200
+      ],
+      "headline": false,
+      "mode": "draft",
+      "sources": [
+        "TE"
+      ],
+      "proof": {
+        "grade": "旁证",
+        "placement": "商品图库附图",
+        "observed": "商品图集和 SKU 缩略图分开；展示软垫特写或已核尺寸图。",
+        "gap": "类目图数限制与属性要求待核。",
+        "checked": "2026-11-29"
+      }
+    },
+    "content_cover": {
+      "allowed": [],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false,
+      "size": [
+        900,
+        1200
+      ],
+      "headline": false,
+      "mode": "hold",
+      "sources": [
+        "TEsocial",
+        "TEV3",
+        "TE"
+      ],
+      "proof": {
+        "grade": "待核",
+        "placement": "美国站内商家内容流静态封面",
+        "observed": "美国站 Partner Platform 与达人计划复查，得到商品图片及 TikTok、Instagram、YouTube 推荐的依据，未找到本地商家站内静态内容封面发布说明。",
+        "gap": "如后台出现美国站原生内容发布器，需记录入口名、发布人、封面字段与实际展示面。",
+        "checked": "2026-11-29",
+        "previous": "待核",
+        "composition": "保留待核记录；不以商品详情视频或社交账号素材代填。"
+      }
+    }
+  },
+  "review_sets": {
+    "C07": {
+      "order": [
+        "整件",
+        "上身正面",
+        "帽领门襟",
+        "上身背面"
+      ],
+      "crop_for_portrait": [
+        0.125,
+        0,
+        0.875,
+        1
+      ]
+    }
+  }
+}

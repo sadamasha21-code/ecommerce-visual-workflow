@@ -1,0 +1,109 @@
+{
+  "name": "Ozon",
+  "regions": [
+    "RU"
+  ],
+  "sources": [],
+  "note": "按图位记录来源；导出尺寸为工作室审阅尺寸。",
+  "override": [],
+  "slots": {
+    "hero": {
+      "allowed": [
+        "T07"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false,
+      "size": [
+        900,
+        1200
+      ],
+      "headline": false,
+      "mode": "draft",
+      "sources": [
+        "OZf",
+        "OZr"
+      ],
+      "proof": {
+        "grade": "正文",
+        "placement": "商品首图",
+        "observed": "站方摄影资料和竖图迁移说明可核。",
+        "gap": "本品类实际类目端裁切待核。",
+        "checked": "2026-11-29"
+      },
+      "category_proof": {
+        "L02": {
+          "observed": "站方摄影资料和竖图迁移说明可核。整椅居中，保住扶手与椅脚。",
+          "gap": "家具实际类目端裁切待核。"
+        }
+      }
+    },
+    "gallery": {
+      "allowed": [
+        "T06",
+        "T09",
+        "T16",
+        "T08",
+        "T14",
+        "T11",
+        "T12"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": true,
+      "size": [
+        900,
+        1200
+      ],
+      "headline": false,
+      "mode": "draft",
+      "sources": [
+        "OZf"
+      ],
+      "proof": {
+        "grade": "正文",
+        "placement": "商品图库附图",
+        "observed": "附图用真实局部或整体加细节；短俄文标签避开商品纹理和界面图标。",
+        "gap": "需逐图复核本款俄文标签，并在后台确认实际界面角标覆盖。",
+        "checked": "2026-11-29"
+      },
+      "category_proof": {
+        "L02": {
+          "gap": "样张语言已看图复核，实际 UI 角标覆盖需后台确认。"
+        }
+      }
+    },
+    "content_cover": {
+      "allowed": [],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false,
+      "size": [
+        900,
+        1200
+      ],
+      "headline": false,
+      "mode": "hold",
+      "sources": [
+        "OZreview",
+        "OZExternal",
+        "OZVK",
+        "OZend",
+        "OZc",
+        "OZm"
+      ],
+      "proof": {
+        "grade": "待核",
+        "placement": "俄罗斯站内商家内容流静态封面",
+        "observed": "2026-10-26 的官方公告确认 Ozon App 有竖屏测评流。入流的是买家作者体验商品后提交的视频评价；卖家可发起征集。",
+        "gap": "仍须找到俄罗斯卖家自发站内内容并自选静态封面的界面。商品视频封面、买家评价封面分别记录。",
+        "checked": "2026-11-29",
+        "previous": "待核",
+        "composition": "旧直播封面、商品视频封面和站外博客均不能确认这个图位。"
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "regions": [
+    "US"
+  ],
+  "sources": [
+    "EB"
+  ],
+  "note": "图库整组沿用原照；为避开添加艺术图形和边框，工作室采用单幅无叠字。",
+  "slots": {
+    "hero": {
+      "allowed": [
+        "T07"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false
+    },
+    "gallery": {
+      "allowed": [
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T15"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false
+    }
+  },
+  "override": []
+}

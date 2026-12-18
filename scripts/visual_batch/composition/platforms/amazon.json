@@ -1,0 +1,88 @@
+{
+  "regions": [
+    "US",
+    "GB"
+  ],
+  "sources": [
+    "AM",
+    "UK",
+    "AP"
+  ],
+  "note": "一般商品首图采用纯白完整实物；A+ 仅作模块草图，需核对品牌资格、模块画幅和类目例外。",
+  "slots": {
+    "hero": {
+      "allowed": [
+        "T07"
+      ],
+      "facts": [
+        "clean_photo",
+        "white_background"
+      ],
+      "captions": false
+    },
+    "gallery": {
+      "allowed": [
+        "T01",
+        "T02",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "T15"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false
+    },
+    "detail": {
+      "allowed": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "T15"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": true
+    }
+  },
+  "override": [],
+  "unverified_slots": {
+    "GB": [
+      "detail"
+    ]
+  },
+  "sources_per_region": {
+    "US": [
+      "AM"
+    ],
+    "GB": [
+      "UK"
+    ]
+  },
+  "sources_per_slot": {
+    "detail": [
+      "AP"
+    ]
+  }
+}

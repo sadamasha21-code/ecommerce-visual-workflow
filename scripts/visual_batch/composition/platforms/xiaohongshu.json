@@ -1,0 +1,183 @@
+{
+  "name": "小红书",
+  "regions": [
+    "CN"
+  ],
+  "sources": [],
+  "note": "按图位记录来源；导出尺寸为工作室审阅尺寸。",
+  "override": [
+    {
+      "groups": [
+        "食品饮料"
+      ],
+      "categories": [
+        "C32",
+        "C33",
+        "C34",
+        "C35",
+        "C36",
+        "C75"
+      ],
+      "slots": {
+        "hero": {
+          "allowed": [
+            "T15",
+            "T07"
+          ],
+          "facts": [
+            "clean_photo",
+            "front_visible"
+          ],
+          "captions": false,
+          "size": [
+            1200,
+            1200
+          ],
+          "headline": false,
+          "mode": "draft",
+          "sources": [
+            "XHF",
+            "XH"
+          ],
+          "proof": {
+            "grade": "正文",
+            "placement": "商品首图",
+            "observed": "普通食品需完整正面实物，包装版式以实际售卖规格为准。",
+            "gap": "须核对真实品名和规格。",
+            "checked": "2026-11-29"
+          }
+        },
+        "gallery": {
+          "allowed": [
+            "T15",
+            "T12",
+            "T16"
+          ],
+          "facts": [
+            "clean_photo"
+          ],
+          "captions": false,
+          "size": [
+            1200,
+            1200
+          ],
+          "headline": false,
+          "mode": "draft",
+          "sources": [
+            "XHF"
+          ],
+          "proof": {
+            "grade": "正文",
+            "placement": "商品图库附图",
+            "observed": "普通食品从第二张起建议补其他角度、外包装及清晰标签。",
+            "gap": "核对本款完整标签和配料信息。",
+            "checked": "2026-11-29"
+          }
+        }
+      }
+    }
+  ],
+  "slots": {
+    "hero": {
+      "allowed": [
+        "T07"
+      ],
+      "facts": [
+        "clean_photo",
+        "front_visible"
+      ],
+      "captions": false,
+      "size": [
+        1200,
+        1200
+      ],
+      "headline": false,
+      "mode": "draft",
+      "sources": [
+        "XH"
+      ],
+      "proof": {
+        "grade": "正文",
+        "placement": "商品首图",
+        "observed": "所查版本要求首张正面实物；商品图库避免拼接、水印、促销字。",
+        "gap": "2025 版条款、本品类行业最新入口及品牌标识可见性待核。",
+        "checked": "2026-11-29"
+      },
+      "category_proof": {
+        "L02": {
+          "gap": "2025 版条款、家具行业最新入口及品牌标识可见性待核。"
+        }
+      }
+    },
+    "gallery": {
+      "allowed": [
+        "T16",
+        "T09",
+        "T12",
+        "T15"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false,
+      "size": [
+        1200,
+        1200
+      ],
+      "headline": false,
+      "mode": "draft",
+      "sources": [
+        "XH"
+      ],
+      "proof": {
+        "grade": "正文",
+        "placement": "商品图库附图",
+        "observed": "同款后视与材质细节分别入册。所查版本列出 3–9 张。",
+        "gap": "核对本款实物标签及当前类目要求。仅核对图片数量不足以确认整套合规。",
+        "checked": "2026-11-29"
+      },
+      "category_proof": {
+        "L02": {
+          "gap": "家具实物标签尚未取得；图库数量满足所查区间不代表全套合规。"
+        }
+      }
+    },
+    "content_cover": {
+      "allowed": [
+        "T17",
+        "T08"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false,
+      "size": [
+        900,
+        1200
+      ],
+      "headline": true,
+      "mode": "draft",
+      "sources": [
+        "XHN",
+        "XHC"
+      ],
+      "proof": {
+        "grade": "正文",
+        "placement": "商品图文笔记",
+        "observed": "图文商品笔记可用本款实拍场景提出买家问题，结合相关局部展示答案。",
+        "gap": "3:4 和标题排法为审阅设计；需在实际笔记裁切预览核对。",
+        "checked": "2026-11-29"
+      },
+      "category_proof": {
+        "L02": {
+          "observed": "图文商品笔记用起居室全景提出摆放问题，下半部用同款软垫近景接住主题。"
+        }
+      }
+    }
+  },
+  "gallery_set": {
+    "min": 3,
+    "max": 9,
+    "distinct": true
+  }
+}

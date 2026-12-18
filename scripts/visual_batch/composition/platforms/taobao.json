@@ -1,0 +1,122 @@
+{
+  "name": "淘宝",
+  "regions": [
+    "CN"
+  ],
+  "sources": [],
+  "note": "按图位记录来源；导出尺寸为工作室审阅尺寸。",
+  "override": [],
+  "slots": {
+    "hero": {
+      "allowed": [
+        "T07"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false,
+      "size": [
+        1200,
+        1200
+      ],
+      "headline": false,
+      "mode": "draft",
+      "sources": [
+        "TBworkflow",
+        "TBUp",
+        "TBPos",
+        "TB"
+      ],
+      "proof": {
+        "grade": "旁证",
+        "placement": "商品首图",
+        "observed": "官方商品管理文档提供了发布规则查询和主图指定方法。具体类目的布景要求需单独核对。",
+        "gap": "用淘宝本品类叶子类目打开普通商品发布表单，记录背景及叠字提示。",
+        "checked": "2026-11-29",
+        "previous": "旁证",
+        "composition": "保持本款全貌和轮廓完整。"
+      },
+      "category_proof": {
+        "L02": {
+          "observed": "官方商品管理文档提供了发布规则查询和主图指定方法；无法由通用流程条文推出住宅家具主图的布景要求。",
+          "gap": "用淘宝家具叶子类目打开普通商品发布表单，记录背景及叠字提示。",
+          "composition": "完整正面、无叠字，便于识别颜色和扶手轮廓。"
+        }
+      }
+    },
+    "gallery": {
+      "allowed": [
+        "T09",
+        "T16",
+        "T08",
+        "T14",
+        "T11",
+        "T12"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false,
+      "size": [
+        1200,
+        1200
+      ],
+      "headline": false,
+      "mode": "draft",
+      "sources": [
+        "TBworkflow",
+        "TBPos",
+        "TBUp",
+        "TB"
+      ],
+      "proof": {
+        "grade": "旁证",
+        "placement": "商品图库附图",
+        "observed": "官方商品素材的主副图位置可与千牛联动，授权发布流程可按商品查询规则。",
+        "gap": "在该品类的商品草稿中核对附图上限、可排序范围和类目提示。",
+        "checked": "2026-11-29",
+        "previous": "旁证",
+        "composition": "按本款实际结构选取另一视角或局部。图序为审阅版的编辑选择。"
+      },
+      "category_proof": {
+        "L02": {
+          "observed": "官方商品素材的主副图位置可与千牛联动，授权发布流程可按商品查询规则。尚未查到家具第二机位规定。",
+          "gap": "在同一条住宅家具草稿核对附图上限、可排序范围和类目提示。",
+          "composition": "先看背架。这个顺序是审阅版的编辑选择。"
+        }
+      }
+    },
+    "content_cover": {
+      "allowed": [
+        "T08",
+        "T17"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false,
+      "size": [
+        900,
+        1200
+      ],
+      "headline": true,
+      "mode": "draft",
+      "sources": [
+        "GGarticle",
+        "GGimage",
+        "TBNote",
+        "TBPost",
+        "TBC"
+      ],
+      "proof": {
+        "grade": "旁证",
+        "placement": "逛逛图文帖首幅候选",
+        "observed": "授权图文发布参数包含图片资源 ID 数组及标题，可选绑定商品；静态图片有专门上传入口。样张可作第一幅图文素材。",
+        "gap": "用光合图文编辑器检查首图默认映射、能否单传封面以及信息流裁切。参数表没有承诺首幅即封面。",
+        "checked": "2026-11-29",
+        "previous": "旁证",
+        "composition": "单场景点题，文案与窗边环境对应。"
+      }
+    }
+  }
+}

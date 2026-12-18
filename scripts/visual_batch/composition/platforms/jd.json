@@ -1,0 +1,196 @@
+{
+  "name": "京东",
+  "regions": [
+    "CN"
+  ],
+  "sources": [],
+  "note": "按图位记录来源；导出尺寸为工作室审阅尺寸。",
+  "override": [
+    {
+      "groups": [
+        "服装"
+      ],
+      "categories": [
+        "C07"
+      ],
+      "slots": {
+        "hero": {
+          "allowed": [
+            "T07"
+          ],
+          "facts": [
+            "clean_photo"
+          ],
+          "captions": false,
+          "size": [
+            800,
+            800
+          ],
+          "headline": false,
+          "mode": "draft",
+          "sources": [
+            "JDRule",
+            "JDHero",
+            "JDimg",
+            "JDv"
+          ],
+          "proof": {
+            "grade": "正文",
+            "placement": "通用商品首图",
+            "observed": "京东规范分别列图组与首图要求。方图建议 800×800；首图禁拼接，营销区不遮主体、占比上限 35%。",
+            "gap": "服装叶子类目、活动位和素材授权仍须商家复核。",
+            "checked": "2026-11-29",
+            "composition": "整件保留帽口、双袖及下摆。"
+          }
+        },
+        "gallery": {
+          "allowed": [
+            "T09",
+            "T16",
+            "T08",
+            "T14",
+            "T11",
+            "T12"
+          ],
+          "facts": [
+            "clean_photo"
+          ],
+          "captions": false,
+          "size": [
+            800,
+            800
+          ],
+          "headline": false,
+          "mode": "draft",
+          "sources": [
+            "JDGeneral",
+            "JDRule",
+            "JDimg"
+          ],
+          "proof": {
+            "grade": "正文",
+            "placement": "主图组中的后续图片",
+            "observed": "通用主图组规则涵盖夸大宣传、图片授权及竞品对比。京东商品接口区分主图与附图。",
+            "gap": "服装叶子类目、活动位和素材授权仍须商家复核。",
+            "checked": "2026-11-29",
+            "composition": "使用同一模特正背面与原件帽领局部。组内次序为工作室审阅选型。"
+          }
+        }
+      }
+    }
+  ],
+  "slots": {
+    "hero": {
+      "allowed": [
+        "T07"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false,
+      "size": [
+        800,
+        800
+      ],
+      "headline": false,
+      "mode": "draft",
+      "sources": [
+        "JDRule",
+        "JDHero",
+        "JDimg",
+        "JDv"
+      ],
+      "proof": {
+        "grade": "正文",
+        "placement": "通用商品首图",
+        "observed": "京东规范分别列图组与首图要求。方图建议 800×800；首图禁拼接，营销区不遮主体、占比上限 35%。",
+        "gap": "本品的活动位及类目例外仍需后台核验。",
+        "checked": "2026-11-29",
+        "previous": "旁证",
+        "composition": "保持本款全貌和轮廓完整。"
+      },
+      "category_proof": {
+        "L02": {
+          "gap": "本款家具的活动位及类目例外仍需后台核验。",
+          "composition": "800 方图、单椅无营销字。扶手前缘与底架留在画内。"
+        }
+      }
+    },
+    "gallery": {
+      "allowed": [
+        "T09",
+        "T16",
+        "T08",
+        "T14",
+        "T11",
+        "T12"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false,
+      "size": [
+        800,
+        800
+      ],
+      "headline": false,
+      "mode": "draft",
+      "sources": [
+        "JDGeneral",
+        "JDRule",
+        "JDimg"
+      ],
+      "proof": {
+        "grade": "正文",
+        "placement": "主图组中的后续图片",
+        "observed": "通用主图组规则涵盖夸大宣传、图片授权及竞品对比。京东商品接口区分主图与附图。",
+        "gap": "未查到此类目体系规定第二张必须采用的机位。",
+        "checked": "2026-11-29",
+        "previous": "旁证",
+        "composition": "用可核对的本款局部或另一视角补充前图。"
+      },
+      "category_proof": {
+        "L02": {
+          "gap": "未查到这款家具体系规定第二张必须采用的机位。",
+          "composition": "用不同于首张的背视，表现椅背横撑，不加性能宣称。"
+        }
+      }
+    },
+    "content_cover": {
+      "allowed": [
+        "T08"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false,
+      "size": [
+        1200,
+        900
+      ],
+      "headline": false,
+      "mode": "draft",
+      "sources": [
+        "JDc"
+      ],
+      "proof": {
+        "grade": "正文",
+        "placement": "京东快报资讯长文",
+        "observed": "京东快报资讯长文封面。取室内实景，不叠促销字，照片本身承担信息。",
+        "gap": "仅复核了长文入口；现行账号权限、版位与配套正文待核。",
+        "checked": "2026-11-29"
+      }
+    }
+  },
+  "review_sets": {
+    "C07": {
+      "order": [
+        "整件",
+        "帽领门襟",
+        "上身正面",
+        "上身背面"
+      ],
+      "crop_for_portrait": null
+    }
+  }
+}

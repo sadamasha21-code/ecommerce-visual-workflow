@@ -1,0 +1,99 @@
+{
+  "regions": [
+    "RU"
+  ],
+  "sources": [
+    "WB"
+  ],
+  "note": "俄站首图商品完整突出。基于官方扣分示例，本轮首图采用干净整件，细节和拼排留给后续图位。",
+  "slots": {
+    "hero": {
+      "allowed": [
+        "T07"
+      ],
+      "facts": [
+        "clean_photo",
+        "neutral_background"
+      ],
+      "captions": false,
+      "size": [
+        900,
+        1200
+      ],
+      "file_check": {
+        "aspect": [
+          3,
+          4
+        ],
+        "min_side": 700,
+        "max_bytes": 10000000,
+        "format": "JPEG",
+        "scope": "3:4为本次导出选型，兼容官方两文档的700×900及700×933下限；JPEG质量94。"
+      },
+      "proof": {
+        "grade": "正文",
+        "placement": "俄罗斯商品图库",
+        "checked": "2026-12-01",
+        "observed": "官方建卡页要求至少700×933，照片规范页为700×900，JPG/PNG/WEBP、不超过10MB，最多30张。采用900×1200兼容两个下限。",
+        "gap": "类目例外、实际画面及后台过审需按本款复核。"
+      },
+      "sources": [
+        "WB",
+        "WBcard"
+      ]
+    },
+    "gallery": {
+      "allowed": [
+        "T01",
+        "T02",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "T15"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": true,
+      "size": [
+        900,
+        1200
+      ],
+      "file_check": {
+        "aspect": [
+          3,
+          4
+        ],
+        "min_side": 700,
+        "max_bytes": 10000000,
+        "format": "JPEG",
+        "scope": "3:4为本次导出选型，兼容官方两文档的700×900及700×933下限；JPEG质量94。"
+      },
+      "proof": {
+        "grade": "正文",
+        "placement": "俄罗斯商品图库",
+        "checked": "2026-12-01",
+        "observed": "官方建卡页要求至少700×933，照片规范页为700×900，JPG/PNG/WEBP、不超过10MB，最多30张。采用900×1200兼容两个下限。",
+        "gap": "类目例外、实际画面及后台过审需按本款复核。"
+      },
+      "sources": [
+        "WB",
+        "WBcard"
+      ]
+    }
+  },
+  "override": [],
+  "gallery_set": {
+    "min": 2,
+    "max": 30,
+    "distinct": true
+  }
+}

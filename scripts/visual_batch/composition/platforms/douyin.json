@@ -1,0 +1,85 @@
+{
+  "regions": [
+    "CN"
+  ],
+  "sources": [
+    "DY",
+    "DYB"
+  ],
+  "note": "一般规则与类目细则分开；美妆商品卡优先正面实物或外包装，后图依标签、侧面和背面展开。",
+  "slots": {
+    "hero": {
+      "allowed": [
+        "T07",
+        "T08"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false
+    },
+    "gallery": {
+      "allowed": [
+        "T09",
+        "T12",
+        "T15",
+        "T07"
+      ],
+      "facts": [
+        "clean_photo"
+      ],
+      "captions": false
+    }
+  },
+  "override": [
+    {
+      "groups": [
+        "美妆个护"
+      ],
+      "categories": [
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "C18"
+      ],
+      "slots": {
+        "hero": {
+          "allowed": [
+            "T15"
+          ],
+          "facts": [
+            "clean_photo",
+            "front_visible"
+          ],
+          "captions": false
+        },
+        "gallery": {
+          "allowed": [
+            "T15",
+            "T12"
+          ],
+          "facts": [
+            "clean_photo"
+          ],
+          "captions": false
+        }
+      }
+    }
+  ],
+  "gallery_set": {
+    "min": 3,
+    "distinct": true,
+    "markets": [
+      "CN"
+    ],
+    "slots": [
+      "hero",
+      "gallery"
+    ],
+    "rule_ids": [
+      "douyin-v2",
+      "douyin-v4"
+    ]
+  }
+}
