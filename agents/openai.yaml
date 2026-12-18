@@ -1,0 +1,4 @@
+interface:
+  display_name: "电商视觉工作室"
+  short_description: "按平台与图位构图，分类多 SKU 原照、批量制作商品图与连续详情页。"
+  default_prompt: "用 $ecommerce-visual-workflow 根据这款商品及目标站点，生成有证据依据的视觉方案和所需成品。"
