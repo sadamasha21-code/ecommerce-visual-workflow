@@ -1,0 +1,19 @@
+{
+  "category": "C07",
+  "targets": [
+    {
+      "platform": "shopify",
+      "market": "CN",
+      "images": [
+        {
+          "slot": "hero",
+          "case": "hero-image",
+          "assets": [
+            0
+          ],
+          "image_text": []
+        }
+      ]
+    }
+  ]
+}

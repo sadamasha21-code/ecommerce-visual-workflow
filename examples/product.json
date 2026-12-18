@@ -1,0 +1,25 @@
+{
+  "sku": "JKT-BLK",
+  "category": "C07",
+  "common": {
+    "name": "黑色连帽外套",
+    "color": "黑色",
+    "visible_features": [
+      "连帽",
+      "正面拉链"
+    ]
+  },
+  "localized": {
+    "zh-CN": {
+      "title": "黑色连帽拉链外套",
+      "description": "这款黑色外套带有帽兜，正面采用拉链开合。"
+    }
+  },
+  "assets": [
+    {
+      "file": "front.png",
+      "sku": "JKT-BLK",
+      "role": "whole"
+    }
+  ]
+}

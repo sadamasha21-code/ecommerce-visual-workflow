@@ -1,0 +1,117 @@
+{
+  "sku": "DEMO-PANDA-01",
+  "platform": "wildberries",
+  "market": "RU",
+  "style_lock": "沿用独立熊猫原图黑白区域和正面坐姿，字另排，原观察事实不得推成材料或功能。",
+  "evidence": {
+    "A": {
+      "fact": "熊猫正面坐姿，双脚向前。",
+      "source": "商品卡可见特征，原图 01",
+      "status": "visible"
+    },
+    "B": {
+      "fact": "双耳黑色圆形且外轮廓可见。",
+      "source": "原图 01 顶部",
+      "status": "visible"
+    },
+    "C": {
+      "fact": "眼圈、黑鼻和嘴线可见。",
+      "source": "原图 01 面部",
+      "status": "visible"
+    },
+    "D": {
+      "fact": "黑色脚底与腿部绒面在边缘分开。",
+      "source": "原图 01 底部",
+      "status": "visible"
+    },
+    "E": {
+      "fact": "白胸腹与两边黑色手臂形成边界。",
+      "source": "原图 01 中部",
+      "status": "visible"
+    },
+    "F": {
+      "fact": "左臂与臀部在照片中构成下倾延伸轮廓。",
+      "source": "原图 01 左侧",
+      "status": "visible"
+    }
+  },
+  "frames": {
+    "hero": {
+      "name": "正面全身",
+      "goal": "辨认这款熊猫外形",
+      "layout": "居中显示耳尖到脚掌",
+      "evidence_ids": [
+        "A"
+      ],
+      "final_copy": []
+    },
+    "use": {
+      "name": "环境中的坐姿",
+      "goal": "说明原图中所见坐姿",
+      "layout": "保留原地毯与接触阴影，避免人体动作",
+      "evidence_ids": [
+        "A"
+      ],
+      "final_copy": []
+    },
+    "views": {
+      "name": "头顶轮廓",
+      "goal": "显示圆耳轮廓",
+      "layout": "取正面耳部到头顶的原图区域",
+      "evidence_ids": [
+        "B"
+      ],
+      "final_copy": [],
+      "substitute": "只有正面原图，用头顶和圆耳轮廓特写代替其他角度。"
+    },
+    "detail": {
+      "name": "脸部做工",
+      "goal": "看清嘴线与黑鼻",
+      "layout": "眼圈鼻嘴局部",
+      "evidence_ids": [
+        "C"
+      ],
+      "final_copy": []
+    },
+    "size": {
+      "name": "脚底近景",
+      "goal": "核对脚掌外形",
+      "layout": "只取脚底和腿边，无尺寸线与数字",
+      "evidence_ids": [
+        "D"
+      ],
+      "final_copy": [],
+      "substitute": "未提供实测尺寸，用真实脚底外形替代"
+    },
+    "contents": {
+      "name": "胸腹与双臂",
+      "goal": "区分胸前与双臂边界",
+      "layout": "从原图取胸腹与上臂",
+      "evidence_ids": [
+        "E"
+      ],
+      "final_copy": [],
+      "substitute": "没有清单，用胸前可见结构替代"
+    },
+    "feature": {
+      "name": "黑白分区",
+      "goal": "看清体表黑白轮廓",
+      "layout": "聚焦胸口黑白交界并保留一只手臂朝向",
+      "evidence_ids": [
+        "E",
+        "F"
+      ],
+      "final_copy": []
+    },
+    "guide": {
+      "name": "原图侧边轮廓",
+      "goal": "看清坐姿下手臂落点",
+      "layout": "从左耳以下到手臂末端，保留单侧走向",
+      "evidence_ids": [
+        "F"
+      ],
+      "final_copy": [],
+      "substitute": "缺同 SKU 说明书，改用原图支持的手臂落点近景。"
+    }
+  }
+}

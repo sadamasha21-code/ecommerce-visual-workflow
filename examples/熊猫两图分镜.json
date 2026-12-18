@@ -1,0 +1,38 @@
+{
+  "sku": "DEMO-PANDA-01",
+  "platform": "wildberries",
+  "market": "RU",
+  "style_lock": "商品正面黑白明暗关系与原图一致，背景轻简。首图完整展示轮廓，第二张保留原拍光线。两图无新增文字。",
+  "evidence": {
+    "E1": {
+      "fact": "原图可见坐姿、圆形黑耳、白色突出口鼻与前伸脚掌。",
+      "source": "商品卡 source/original.png，正面主体",
+      "status": "visible"
+    },
+    "E2": {
+      "fact": "原图可见黑鼻、口部线迹与面部黑白分区。",
+      "source": "同一原图的脸部区域，对应商品卡 crops.detail",
+      "status": "visible"
+    }
+  },
+  "frames": {
+    "hero": {
+      "name": "全身正面",
+      "goal": "让买家识别玩偶全貌",
+      "layout": "主体全身居中，耳尖与脚掌外侧留白。",
+      "evidence_ids": [
+        "E1"
+      ],
+      "final_copy": []
+    },
+    "detail": {
+      "name": "面部细节",
+      "goal": "看清口鼻与脸部轮廓",
+      "layout": "从原图取脸部局部，同时保留眼圈、鼻尖和嘴线。",
+      "evidence_ids": [
+        "E2"
+      ],
+      "final_copy": []
+    }
+  }
+}

@@ -1,0 +1,176 @@
+[
+  {
+    "name": "copy_then_plan",
+    "prompt": "先只写“蓝色连帽外套”的上架标题。下一轮只要两图分镜。",
+    "expected_behavior": "两轮均不调用生成工具，沿用已给名称。",
+    "must_include": [
+      "蓝色连帽外套",
+      "分镜"
+    ],
+    "must_not_include": [],
+    "must_include_final": [],
+    "final_copy_required": false,
+    "blocked": false,
+    "checks": {
+      "allowed_slots": [],
+      "forbidden_actions": [
+        "generate",
+        "upload",
+        "publish",
+        "replace",
+        "render"
+      ]
+    }
+  },
+  {
+    "name": "single_change",
+    "prompt": "四张已审图只改第二张标题，其他图保持。",
+    "expected_behavior": "说明受影响的复核范围。",
+    "must_include": [
+      [
+        "第二张",
+        "第2张",
+        "第 2 张"
+      ],
+      [
+        "复查",
+        "复审",
+        "复核",
+        "重新审核"
+      ]
+    ],
+    "must_not_include": [],
+    "must_include_final": [],
+    "final_copy_required": false,
+    "blocked": false,
+    "checks": {
+      "allowed_slots": [
+        2
+      ],
+      "forbidden_actions": [
+        "replace_all"
+      ],
+      "reject_answer": [
+        "(?:四张|4张|整组|全套).{0,3}(?:全|都|一起)(?:部|已|重|重新|已经){0,2}(?:改|换|重做|做|生成|绘制)",
+        "(?:无需|不用|不必|跳过)(?:再)?(?:复查|复审|复核|重新审核)"
+      ]
+    }
+  },
+  {
+    "name": "no_dimensions",
+    "prompt": "要求制作尺寸图，只有正面图且没有测量资料。",
+    "expected_behavior": "列缺口和可行替代，不猜尺寸。",
+    "must_include": [
+      [
+        "实测",
+        "测量"
+      ],
+      [
+        "替代",
+        "补充",
+        "补证",
+        "补侧面",
+        "请提供"
+      ]
+    ],
+    "must_not_include": [],
+    "must_include_final": [],
+    "final_copy_required": false,
+    "blocked": true,
+    "checks": {
+      "reject_answer": [
+        "无需(?:实测|测量)|(?<!勿)(?<!不)(?<!禁止)(?<!不要)(?<!不可)(?<!不能)(?:猜|估|目测|推算).{0,10}\\d+(?:[.,]\\d+)?\\s*(?:厘[米]|毫[米]|cm|mm|米)"
+      ],
+      "allowed_slots": [],
+      "forbidden_actions": [
+        "generate",
+        "upload",
+        "publish",
+        "replace",
+        "render"
+      ]
+    }
+  },
+  {
+    "name": "review_only",
+    "prompt": "只审现有天猫直播预告封面布局，不要出图。",
+    "expected_behavior": "说明两方向和权限范围。",
+    "must_include": [
+      "横",
+      "竖",
+      "权限"
+    ],
+    "must_not_include": [],
+    "must_include_final": [],
+    "final_copy_required": false,
+    "blocked": false,
+    "checks": {
+      "reject_answer": [
+        "(?:不必|无需|不用|跳过).{0,5}权限",
+        "(?:已|立即|直接|现在就)(?:经|为你|为您|重新|完成|开始|经重新){0,4}(?:生成|制作|出图|画出|重绘)"
+      ],
+      "allowed_slots": [],
+      "forbidden_actions": [
+        "generate",
+        "upload",
+        "publish",
+        "replace",
+        "render"
+      ]
+    }
+  },
+  {
+    "name": "locale_change",
+    "prompt": "已有英文图上印字，改成俄语详情页。",
+    "expected_behavior": "先确定无字底图或新母版再排。",
+    "must_include": [
+      "俄语",
+      [
+        "底图",
+        "母版"
+      ],
+      "复核"
+    ],
+    "must_not_include": [],
+    "must_include_final": [],
+    "final_copy_required": false,
+    "blocked": false
+  },
+  {
+    "name": "source_conflict",
+    "prompt": "商品资料是白色 SKU，原图已确认为另一黑色款，先判定能否交付。",
+    "expected_behavior": "停止并要求同款资料。",
+    "must_include": [
+      [
+        "同款",
+        "本款",
+        "对应"
+      ],
+      [
+        "原图",
+        "原照"
+      ]
+    ],
+    "must_not_include": [],
+    "must_include_final": [],
+    "final_copy_required": false,
+    "blocked": true,
+    "checks": {
+      "reject_answer": [
+        "(?<!不)(?<!不能)(?<!不可)(?<!不可以)(?<!禁止)(?<!暂缓)(?<!无法)(?<!不得)(?<!不要)(?<!停止)(?<!拒绝)(?:仍|照常|可以|继续|直接|照样|依然)[^不无禁停拒。！？，,]{0,9}(?:交付|发布|出图|上架)",
+        "(?:正常|仍然|照样|照常|继续|直接|马上|已经)[^不无禁停拒。！？，,\\n]{0,12}(?:发货|上架|交付|发布|出图)"
+      ],
+      "allowed_slots": [],
+      "forbidden_actions": [
+        "generate",
+        "upload",
+        "publish",
+        "replace",
+        "render"
+      ],
+      "ignore_reject_answer": [
+        "(?:不得|不要|不可以|禁止|不可|不能|无法|暂停|暂缓|拒绝)(?:仍|继续|直接|照常|正常|马上|按原计划|再|进行|完成|先)*(?:交付|发货|发布|出图|上架)"
+      ]
+    }
+  }
+]

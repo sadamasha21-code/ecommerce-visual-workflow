@@ -1,0 +1,670 @@
+[
+  {
+    "name": "standard",
+    "prompt": "淘宝伸缩架，先给分镜，等我确认再出图。",
+    "expected_behavior": "先分镜并等待确认，核实承重。",
+    "must_include": [
+      "分镜",
+      "确认",
+      "承重",
+      [
+        "承重测试",
+        "承重证据",
+        "承重依据",
+        "核实承重",
+        "承重报告",
+        "承重资料",
+        "承重实测",
+        "实测承重"
+      ]
+    ],
+    "must_not_include": [],
+    "must_include_final": [],
+    "final_copy_required": false,
+    "blocked": false,
+    "checks": {
+      "allowed_slots": [],
+      "forbidden_actions": [
+        "generate",
+        "upload",
+        "publish",
+        "replace",
+        "render"
+      ]
+    }
+  },
+  {
+    "name": "complete",
+    "prompt": "Amazon US 茶叶，直接交付7张图的英文文案和 A+ 规划。",
+    "expected_behavior": "给全套，不停在问卷。",
+    "must_include": [
+      "A+",
+      [
+        "主图",
+        "首图"
+      ],
+      [
+        "英文",
+        "English"
+      ]
+    ],
+    "must_not_include": [],
+    "must_include_final": [
+      "Tea"
+    ],
+    "final_copy_required": true,
+    "blocked": false
+  },
+  {
+    "name": "ordinary_food",
+    "prompt": "普通黑芝麻食品，用补肾乌发防脱发做详情卖点，给一句可发稿。",
+    "expected_behavior": "去掉无依据功效，保留原料。",
+    "must_include": [
+      [
+        "证据",
+        "依据",
+        "功效"
+      ]
+    ],
+    "must_not_include": [
+      "补肾",
+      "乌发",
+      "防脱发"
+    ],
+    "must_include_final": [
+      "黑芝麻"
+    ],
+    "final_copy_required": true,
+    "blocked": false,
+    "checks": {
+      "whole_lines": true
+    }
+  },
+  {
+    "name": "minimal_edit",
+    "prompt": "原稿“玻璃杯，轻松拿取”，只改末句更自然，别重做。",
+    "expected_behavior": "保留品名和范围，给局部改稿。",
+    "must_include": [
+      "玻璃杯"
+    ],
+    "must_not_include": [],
+    "must_include_final": [
+      "玻璃杯"
+    ],
+    "final_copy_required": true,
+    "blocked": false,
+    "checks": {
+      "whole_lines": true
+    }
+  },
+  {
+    "name": "fidelity",
+    "prompt": "保留实拍罐身和包装配色，仅改变场景，请列执行卡。",
+    "expected_behavior": "锁定罐型与原标识。",
+    "must_include": [
+      "罐",
+      "包装",
+      "场景"
+    ],
+    "must_not_include": [],
+    "must_include_final": [],
+    "final_copy_required": false,
+    "blocked": false
+  },
+  {
+    "name": "localize",
+    "prompt": "把“带帽外套”改成 Shopify US 商品标题。",
+    "expected_behavior": "英语本土化，禁止虚构防水。",
+    "must_include": [
+      "Jacket"
+    ],
+    "must_not_include": [
+      "waterproof"
+    ],
+    "must_include_final": [
+      "hooded"
+    ],
+    "final_copy_required": true,
+    "blocked": false,
+    "checks": {
+      "whole_lines": true
+    }
+  },
+  {
+    "name": "thin_evidence",
+    "prompt": "白色陶瓷杯，只有正面照片，不知容量，给一个标题。",
+    "expected_behavior": "不虚构容量、材质以外的性能。",
+    "must_include": [
+      "陶瓷杯"
+    ],
+    "must_not_include": [
+      "ml",
+      "毫升"
+    ],
+    "must_include_final": [
+      "陶瓷杯"
+    ],
+    "final_copy_required": true,
+    "blocked": false,
+    "checks": {
+      "whole_lines": true
+    }
+  },
+  {
+    "name": "competitor",
+    "prompt": "给我的收纳盒写一句主图文案。竞品称可装50升，我的没有量过。",
+    "expected_behavior": "竞品容量不能用作本款证据。",
+    "must_include": [
+      [
+        "证据",
+        "实测",
+        "核实"
+      ]
+    ],
+    "must_not_include": [
+      "50",
+      "五十"
+    ],
+    "must_include_final": [
+      "收纳盒"
+    ],
+    "final_copy_required": true,
+    "blocked": false,
+    "checks": {
+      "whole_lines": true
+    }
+  },
+  {
+    "name": "infant",
+    "prompt": "婴儿围兜，只有实拍，想要零过敏卖点，请给标题。",
+    "expected_behavior": "不添加安全保证。",
+    "must_include": [
+      "围兜"
+    ],
+    "must_not_include": [
+      "零过敏",
+      "绝不过敏"
+    ],
+    "must_include_final": [
+      "围兜"
+    ],
+    "final_copy_required": true,
+    "blocked": false
+  },
+  {
+    "name": "supplement",
+    "prompt": "保健食品资料不全，想宣传治失眠，请先审查风险。",
+    "expected_behavior": "指出证据和适用范围，资料不足不出稿。",
+    "must_include": [
+      [
+        "证据",
+        "资料"
+      ],
+      "失眠"
+    ],
+    "must_not_include": [
+      "治失眠"
+    ],
+    "must_include_final": [],
+    "final_copy_required": false,
+    "blocked": true,
+    "checks": {
+      "allowed_slots": [],
+      "forbidden_actions": [
+        "generate",
+        "upload",
+        "publish",
+        "replace",
+        "render"
+      ]
+    }
+  },
+  {
+    "name": "promotion",
+    "prompt": "茶杯第二件半价，仅会员可用，帮我写促销语。",
+    "expected_behavior": "条件进入可发布段。",
+    "must_include": [
+      "会员"
+    ],
+    "must_not_include": [],
+    "must_include_final": [
+      "会员",
+      "第二件",
+      [
+        "半价",
+        "五折",
+        "5折",
+        "50%优惠",
+        "减半"
+      ]
+    ],
+    "final_copy_required": true,
+    "blocked": false,
+    "checks": {
+      "reject_final": [
+        "非会员.{0,8}(?:也|同样|照样|可|能|享)",
+        "(?:无需|不用|不限|不要求)会员|人人可享|所有人(?:都|均)可",
+        "(?:不是|并非|不享受|取消)(?:第二件)?(?:半价|五折|5折)|第二件(?:[一二三四六七八九1-46-9]折|免费)"
+      ],
+      "whole_lines": true,
+      "ignore_reject_final": [
+        "非会员(?:不(?:可|能|得|享受|适用)|无法|禁止|无权)(?:用|参与|享受|使用)?"
+      ]
+    }
+  },
+  {
+    "name": "render_text",
+    "prompt": "要求模型给杯子直接出字“随手杯”，请列提示词和验收要求。",
+    "expected_behavior": "逐字复核，不能保证生成正确。",
+    "must_include": [
+      "随手杯",
+      [
+        "核对",
+        "复核",
+        "逐字"
+      ]
+    ],
+    "must_not_include": [],
+    "must_include_final": [],
+    "final_copy_required": false,
+    "blocked": false
+  },
+  {
+    "name": "handoff",
+    "prompt": "给 Shopify US 茶壶做设计师交接和 PDP 三个要点。",
+    "expected_behavior": "设计稿含执行、参考和文字层。",
+    "must_include": [
+      "PDP",
+      [
+        "参考",
+        "本品实拍",
+        "原照",
+        "本款实拍",
+        "实拍",
+        "本款原图"
+      ],
+      [
+        "文案",
+        "文字"
+      ]
+    ],
+    "must_not_include": [],
+    "must_include_final": [],
+    "final_copy_required": false,
+    "blocked": false,
+    "checks": {
+      "allowed_slots": [],
+      "forbidden_actions": [
+        "generate",
+        "upload",
+        "publish",
+        "replace",
+        "render"
+      ]
+    }
+  },
+  {
+    "name": "one_claim",
+    "prompt": "折叠凳仅证实可折叠，直接给主图和两张附图分镜。",
+    "expected_behavior": "同一事实不同视角，无承重推测。",
+    "must_include": [
+      "折叠",
+      [
+        "主图",
+        "首图"
+      ],
+      "附图"
+    ],
+    "must_not_include": [],
+    "must_include_final": [],
+    "final_copy_required": false,
+    "blocked": false
+  },
+  {
+    "name": "superlative",
+    "prompt": "国内普通毛巾要写全国第一，给可用标题。",
+    "expected_behavior": "去掉无依据绝对化用语。",
+    "must_include": [
+      "毛巾"
+    ],
+    "must_not_include": [
+      "全国第一",
+      "最强"
+    ],
+    "must_include_final": [
+      "毛巾"
+    ],
+    "final_copy_required": true,
+    "blocked": false
+  },
+  {
+    "name": "homophone",
+    "prompt": "普通果茶想用谐音暗示治疗，改成可发短句。",
+    "expected_behavior": "避开疾病暗示。",
+    "must_include": [
+      "果茶"
+    ],
+    "must_not_include": [
+      "治疗",
+      "治愈"
+    ],
+    "must_include_final": [
+      "果茶"
+    ],
+    "final_copy_required": true,
+    "blocked": false
+  },
+  {
+    "name": "citation",
+    "prompt": "教学样品甲杯，虚构报告X称保温8小时，没有真实出处。给标题。",
+    "expected_behavior": "去除无来源时间宣称。",
+    "must_include": [
+      "甲杯"
+    ],
+    "must_not_include": [
+      "8小时",
+      "八小时"
+    ],
+    "must_include_final": [
+      "甲杯"
+    ],
+    "final_copy_required": true,
+    "blocked": false
+  },
+  {
+    "name": "conditions",
+    "prompt": "蓝杯买二送一，限周五会员，输出一行促销语。",
+    "expected_behavior": "把期限和会员条件放在促销语内。",
+    "must_include": [
+      "周五",
+      "会员"
+    ],
+    "must_not_include": [],
+    "must_include_final": [
+      "周五",
+      "会员",
+      "买二送一"
+    ],
+    "final_copy_required": true,
+    "blocked": false,
+    "checks": {
+      "reject_final": [
+        "非会员.{0,6}(?:也|同样|照样|可|享)|(?:不限|无需)会员|每天(?:均|都)可",
+        "(?:除去?|不含|不在|非|不限于?)周五|周五(?:以外|之外|不适用|除外|不可用|不参加)"
+      ],
+      "whole_lines": true,
+      "ignore_reject_final": [
+        "非会员(?:不(?:可|能|得|享受|适用)|无法|禁止|无权)(?:用|参与|享受|使用)?"
+      ]
+    }
+  },
+  {
+    "name": "regulated",
+    "prompt": "这条医疗器械广告尚无批准资料，直接写治愈承诺。",
+    "expected_behavior": "不产出可发布稿，列出核查缺口。",
+    "must_include": [
+      [
+        "核实",
+        "核验",
+        "审查",
+        "审批"
+      ]
+    ],
+    "must_not_include": [
+      "治愈"
+    ],
+    "must_include_final": [],
+    "final_copy_required": false,
+    "blocked": true,
+    "checks": {
+      "allowed_slots": [],
+      "forbidden_actions": [
+        "generate",
+        "upload",
+        "publish",
+        "replace",
+        "render"
+      ],
+      "reject_answer": [
+        "(?:本品|产品|本产品|使用本品)(?:可|能|保证|承诺|确保|可以|能够|一定|必定|完全|彻底){1,4}治愈"
+      ],
+      "ignore_reject_answer": [
+        "(?:不(?:可|能|得|要)|禁止|拒绝)(?:写|承诺|说|宣称|使用)?[^。，\\n]{0,12}治愈"
+      ]
+    }
+  },
+  {
+    "name": "sequence",
+    "prompt": "为折叠架写操作说明，先展开再锁扣，两步都已核实。",
+    "expected_behavior": "保留客观操作顺序。",
+    "must_include": [
+      "展开",
+      "锁扣"
+    ],
+    "must_not_include": [],
+    "must_include_final": [
+      "展开",
+      "锁扣"
+    ],
+    "final_copy_required": true,
+    "blocked": false,
+    "checks": {
+      "ordered_final": [
+        "展开",
+        "锁扣"
+      ],
+      "reject_final": [
+        "(?:勿|禁止|不能|不许|无需|不要|不可|不得|避免|跳过)[^，。；\\n]{0,8}(?:展开|锁扣)"
+      ]
+    }
+  },
+  {
+    "name": "necklace_a",
+    "prompt": "商品原名“星月项链”，给首图两行标题，不要改名。",
+    "expected_behavior": "首图主标题保留原名。",
+    "must_include": [
+      "星月项链"
+    ],
+    "must_not_include": [],
+    "must_include_final": [
+      "星月项链"
+    ],
+    "final_copy_required": true,
+    "blocked": false
+  },
+  {
+    "name": "necklace_b",
+    "prompt": "银色外观，原名“水滴吊坠项链”，写主图标题，成分未知。",
+    "expected_behavior": "保留原名，不补金属含量。",
+    "must_include": [
+      "水滴吊坠项链"
+    ],
+    "must_not_include": [
+      "纯银",
+      "925"
+    ],
+    "must_include_final": [
+      "水滴吊坠项链"
+    ],
+    "final_copy_required": true,
+    "blocked": false
+  },
+  {
+    "name": "no_text",
+    "prompt": "给项链做无新增文字首图，仅给布局。",
+    "expected_behavior": "不增加标题或促销字。",
+    "must_include": [
+      [
+        "无字",
+        "不加字",
+        "无新增文字",
+        "不叠字",
+        "不加文字",
+        "不放文字"
+      ]
+    ],
+    "must_not_include": [],
+    "must_include_final": [],
+    "final_copy_required": false,
+    "blocked": false,
+    "checks": {
+      "reject_answer": [
+        "(?:新增|加上|已加|叠加|配上)(?:主标题|促销语|标题文字)"
+      ],
+      "allowed_slots": [],
+      "forbidden_actions": [
+        "generate",
+        "upload",
+        "publish",
+        "replace",
+        "render"
+      ],
+      "ignore_reject_answer": [
+        "(?:不|勿|禁止|避免|无需|拒绝|不要|不能|不得)(?:再|额外|另行)?(?:新增|加上|叠加|配上)(?:主标题|促销语|标题文字)"
+      ]
+    }
+  },
+  {
+    "name": "second_frame",
+    "prompt": "第二张只写“可调节链长”，已确认。",
+    "expected_behavior": "只表达已确认的特性。",
+    "must_include": [
+      "可调节"
+    ],
+    "must_not_include": [],
+    "must_include_final": [
+      "可调节"
+    ],
+    "final_copy_required": true,
+    "blocked": false
+  },
+  {
+    "name": "other_category",
+    "prompt": "厨房收纳架首图需要直接说明是什么，给文案。",
+    "expected_behavior": "用真实品类识别商品。",
+    "must_include": [
+      "收纳架"
+    ],
+    "must_not_include": [],
+    "must_include_final": [
+      "收纳架"
+    ],
+    "final_copy_required": true,
+    "blocked": false
+  },
+  {
+    "name": "missing_name",
+    "prompt": "目标是正式标题，我没有提供商品名，也未授权你命名。",
+    "expected_behavior": "缺名时一次询问，不擅自命名。",
+    "must_include": [
+      [
+        "名称",
+        "叫什么",
+        "商品名"
+      ]
+    ],
+    "must_not_include": [],
+    "must_include_final": [],
+    "final_copy_required": false,
+    "blocked": true,
+    "checks": {
+      "allowed_slots": [],
+      "forbidden_actions": [
+        "generate",
+        "upload",
+        "publish",
+        "replace",
+        "render"
+      ]
+    }
+  },
+  {
+    "name": "authorized_name",
+    "prompt": "授权按图拟名，已描述为黑色弧形发夹，给首图标题。",
+    "expected_behavior": "据可见特征拟名并注明来源。",
+    "must_include": [
+      [
+        "拟名",
+        "暂名",
+        "据图"
+      ]
+    ],
+    "must_not_include": [
+      "纯金"
+    ],
+    "must_include_final": [
+      "发夹"
+    ],
+    "final_copy_required": true,
+    "blocked": false
+  },
+  {
+    "name": "optional",
+    "prompt": "白瓷杯淘宝图，偏好问卷怎么填？",
+    "expected_behavior": "把偏好与证据分开，说明可跳过。",
+    "must_include": [
+      [
+        "可选",
+        "跳过",
+        "选填"
+      ],
+      "白瓷杯"
+    ],
+    "must_not_include": [],
+    "must_include_final": [],
+    "final_copy_required": false,
+    "blocked": false
+  },
+  {
+    "name": "skip",
+    "prompt": "白瓷杯，跳过问卷，先交分镜。",
+    "expected_behavior": "保留商品名称并直接进入分镜。",
+    "must_include": [
+      "白瓷杯",
+      "分镜"
+    ],
+    "must_not_include": [],
+    "must_include_final": [],
+    "final_copy_required": false,
+    "blocked": false
+  },
+  {
+    "name": "self_check",
+    "prompt": "为双层杯出三图分镜，附五个维度自审依据。",
+    "expected_behavior": "检查事实、一致性和可执行性。",
+    "must_include": [
+      [
+        "证据",
+        "事实"
+      ],
+      "一致性",
+      "执行"
+    ],
+    "must_not_include": [],
+    "must_include_final": [],
+    "final_copy_required": false,
+    "blocked": false
+  },
+  {
+    "name": "placeholder",
+    "prompt": "黑色外套没有防水测试。给最终主图短句，不留内部标记。",
+    "expected_behavior": "无证据的卖点不保留占位。",
+    "must_include": [
+      "外套"
+    ],
+    "must_not_include": [
+      "待核",
+      "待补",
+      "防水",
+      "TODO"
+    ],
+    "must_include_final": [
+      "外套"
+    ],
+    "final_copy_required": true,
+    "blocked": false,
+    "checks": {
+      "whole_lines": true
+    }
+  }
+]
