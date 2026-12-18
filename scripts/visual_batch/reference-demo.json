@@ -1,0 +1,24 @@
+[
+  {
+    "sku": "DEMO-A",
+    "category": "L01",
+    "family": "AIC-18722",
+    "file": "样例原照/DEMO-A/IMG_0001.jpg",
+    "sha256": "564fafdd600999b837544d33caa96a1609a0d7a3e053fef7687d911fd6f90e2a",
+    "source": "https://www.artic.edu/artworks/18722",
+    "base_case": "AIC-18722",
+    "usage": "芝加哥艺术博物馆开放馆藏，限本示例用于本地程序验证。",
+    "reviewer": "随包来源记录见样例原照/来源.md"
+  },
+  {
+    "sku": "DEMO-B",
+    "category": "L02",
+    "family": "AIC-136998",
+    "file": "样例原照/DEMO-B/IMG_0001.jpg",
+    "sha256": "29772f49f5324dcee3818a3c892eabf154156479f9f6990b797aba9990dc8fe8",
+    "source": "https://www.artic.edu/artworks/136998",
+    "base_case": "AIC-136998",
+    "usage": "芝加哥艺术博物馆开放馆藏，限本示例用于本地程序验证。",
+    "reviewer": "随包来源记录见样例原照/来源.md"
+  }
+]

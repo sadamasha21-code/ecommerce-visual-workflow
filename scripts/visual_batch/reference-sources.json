@@ -1,0 +1,14 @@
+[
+  {
+    "category": "L01",
+    "case": "AIC-18722",
+    "source": "https://www.artic.edu/artworks/18722",
+    "sha256": "564fafdd600999b837544d33caa96a1609a0d7a3e053fef7687d911fd6f90e2a"
+  },
+  {
+    "category": "L02",
+    "case": "AIC-136998",
+    "source": "https://www.artic.edu/artworks/136998",
+    "sha256": "29772f49f5324dcee3818a3c892eabf154156479f9f6990b797aba9990dc8fe8"
+  }
+]

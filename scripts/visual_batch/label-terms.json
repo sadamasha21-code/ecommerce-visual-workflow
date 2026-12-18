@@ -1,0 +1,348 @@
+{
+  "C01": [
+    "哺乳文胸",
+    "nursing bra"
+  ],
+  "C02": [
+    "吸奶文胸",
+    "pumping bra"
+  ],
+  "C03": [
+    "婴儿连体衣",
+    "婴儿连身衣"
+  ],
+  "C04": [
+    "婴儿推车",
+    "婴儿手推车",
+    "baby stroller"
+  ],
+  "C05": [
+    "吊带连衣裙",
+    "slip dress"
+  ],
+  "C06": [
+    "牛仔裤",
+    "直筒裤",
+    "jeans"
+  ],
+  "C07": [
+    "冲锋衣",
+    "雨衣",
+    "raincoat",
+    "rain jacket"
+  ],
+  "C08": [
+    "跑鞋",
+    "训练鞋",
+    "running shoes"
+  ],
+  "C09": [
+    "皮鞋",
+    "leather shoes"
+  ],
+  "C10": [
+    "摄影双肩包",
+    "相机双肩包",
+    "camera backpack"
+  ],
+  "C11": [
+    "托特包",
+    "tote bag"
+  ],
+  "C12": [
+    "小圈耳环",
+    "hoop earrings"
+  ],
+  "C13": [
+    "眼镜框",
+    "镜架",
+    "eyeglass frame"
+  ],
+  "C14": [
+    "唇油",
+    "lip oil"
+  ],
+  "C15": [
+    "精华液",
+    "facial serum"
+  ],
+  "C16": [
+    "面霜",
+    "face cream"
+  ],
+  "C17": [
+    "防晒乳",
+    "防晒霜",
+    "sunscreen"
+  ],
+  "C18": [
+    "香水",
+    "eau de parfum",
+    "eau de toilette"
+  ],
+  "C19": [
+    "床品四件套",
+    "被套床单",
+    "bedding set"
+  ],
+  "C20": [
+    "办公椅",
+    "office chair"
+  ],
+  "C21": [
+    "抽屉分隔板",
+    "drawer divider"
+  ],
+  "C22": [
+    "旅行首饰盒",
+    "travel jewelry case"
+  ],
+  "C23": [
+    "抽纸",
+    "facial tissue"
+  ],
+  "C24": [
+    "旋转拖把",
+    "spin mop"
+  ],
+  "C25": [
+    "玻璃保鲜盒",
+    "玻璃饭盒"
+  ],
+  "C26": [
+    "铸铁煎锅",
+    "cast iron skillet"
+  ],
+  "C27": [
+    "削皮器",
+    "削皮刀",
+    "vegetable peeler"
+  ],
+  "C28": [
+    "电热水壶",
+    "电水壶",
+    "electric kettle"
+  ],
+  "C29": [
+    "空气炸锅",
+    "air fryer"
+  ],
+  "C30": [
+    "咖啡机",
+    "coffee maker"
+  ],
+  "C31": [
+    "电热饭盒",
+    "electric lunch box"
+  ],
+  "C32": [
+    "茶叶",
+    "袋泡茶",
+    "tea bags"
+  ],
+  "C33": [
+    "咖啡豆",
+    "coffee beans"
+  ],
+  "C34": [
+    "冻干水果",
+    "freeze dried fruit"
+  ],
+  "C35": [
+    "椰枣",
+    "medjool dates"
+  ],
+  "C36": [
+    "罐装饮料",
+    "canned beverage"
+  ],
+  "C37": [
+    "智能手机",
+    "smartphone"
+  ],
+  "C38": [
+    "手机壳",
+    "手机保护壳",
+    "phone case"
+  ],
+  "C39": [
+    "无线耳机",
+    "蓝牙耳机",
+    "wireless earbuds"
+  ],
+  "C40": [
+    "显示器",
+    "computer monitor"
+  ],
+  "C41": [
+    "台式主机",
+    "desktop computer"
+  ],
+  "C42": [
+    "充电器",
+    "电源适配器",
+    "wall charger"
+  ],
+  "C43": [
+    "显示模组",
+    "spi display"
+  ],
+  "C44": [
+    "碱性电池",
+    "alkaline batteries"
+  ],
+  "C45": [
+    "胶片相机",
+    "film camera"
+  ],
+  "C46": [
+    "评级卡",
+    "graded card"
+  ],
+  "C47": [
+    "艺术日历",
+    "艺术画册",
+    "art calendar"
+  ],
+  "C48": [
+    "非虚构图书",
+    "nonfiction book"
+  ],
+  "C49": [
+    "钢笔",
+    "礼盒笔",
+    "fountain pen"
+  ],
+  "C50": [
+    "积木套装",
+    "拼搭积木",
+    "building blocks"
+  ],
+  "C51": [
+    "钩织材料包",
+    "crochet kit"
+  ],
+  "C52": [
+    "瑜伽垫",
+    "训练垫",
+    "yoga mat"
+  ],
+  "C53": [
+    "露营帐篷",
+    "camping tent"
+  ],
+  "C54": [
+    "骑行驮包",
+    "bike pannier"
+  ],
+  "C55": [
+    "猫抓柱",
+    "scratching post"
+  ],
+  "C56": [
+    "宠物饮水机",
+    "pet water fountain"
+  ],
+  "C57": [
+    "颗粒饲料",
+    "pellet feed"
+  ],
+  "C58": [
+    "修枝剪",
+    "pruning shears"
+  ],
+  "C59": [
+    "充电钻",
+    "cordless drill"
+  ],
+  "C60": [
+    "氧传感器",
+    "oxygen sensor"
+  ],
+  "C61": [
+    "雨刮片",
+    "wiper blade"
+  ],
+  "C62": [
+    "折叠台灯",
+    "folding desk lamp"
+  ],
+  "C63": [
+    "纸尿裤",
+    "尿不湿",
+    "diapers"
+  ],
+  "C64": [
+    "基础T恤",
+    "cotton t-shirt"
+  ],
+  "C65": [
+    "手链",
+    "手串",
+    "bracelet"
+  ],
+  "C66": [
+    "洗发水",
+    "洗发露",
+    "shampoo"
+  ],
+  "C67": [
+    "睫毛胶",
+    "lash adhesive"
+  ],
+  "C68": [
+    "书柜",
+    "书架",
+    "bookcase"
+  ],
+  "C69": [
+    "地毯",
+    "地垫",
+    "area rug"
+  ],
+  "C70": [
+    "便携茶具",
+    "旅行茶具",
+    "travel tea set"
+  ],
+  "C71": [
+    "花洒",
+    "shower head"
+  ],
+  "C72": [
+    "露营手拉车",
+    "camping wagon"
+  ],
+  "C73": [
+    "滚筒洗衣机",
+    "front load washer"
+  ],
+  "C74": [
+    "商务笔记本",
+    "business laptop"
+  ],
+  "C75": [
+    "自热米饭",
+    "即食米饭"
+  ],
+  "C76": [
+    "数字火车",
+    "number train"
+  ],
+  "C77": [
+    "种子包",
+    "seeds packet"
+  ],
+  "L01": [
+    "茶壶",
+    "teapot"
+  ],
+  "L02": [
+    "扶手椅",
+    "armchair"
+  ],
+  "L03": [
+    "毛绒玩具",
+    "plush toy"
+  ]
+}
