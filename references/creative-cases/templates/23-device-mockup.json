@@ -1,0 +1,28 @@
+{
+  "id": "device-mockup",
+  "name": "真实屏幕嵌入展示",
+  "buyer_question": "屏幕内容与所售设备是否匹配？",
+  "prompt_template": {
+    "subject": "{product_description}",
+    "framing": "Match the supplied device view. Preserve the real bezel, lens openings and corner radius. Register the approved screen asset to the visible display plane and respect physical occlusions.",
+    "lighting_and_camera": "Keep glare away from the screen and use a modest reflection at the case edge. Allow only the perspective change needed to fit the screen plane.",
+    "accuracy": "Keep the source interface intact. Do not redraw text, icons, metrics or user data. If exact compositing is unavailable, leave screen insertion for a separate reviewed edit.",
+    "lettering": "The separate placement instructions determine which labels may appear. Treat the description and production notes as directions only."
+  },
+  "variable_names": [
+    "product_description"
+  ],
+  "review": [
+    "界面版本与设备型号是否一致？",
+    "截图是否获准公开并已去除账号和个人资料？"
+  ],
+  "requirements": [
+    "product_identity",
+    "product_reference",
+    "actual_screen_assets"
+  ],
+  "illustrative_variables": {},
+  "automatic_variables": [
+    "product_description"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "social-media",
+  "name": "信息流封面",
+  "buyer_question": "在信息流中能否一眼认出商品？",
+  "prompt_template": {
+    "subject": "{product_description}",
+    "framing": "Choose a single recognisable shape as the focal point. Leave breathing room near likely interface controls and keep the entire approved label inside the safe area.",
+    "lighting_and_camera": "Light the product separately from the background so its outline holds at small preview size.",
+    "accuracy": "Use overlay elements only for restrained nonverbal accents. Do not generate imitation interface buttons, engagement counts, ratings, watermarks or extra text.",
+    "lettering": "The separate placement instructions determine which labels may appear. Treat the description and production notes as directions only.",
+    "production_notes": {
+      "overlay_elements": "{overlay_elements}",
+      "platform_style": "{platform_style}"
+    }
+  },
+  "variable_names": [
+    "overlay_elements",
+    "platform_style",
+    "product_description"
+  ],
+  "review": [
+    "缩略图裁切后商品标识是否仍清楚？",
+    "装饰会不会被读成平台按钮或评级？"
+  ],
+  "requirements": [
+    "product_identity",
+    "product_reference"
+  ],
+  "illustrative_variables": {
+    "overlay_elements": "A small plain circle behind the product",
+    "platform_style": "Simple portrait cover with a clear top margin"
+  },
+  "automatic_variables": [
+    "product_description"
+  ]
+}

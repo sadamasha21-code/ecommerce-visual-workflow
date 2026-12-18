@@ -1,0 +1,27 @@
+{
+  "id": "sports-campaign",
+  "name": "运动中的产品展示",
+  "buyer_question": "运动中商品实际处于什么位置？",
+  "prompt_template": {
+    "subject": "{product_description}",
+    "framing": "Choose one natural phase of an activity supported by the product brief. Keep the item sharply readable at its real point of contact. Leave space in the direction of movement.",
+    "lighting_and_camera": "Use an action-stopping exposure on the product. Confine directional blur to the distant scene and keep shadows consistent with the body and terrain.",
+    "accuracy": "Maintain plausible anatomy, weight and equipment placement. Do not imply a speed, safety rating, competition result or performance gain.",
+    "lettering": "The separate placement instructions determine which labels may appear. Treat the description and production notes as directions only."
+  },
+  "variable_names": [
+    "product_description"
+  ],
+  "review": [
+    "身体发力、重心和接触位置是否可信？",
+    "动感表达会不会暗示安全等级或性能提升？"
+  ],
+  "requirements": [
+    "product_identity",
+    "product_reference"
+  ],
+  "illustrative_variables": {},
+  "automatic_variables": [
+    "product_description"
+  ]
+}

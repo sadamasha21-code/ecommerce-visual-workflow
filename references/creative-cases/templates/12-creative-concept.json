@@ -1,0 +1,42 @@
+{
+  "id": "creative-concept",
+  "name": "概念场景与视觉联想",
+  "buyer_question": "什么视觉线索能帮助记住这件商品？",
+  "prompt_template": {
+    "subject": "{product_description}",
+    "framing": "Build the creative idea around the product using a single visual motif. Give the item a stable focal position and preserve clear negative space around its outline.",
+    "lighting_and_camera": "Treat the palette and requested effects as set design. Retain a plausible contact shadow and reference-accurate highlights on the item.",
+    "accuracy": "Apply stylisation to surroundings only. Keep the product geometry and surface unchanged. Avoid visual effects that could be read as evidence of protection, strength or performance.",
+    "lettering": "The separate placement instructions determine which labels may appear. Treat the description and production notes as directions only.",
+    "production_notes": {
+      "art_style": "{art_style}",
+      "bold_palette": "{bold_palette}",
+      "creative_concept": "{creative_concept}",
+      "special_effects": "{special_effects}"
+    }
+  },
+  "variable_names": [
+    "art_style",
+    "bold_palette",
+    "creative_concept",
+    "product_description",
+    "special_effects"
+  ],
+  "review": [
+    "移除氛围元素后主体是否仍与实拍一致？",
+    "特效是否暗示未经确认的功效？"
+  ],
+  "requirements": [
+    "product_identity",
+    "product_reference"
+  ],
+  "illustrative_variables": {
+    "art_style": "Folded paper scenery",
+    "bold_palette": "Ink blue and pale sand",
+    "creative_concept": "Curved planes echo the handle shape",
+    "special_effects": "A soft shadow of the paper edge on the wall"
+  },
+  "automatic_variables": [
+    "product_description"
+  ]
+}

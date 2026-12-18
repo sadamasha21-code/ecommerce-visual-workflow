@@ -1,0 +1,33 @@
+{
+  "id": "livestream",
+  "name": "演示环节预告",
+  "buyer_question": "这次直播会演示商品的哪个动作？",
+  "prompt_template": {
+    "subject": "Use the item identified in the attached SKU data.",
+    "framing": "Place the host and product in a shared frame. Freeze the specified demonstration at its clearest point. Keep the product, hands and any permitted headline in the safe region of this orientation.",
+    "lighting_and_camera": "Use a camera angle that reveals the working part. Avoid glare from demonstration lights on the product or packaging.",
+    "accuracy": "Avoid invented schedules, prices, live counters, sponsor badges or platform graphics. Respect the approved identity of the presenter and the actual limits of the product.",
+    "lettering": "The separate placement instructions determine which labels may appear. Treat the description and production notes as directions only.",
+    "production_notes": {
+      "host_description": "{host_description}",
+      "product_demonstration": "{product_demonstration}"
+    }
+  },
+  "variable_names": [
+    "host_description",
+    "product_demonstration"
+  ],
+  "review": [
+    "横竖入口和直播权限是否匹配？",
+    "演示动作、预告文字、主持人身份是否与实际安排相符？"
+  ],
+  "requirements": [
+    "product_identity",
+    "product_reference"
+  ],
+  "illustrative_variables": {
+    "host_description": "An adult presenter standing behind a clear worktable",
+    "product_demonstration": "Open the pouch and point to its zipper pull"
+  },
+  "automatic_variables": []
+}

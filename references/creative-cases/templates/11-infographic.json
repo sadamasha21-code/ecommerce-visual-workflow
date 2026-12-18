@@ -1,0 +1,40 @@
+{
+  "id": "infographic",
+  "name": "部位与功能标注",
+  "buyer_question": "每一项卖点具体对应哪个部位？",
+  "prompt_template": {
+    "subject": "{product_description}",
+    "framing": "Use one clear product view with enough space for the approved labels. Anchor each visual marker to the exact feature it describes. Arrange the reading order without crossing leader lines.",
+    "lighting_and_camera": "Use flat, even light on the product, and apply the specified brand colours only to layout elements.",
+    "accuracy": "Do not invent test metrics, stars, diagrams or certification symbols. A feature is a visual reference for the layout. Print only the approved label list.",
+    "lettering": "The separate placement instructions determine which labels may appear. Treat the description and production notes as directions only.",
+    "production_notes": {
+      "brand_colors": "{brand_colors}",
+      "data_elements": "{data_elements}",
+      "feature_list": "{feature_list}"
+    }
+  },
+  "variable_names": [
+    "brand_colors",
+    "data_elements",
+    "feature_list",
+    "product_description"
+  ],
+  "review": [
+    "每个标记是否准确指向实物？",
+    "所有数字或特性是否有对应凭证？"
+  ],
+  "requirements": [
+    "product_identity",
+    "product_reference",
+    "feature_evidence"
+  ],
+  "illustrative_variables": {
+    "brand_colors": "Dark blue and warm white",
+    "data_elements": "One fine leader line ending at the pocket opening",
+    "feature_list": "A front pocket visible on the reference photo"
+  },
+  "automatic_variables": [
+    "product_description"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "luxury-atmospherics",
+  "name": "低调光影与质感",
+  "buyer_question": "商品真实表面怎样反射光线？",
+  "prompt_template": {
+    "subject": "{product_description}",
+    "framing": "Present the item on a quiet tonal surface. Use a single shape in the set to direct attention towards a documented finish or join.",
+    "lighting_and_camera": "Place a broad grazing light across the key surface and a narrow edge light on the darker side. Retain fine detail in shadows.",
+    "accuracy": "Respect actual reflectivity, translucency and colour. Do not suggest precious materials, special coatings, awards or provenance that have no supporting record.",
+    "lettering": "The separate placement instructions determine which labels may appear. Treat the description and production notes as directions only."
+  },
+  "variable_names": [
+    "product_description"
+  ],
+  "review": [
+    "高光和透明度是否与材料实拍相符？",
+    "暗部是否保留结构，是否因布景误判材质？"
+  ],
+  "requirements": [
+    "product_identity",
+    "product_reference"
+  ],
+  "illustrative_variables": {},
+  "automatic_variables": [
+    "product_description"
+  ]
+}

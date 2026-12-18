@@ -1,0 +1,27 @@
+{
+  "id": "seasonal-campaign",
+  "name": "节令主题组画",
+  "buyer_question": "哪些时令线索能帮助理解使用场景？",
+  "prompt_template": {
+    "subject": "{product_description}",
+    "framing": "Compose a dominant product view and a secondary atmosphere panel around the approved seasonal direction. Link the panels through a shared material, shadow direction and colour rhythm.",
+    "lighting_and_camera": "Use one coherent light source and neutral illumination on the product. Reserve the seasonal colour treatment for the set.",
+    "accuracy": "Feature one SKU. Keep the additional panel focused on the setting. No implied limited editions, gifts, promotional prices or calendar claims.",
+    "lettering": "The separate placement instructions determine which labels may appear. Treat the description and production notes as directions only."
+  },
+  "variable_names": [
+    "product_description"
+  ],
+  "review": [
+    "季节氛围是否只作用于布景？",
+    "辅助画面会不会让人误以为多件同售？"
+  ],
+  "requirements": [
+    "product_identity",
+    "product_reference"
+  ],
+  "illustrative_variables": {},
+  "automatic_variables": [
+    "product_description"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "hero-image",
+  "name": "单品正面与轮廓",
+  "buyer_question": "到手的是哪件商品？",
+  "prompt_template": {
+    "subject": "{product_description}",
+    "framing": "Set one complete sellable unit upright on the background specified for this placement. Match its most informative supplied view. Keep the extreme edges of the item inside the frame, with room for the thumbnail crop.",
+    "lighting_and_camera": "Use a normal lens at mid-object height. A large soft key should make the outline readable against the ground without changing the finish.",
+    "accuracy": "Retain the real silhouette, fasteners, seams, marks and label positions. Show only what belongs to this order, with no props, badges or floating insets.",
+    "lettering": "The separate placement instructions determine which labels may appear. Treat the description and production notes as directions only."
+  },
+  "variable_names": [
+    "product_description"
+  ],
+  "review": [
+    "缩成列表图后能否辨明轮廓与款色？",
+    "原厂标识、扣件和数量是否与选中商品相符？"
+  ],
+  "requirements": [
+    "product_identity",
+    "product_reference"
+  ],
+  "illustrative_variables": {},
+  "automatic_variables": [
+    "product_description"
+  ]
+}

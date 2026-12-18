@@ -1,0 +1,39 @@
+{
+  "id": "try-on-virtual",
+  "name": "穿戴效果预览",
+  "buyer_question": "佩戴位置和衣物层次能否看清？",
+  "prompt_template": {
+    "subject": "{product_description}",
+    "framing": "Within the requested setting, position the product on an adult subject in a natural pose. Keep landmarks for fit and placement visible. Respect depth wherever straps or fabric overlap.",
+    "lighting_and_camera": "Match the requested atmosphere while preserving the colour of the product. Use soft shadows at contact points and natural drape.",
+    "accuracy": "Render an illustration of appearance only. Do not infer a fit guarantee, alter body proportions, or remove seams and fasteners. Maintain the approved garment orientation.",
+    "lettering": "The separate placement instructions determine which labels may appear. Treat the description and production notes as directions only.",
+    "production_notes": {
+      "detailed_scene": "{detailed_scene}",
+      "mood_and_lighting": "{mood_and_lighting}",
+      "scene_type": "{scene_type}"
+    }
+  },
+  "variable_names": [
+    "detailed_scene",
+    "mood_and_lighting",
+    "product_description",
+    "scene_type"
+  ],
+  "review": [
+    "穿戴接触点、织物褶皱和遮挡关系是否合理？",
+    "预览是否避免把示意效果当作合身承诺？"
+  ],
+  "requirements": [
+    "product_identity",
+    "product_reference"
+  ],
+  "illustrative_variables": {
+    "detailed_scene": "An adult with the shoulder strap visible against a plain shirt",
+    "mood_and_lighting": "Soft daylight with neutral colour balance",
+    "scene_type": "Minimal indoor fitting area"
+  },
+  "automatic_variables": [
+    "product_description"
+  ]
+}

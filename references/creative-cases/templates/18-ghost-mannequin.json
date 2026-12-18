@@ -1,0 +1,28 @@
+{
+  "id": "ghost-mannequin",
+  "name": "空身服装内外结构",
+  "buyer_question": "没有人体遮挡时，衣服怎样成形？",
+  "prompt_template": {
+    "subject": "{product_description}",
+    "framing": "Shape the garment as worn on an invisible support. Show the outside and only the interior portions that would be visible through the actual openings.",
+    "lighting_and_camera": "Light the neckline and inner edges gently. Keep the outer silhouette smooth while preserving construction seams, weight and natural asymmetry.",
+    "accuracy": "Match the approved interior reference. No invented lining, labels, trim or padding. Eliminate mannequin fragments without filling intentional openings.",
+    "lettering": "The separate placement instructions determine which labels may appear. Treat the description and production notes as directions only."
+  },
+  "variable_names": [
+    "product_description"
+  ],
+  "review": [
+    "领口、袖口和内里是否均有实物依据？",
+    "移除支撑后有没有误补空隙、标签或里布？"
+  ],
+  "requirements": [
+    "product_identity",
+    "product_reference",
+    "garment_inside_reference"
+  ],
+  "illustrative_variables": {},
+  "automatic_variables": [
+    "product_description"
+  ]
+}

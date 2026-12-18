@@ -1,0 +1,42 @@
+{
+  "id": "detail-macro",
+  "name": "结构与表面近看",
+  "buyer_question": "买家能从实物近照验证什么？",
+  "prompt_template": {
+    "subject": "{product_description}",
+    "framing": "Use the specified area from a close reference as the focal point. Include a neighbouring landmark so the buyer can locate the detail on the complete product.",
+    "lighting_and_camera": "Use the supplied camera and light directions. Keep the key junction in focus, then let the surrounding surface soften gradually.",
+    "accuracy": "Treat the texture description as a guide to the visible pattern only. Do not infer composition, gauge, stitching density or durability from a crop.",
+    "lettering": "The separate placement instructions determine which labels may appear. Treat the description and production notes as directions only.",
+    "production_notes": {
+      "camera_setup": "{camera_setup}",
+      "focus_area": "{focus_area}",
+      "lighting_style": "{lighting_style}",
+      "texture_description": "{texture_description}"
+    }
+  },
+  "variable_names": [
+    "camera_setup",
+    "focus_area",
+    "lighting_style",
+    "product_description",
+    "texture_description"
+  ],
+  "review": [
+    "局部是否来自当前款式？",
+    "纹理、针脚和边缘是否能回到原照核对？"
+  ],
+  "requirements": [
+    "product_identity",
+    "product_reference"
+  ],
+  "illustrative_variables": {
+    "camera_setup": "Close view perpendicular to the seam",
+    "focus_area": "The seam at the handle attachment",
+    "lighting_style": "Diffuse light from the side",
+    "texture_description": "Visible diagonal surface pattern"
+  },
+  "automatic_variables": [
+    "product_description"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "multi-angle-grid",
+  "name": "同款多视角对读",
+  "buyer_question": "从不同方向看，细节如何衔接？",
+  "prompt_template": {
+    "subject": "{product_description}",
+    "framing": "Use one independent view per cell, in a predictable progression around the object. Align the baselines of comparable views and leave a uniform gutter between cells.",
+    "lighting_and_camera": "Keep exposure and apparent scale consistent within the grid. Preserve the original camera direction for each view.",
+    "accuracy": "Represent the same product throughout. Do not mirror or rotate a single view to fabricate another side. Keep hardware and logos on their true sides.",
+    "lettering": "The separate placement instructions determine which labels may appear. Treat the description and production notes as directions only.",
+    "grid": "Use the approved grid size from the task."
+  },
+  "variable_names": [
+    "product_description"
+  ],
+  "review": [
+    "每格是否都对应独立原照？",
+    "视角、标签朝向和拍摄对象是否一致？"
+  ],
+  "requirements": [
+    "product_identity",
+    "product_reference",
+    "distinct_angle_photos"
+  ],
+  "illustrative_variables": {},
+  "automatic_variables": [
+    "product_description"
+  ]
+}

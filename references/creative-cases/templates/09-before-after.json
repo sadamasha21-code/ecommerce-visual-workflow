@@ -1,0 +1,40 @@
+{
+  "id": "before-after",
+  "name": "同条件状态对照",
+  "buyer_question": "相同条件下，使用前后实际改变了什么？",
+  "prompt_template": {
+    "subject": "{product_description}",
+    "framing": "Make two aligned panels of the same subject. Present the supplied earlier state first and the later state second. Frame the documented difference in the same location in both panels.",
+    "lighting_and_camera": "Lock viewpoint, focal length, scale, crop, exposure, shadow direction and white balance across the pair.",
+    "accuracy": "Use only the matched evidence and provided states. Reject manipulations that exaggerate a difference. Keep unrelated factors constant and omit unsupported results, figures or arrows.",
+    "lettering": "The separate placement instructions determine which labels may appear. Treat the description and production notes as directions only.",
+    "production_notes": {
+      "before_description": "{before_description}",
+      "after_description": "{after_description}",
+      "data_points": "{data_points}"
+    }
+  },
+  "variable_names": [
+    "after_description",
+    "before_description",
+    "data_points",
+    "product_description"
+  ],
+  "review": [
+    "画面差异是否只有记录中的变化？",
+    "前后对象、镜头、光线及数据条件是否相同？"
+  ],
+  "requirements": [
+    "product_identity",
+    "product_reference",
+    "matched_comparison_evidence"
+  ],
+  "illustrative_variables": {
+    "before_description": "The bag laid flat with the flap open",
+    "after_description": "The same bag with the flap closed",
+    "data_points": "Open flap and closed flap on the same bag"
+  },
+  "automatic_variables": [
+    "product_description"
+  ]
+}

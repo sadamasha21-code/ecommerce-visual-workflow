@@ -1,0 +1,41 @@
+{
+  "id": "size-spec",
+  "name": "尺寸位置与操作提示",
+  "buyer_question": "尺寸量在哪里，操作从哪一步开始？",
+  "prompt_template": {
+    "subject": "{product_description}",
+    "framing": "Use the most orthogonal verified view of the measured part. Place dimension endpoints at the actual measurement boundaries. Keep the requested usage notes separate from the dimension marks.",
+    "lighting_and_camera": "Choose a straight view with no foreshortening. Use even light and keep the scale plane parallel to the image plane.",
+    "accuracy": "Preserve each object, axis, value, unit and condition from the measurement record. Never estimate dimensions from a photo. Do not convert size guidance into a guarantee of fit.",
+    "lettering": "The separate placement instructions determine which labels may appear. Treat the description and production notes as directions only.",
+    "production_notes": {
+      "additional_info": "{additional_info}",
+      "size_annotations": "{size_annotations}",
+      "usage_steps": "{usage_steps}"
+    }
+  },
+  "variable_names": [
+    "additional_info",
+    "product_description",
+    "size_annotations",
+    "usage_steps"
+  ],
+  "review": [
+    "包装尺寸和商品尺寸是否分清？",
+    "尺寸起止点、尺码、轴名、数值和操作顺序能否逐项核对？"
+  ],
+  "requirements": [
+    "product_identity",
+    "product_reference",
+    "measured_dimensions",
+    "usage_instructions"
+  ],
+  "illustrative_variables": {
+    "additional_info": "Measure the bag body only",
+    "size_annotations": "Width 32 cm",
+    "usage_steps": "Lay the bag flat before measuring"
+  },
+  "automatic_variables": [
+    "product_description"
+  ]
+}

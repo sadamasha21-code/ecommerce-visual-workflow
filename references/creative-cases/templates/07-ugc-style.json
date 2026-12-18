@@ -1,0 +1,27 @@
+{
+  "id": "ugc-style",
+  "name": "手持记录感示意",
+  "buyer_question": "在真实生活尺度中怎样拿取或摆放？",
+  "prompt_template": {
+    "subject": "{product_description}",
+    "framing": "Compose from an everyday eye level. Use a simple surface and a familiar, uncluttered room. Show a single plausible moment of use without staging a review.",
+    "lighting_and_camera": "Choose an available-light look with modest contrast and enough depth of field to see the product boundaries. Keep vertical lines believable.",
+    "accuracy": "Preserve hand anatomy, contact points and the true opening direction. Do not fabricate a user quote, a customer identity, an endorsement or a purchase receipt.",
+    "lettering": "The separate placement instructions determine which labels may appear. Treat the description and production notes as directions only."
+  },
+  "variable_names": [
+    "product_description"
+  ],
+  "review": [
+    "握持方式和尺寸比例是否自然？",
+    "情境示意是否容易被当作真实评价？"
+  ],
+  "requirements": [
+    "product_identity",
+    "product_reference"
+  ],
+  "illustrative_variables": {},
+  "automatic_variables": [
+    "product_description"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "exploded-view",
+  "name": "组件顺序与连接关系",
+  "buyer_question": "部件之间怎样连接？",
+  "prompt_template": {
+    "subject": "{product_description}",
+    "framing": "Start with the confirmed component diagram. Space the listed components along their real connection axes. Keep mating faces visible and leave room for the approved annotations.",
+    "lighting_and_camera": "Use near-parallel projection, an unbroken scale for all parts, and a soft modelling light to reveal edges.",
+    "accuracy": "Do not infer concealed internals, screws or layers. Use only documented components, in their verified sequence. Avoid implying that the buyer can dismantle the product.",
+    "lettering": "The separate placement instructions determine which labels may appear. Treat the description and production notes as directions only.",
+    "production_notes": {
+      "component_list": "{component_list}"
+    }
+  },
+  "variable_names": [
+    "component_list",
+    "product_description"
+  ],
+  "review": [
+    "组件数量和方向是否逐一符合结构图？",
+    "是否错误暗示用户可自行拆卸？"
+  ],
+  "requirements": [
+    "product_identity",
+    "product_reference",
+    "component_diagram"
+  ],
+  "illustrative_variables": {
+    "component_list": "Bottle body and screw cap"
+  },
+  "automatic_variables": [
+    "product_description"
+  ]
+}

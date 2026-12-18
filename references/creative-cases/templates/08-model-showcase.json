@@ -1,0 +1,39 @@
+{
+  "id": "model-showcase",
+  "name": "人物穿用展示",
+  "buyer_question": "穿戴时能看到哪些比例与结构？",
+  "prompt_template": {
+    "subject": "{product_description}",
+    "framing": "Direct the described person to present the product with a relaxed stance and the requested expression. Keep its silhouette clear of hands, hair and unrelated clothing.",
+    "lighting_and_camera": "Use the given camera setup. Retain natural proportions and a soft fill on folds so construction stays visible.",
+    "accuracy": "Do not resize a product to imply an unsupported fit. Keep the exact cut, closures, trim and markings. Match any approved model reference and avoid visual claims about outcomes.",
+    "lettering": "The separate placement instructions determine which labels may appear. Treat the description and production notes as directions only.",
+    "production_notes": {
+      "camera_setup": "{camera_setup}",
+      "expression_description": "{expression_description}",
+      "person_description": "{person_description}"
+    }
+  },
+  "variable_names": [
+    "camera_setup",
+    "expression_description",
+    "person_description",
+    "product_description"
+  ],
+  "review": [
+    "服装省道、长度和配件是否保持？",
+    "人物肖像和场景使用范围是否已确认？"
+  ],
+  "requirements": [
+    "product_identity",
+    "product_reference"
+  ],
+  "illustrative_variables": {
+    "camera_setup": "Eye-level three-quarter view",
+    "expression_description": "Relaxed expression",
+    "person_description": "An adult holding the bag by its short handles"
+  },
+  "automatic_variables": [
+    "product_description"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "flat-lay",
+  "name": "俯拍与随身搭配",
+  "buyer_question": "摊开后能看清哪些结构？",
+  "prompt_template": {
+    "subject": "{product_description}",
+    "framing": "Arrange the product flat on the named surface. Show its outline in one uninterrupted shape. Place only requested props towards the perimeter, separated from anything that ships with the product.",
+    "lighting_and_camera": "Aim the optical axis perpendicular to the surface. Keep opposing edges parallel and use broad, raking illumination to show relief.",
+    "accuracy": "The colour scheme applies to the set. Preserve the product shade. Do not multiply the item for symmetry or infer package contents from props.",
+    "lettering": "The separate placement instructions determine which labels may appear. Treat the description and production notes as directions only.",
+    "production_notes": {
+      "background_material": "{background_material}",
+      "color_scheme": "{color_scheme}",
+      "prop_list": "{prop_list}"
+    }
+  },
+  "variable_names": [
+    "background_material",
+    "color_scheme",
+    "product_description",
+    "prop_list"
+  ],
+  "review": [
+    "摊开位置是否遮住开口与结构？",
+    "配色是否只改变背景与布景？"
+  ],
+  "requirements": [
+    "product_identity",
+    "product_reference"
+  ],
+  "illustrative_variables": {
+    "background_material": "Matte pale grey paper",
+    "color_scheme": "Grey with a muted blue accent",
+    "prop_list": "One pencil placed separately near the top edge"
+  },
+  "automatic_variables": [
+    "product_description"
+  ]
+}

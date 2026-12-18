@@ -1,0 +1,42 @@
+{
+  "id": "lifestyle-scene",
+  "name": "日常使用环境",
+  "buyer_question": "这件商品放在日常环境里是什么样？",
+  "prompt_template": {
+    "subject": "{product_description}",
+    "framing": "Anchor the product in the specified scene at a plausible point of contact. Follow the requested composition. Keep the closest foreground clear of the product outline and give distant objects less visual weight.",
+    "lighting_and_camera": "Let the time of day motivate the direction, softness and colour of the light. Keep the exposure on the product consistent with the reference.",
+    "accuracy": "Match scale, gravity and cast shadows. Scene objects must be recognisable as context and must not imply accessories are included.",
+    "lettering": "The separate placement instructions determine which labels may appear. Treat the description and production notes as directions only.",
+    "production_notes": {
+      "composition_style": "{composition_style}",
+      "mood_description": "{mood_description}",
+      "scene_description": "{scene_description}",
+      "time_of_day": "{time_of_day}"
+    }
+  },
+  "variable_names": [
+    "composition_style",
+    "mood_description",
+    "product_description",
+    "scene_description",
+    "time_of_day"
+  ],
+  "review": [
+    "透视与接触阴影能否解释摆放位置？",
+    "是否会把场景道具误认成赠品？"
+  ],
+  "requirements": [
+    "product_identity",
+    "product_reference"
+  ],
+  "illustrative_variables": {
+    "composition_style": "Place the bag beside the chair, with open space above.",
+    "mood_description": "A quiet pause at the start of the working day.",
+    "scene_description": "Wooden bench in a bright hallway.",
+    "time_of_day": "Morning"
+  },
+  "automatic_variables": [
+    "product_description"
+  ]
+}

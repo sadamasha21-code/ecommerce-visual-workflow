@@ -1,0 +1,37 @@
+{
+  "id": "multi-product",
+  "name": "套装与款式区分",
+  "buyer_question": "这些是一起出售的物品，还是可选择的不同款式？",
+  "prompt_template": {
+    "subject": "Use the item identified in the attached SKU data.",
+    "framing": "Use the supplied manifest to decide whether to arrange a single bundle or clearly separated options. Group the contents of one order together and keep alternatives visually distinct.",
+    "lighting_and_camera": "Use a shared ground plane, the same lens and consistent illumination across the line-up. Apply decorative elements to the background only.",
+    "accuracy": "Follow the manifest and supplied references for each item. Never add a colour, quantity or accessory. Avoid ambiguous pile-ups that suggest every option is included.",
+    "lettering": "The separate placement instructions determine which labels may appear. Treat the description and production notes as directions only.",
+    "production_notes": {
+      "background_description": "{background_description}",
+      "decorative_elements": "{decorative_elements}",
+      "product_set_description": "{product_set_description}"
+    }
+  },
+  "variable_names": [
+    "background_description",
+    "decorative_elements",
+    "product_set_description"
+  ],
+  "review": [
+    "套装和不同选项是否有清晰区分？",
+    "颜色、数量和包装层级是否与清单相符？"
+  ],
+  "requirements": [
+    "product_identity",
+    "product_reference",
+    "package_or_variant_manifest"
+  ],
+  "illustrative_variables": {
+    "background_description": "Pale neutral tabletop",
+    "decorative_elements": "Subtle cast shadows only",
+    "product_set_description": "A canvas bag with its matching detachable pouch"
+  },
+  "automatic_variables": []
+}

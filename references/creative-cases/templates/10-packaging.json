@@ -1,0 +1,34 @@
+{
+  "id": "packaging",
+  "name": "拆包与随货清单",
+  "buyer_question": "订单中具体包含哪些物品？",
+  "prompt_template": {
+    "subject": "{product_description}",
+    "framing": "Show the original package and its documented contents in an orderly unpacking sequence within a single view. Separate components enough to count them.",
+    "lighting_and_camera": "Use an elevated view and even illumination across the footprint of the set. Keep recognisable packaging marks readable at the intended scale.",
+    "accuracy": "Follow the packing record exactly. Printed artwork on a carton is part of the carton and must not be duplicated as a physical item. Omit decorative gifts.",
+    "lettering": "The separate placement instructions determine which labels may appear. Treat the description and production notes as directions only.",
+    "production_notes": {
+      "packaging_components": "{packaging_components}"
+    }
+  },
+  "variable_names": [
+    "packaging_components",
+    "product_description"
+  ],
+  "review": [
+    "外包装示意图是否被重复画成实物？",
+    "逐项清点商品、包装和随附件能否对上清单？"
+  ],
+  "requirements": [
+    "product_identity",
+    "product_reference",
+    "packaging_contents"
+  ],
+  "illustrative_variables": {
+    "packaging_components": "One folded canvas bag in a paper sleeve"
+  },
+  "automatic_variables": [
+    "product_description"
+  ]
+}

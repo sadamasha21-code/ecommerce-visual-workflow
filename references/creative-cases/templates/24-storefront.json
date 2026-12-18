@@ -1,0 +1,31 @@
+{
+  "id": "storefront",
+  "name": "实际门店与陈列",
+  "buyer_question": "买家如何辨认真实的店铺与商品陈列？",
+  "prompt_template": {
+    "subject": "Use the item identified in the attached SKU data.",
+    "framing": "Use the verified location material for the storefront structure. Relate the selected product to its actual display area. Keep the entrance, signs and display boundaries in their recorded positions.",
+    "lighting_and_camera": "Keep vertical building edges straight. Balance interior and exterior exposure without obscuring the existing signage.",
+    "accuracy": "Respect the approved business description and source signs. Exclude unverified addresses, endorsements, opening hours, crowds, neighbouring marks and identifiable passers-by.",
+    "lettering": "The separate placement instructions determine which labels may appear. Treat the description and production notes as directions only.",
+    "production_notes": {
+      "business_description": "{business_description}"
+    }
+  },
+  "variable_names": [
+    "business_description"
+  ],
+  "review": [
+    "门店与招牌是否确实属于该商家？",
+    "是否露出路人、车牌或未经核实的经营信息？"
+  ],
+  "requirements": [
+    "product_identity",
+    "product_reference",
+    "actual_store_assets"
+  ],
+  "illustrative_variables": {
+    "business_description": "Canvas goods workshop with a wall display of carry bags"
+  },
+  "automatic_variables": []
+}

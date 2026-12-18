@@ -1,0 +1,27 @@
+{
+  "id": "magazine-editorial",
+  "name": "专题页主视觉",
+  "buyer_question": "这一屏主要让读者注意什么？",
+  "prompt_template": {
+    "subject": "{product_description}",
+    "framing": "Use one expressive product angle and a quiet margin that can carry the approved headline. Align the margin to a strong edge in the composition for a clear reading order.",
+    "lighting_and_camera": "Set a directional key across the product. Keep the shadow side detailed and let the background fall into a continuous tone.",
+    "accuracy": "The scene may suggest an editorial feature. Do not add a publication name, quotation, award, byline or third-party endorsement.",
+    "lettering": "The separate placement instructions determine which labels may appear. Treat the description and production notes as directions only."
+  },
+  "variable_names": [
+    "product_description"
+  ],
+  "review": [
+    "编辑式留白与标题长度是否匹配？",
+    "是否出现未经许可的刊名或推荐语？"
+  ],
+  "requirements": [
+    "product_identity",
+    "product_reference"
+  ],
+  "illustrative_variables": {},
+  "automatic_variables": [
+    "product_description"
+  ]
+}
